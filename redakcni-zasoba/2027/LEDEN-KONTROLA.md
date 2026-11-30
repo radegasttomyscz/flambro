@@ -64,3 +64,13 @@ Tři články jsou připravené jako HTML návrhy v `redakcni-zasoba/2027/`. Nen
 
 ### Rozhodnutí
 **Nadále HOLD (nepublikovat).** Ověření zdrojů a statického HTML je dokončeno, ale výsledek reálného testu vykreslení nebylo možné z tohoto pracovního prostředí převzít. Navíc schází nezávislé odborné potvrzení konkrétních bezpečnostních pokynů a finální schválení vlastníkem. Dokud tyto brány nejsou splněny, nepřesouvat žádný článek do `main` ani na stav `approved`.
+
+## Dokončení vizuální QA a testu postupného vydávání — 30. 11. 2026
+
+- Opraven běh Playwrightu na podporovaném runneru Ubuntu 24.04. První skutečný test hlásil 8/9 úspěšných kombinací; u srovnání paliv přetekla tabulka při 320 px. Výstup: https://github.com/radegasttomyscz/flambro/actions/runs/46485703027.
+- Tabulka upravena na responzivní rozložení se sémantickými hlavičkami řádků a popisky hodnot. Na pracovní větvi přidána nenápadná textová propagace Sytě a lehce ve footeru všech návrhů.
+- **PASS 9/9** po opravě (commit 62f384de5ba5b46ffeb921ed745ab234d58300b9): https://github.com/radegasttomyscz/flambro/actions/runs/46486404344. Všechny tři šířky 1440/390/320 px, všechny tři články, žádné přetečení nebo JS chyby podle JSON reportu. Screenshoty z prvního i opraveného běhu staženy; vizuálně zkontrolovány rozvržení úvodů, přehled desktopů, schéma a opravená mobilní tabulka. Výsledky platí pro otestovanou verzi souborů.
+- **PASS** publikační simulace s reálným SHA-256, postupná vydání 7./17./27. ledna, ochrana proti duplicitám, zachování patičky a kontrola poškozených záznamů: https://github.com/radegasttomyscz/flambro/actions/runs/46486404396. Jde pouze o test výstupu, ne skutečné nasazení.
+- Testovací PR #1 míří výhradně do qa/leden-2027, nikoli do main: https://github.com/radegasttomyscz/flambro/pull/1. Neslučovat do produkce. Slouží pro získání a ověření výsledků testů.
+
+**Rozhodnutí: vizuální QA prošla; fronta zůstává HOLD.** Odborná a časová aktuálnost bezpečnostních informací musí být potvrzena před vydáním, stejně jako explicitní schválení vlastníkem. Provozní nasazení GitHub Pages zatím nebylo aktivováno a žádný lednový článek nebyl přidán do produkčního magazínu ani sitemap.
