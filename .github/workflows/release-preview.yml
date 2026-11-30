@@ -1,0 +1,30 @@
+name: FLAMBRO release preview (never deploy)
+on:
+  push:
+    branches:
+      - drafts/leden-2027
+    paths:
+      - 'tools/plan-release.mjs'
+      - 'tools/check-release.mjs'
+      - 'redakcni-zasoba/2027/**'
+      - '.github/workflows/release-preview.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: drafts
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: production
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test release preparation, never publish
+        working-directory: drafts
+        run: node tools/check-release.mjs ../production
