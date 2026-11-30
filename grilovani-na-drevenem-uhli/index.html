@@ -14,18 +14,33 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--coal);color:var(--cream);font:20px/1.76 'Crimson Pro',Georgia,serif}body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 60% -20%,rgba(212,78,26,.17),transparent 65%)}
 a{color:#f18a52}a:hover{color:#ffb081}header{position:sticky;top:0;z-index:5;background:rgba(17,16,16,.94);border-bottom:1px solid #553222;backdrop-filter:blur(12px)}.nav{max-width:1100px;margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{font:29px 'Bebas Neue';letter-spacing:.13em;color:var(--cream);text-decoration:none}.nav a:not(.brand){font:18px 'Bebas Neue';letter-spacing:.1em;text-decoration:none;color:var(--warm)}.wrap{max-width:1080px;padding:0 24px;margin:auto;position:relative}.intro{padding:90px 0 52px;border-bottom:1px solid #382b24}.eyebrow{font:16px 'Bebas Neue';letter-spacing:.23em;text-transform:uppercase;color:var(--ember)}h1,h2,h3{font-family:'Bebas Neue',Impact,sans-serif;line-height:1.08;letter-spacing:.045em;font-weight:400}h1{font-size:clamp(54px,8vw,95px);max-width:920px;margin:17px 0 20px}h2{font-size:39px;margin:55px 0 14px}h3{font-size:27px;margin:28px 0 10px}.lead{max-width:780px;font-size:26px;color:var(--warm);line-height:1.48}.meta{font-size:16px;color:var(--warm)}.layout{display:grid;grid-template-columns:235px minmax(0,760px);gap:65px;padding-top:55px;padding-bottom:90px}.toc{position:sticky;top:96px;align-self:start;padding:22px;border:1px solid #49372e;background:var(--ash);border-radius:4px}.toc strong{font:21px 'Bebas Neue';letter-spacing:.08em}.toc ol{padding-left:19px;margin:12px 0 0}.toc li{font-size:17px;line-height:1.5;margin:8px 0}.toc a{color:var(--warm);text-decoration:none}.body p{margin:0 0 21px}.body ul,.body ol{padding-left:25px}.body li{padding-bottom:9px}.note{border-left:3px solid var(--fire);background:var(--ash);padding:19px 24px;margin:29px 0}.note p:last-child{margin:0}.tablebox{overflow-x:auto;border:1px solid #46332c;border-radius:4px}table{border-collapse:collapse;width:100%;font-size:18px}td,th{text-align:left;padding:13px 17px;border-bottom:1px solid #46332c;vertical-align:top}th{background:var(--bark);font-family:'Bebas Neue';font-size:21px;letter-spacing:.04em}.split{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:25px 0}.zone{border:1px solid #553a2d;background:var(--ash);padding:21px;border-radius:4px}.zone span{font:25px 'Bebas Neue';color:var(--ember)}.btn{display:inline-block;background:var(--fire);color:white;text-decoration:none;padding:10px 24px;font:21px 'Bebas Neue';letter-spacing:.07em;margin-top:20px;border-radius:2px}.sources{font-size:17px;color:var(--warm)}.sources li{overflow-wrap:anywhere}footer{border-top:1px solid #412f29;text-align:center;padding:32px;font-size:17px;color:var(--warm)}:focus-visible{outline:2px solid #ff9a51;outline-offset:3px}@media(max-width:850px){.layout{grid-template-columns:1fr;gap:16px}.toc{position:static}.intro{padding-top:55px}h1{font-size:clamp(46px,12vw,70px)}.split{grid-template-columns:1fr}}@media print{header,.toc,.btn{display:none}.layout{display:block}.body{max-width:none}body{background:white;color:black;font-size:16px}a{color:#333}}
 </style>
+<link rel="stylesheet" href="/assets/article-system.css">
 </head>
 <body>
-<header><nav class="nav" aria-label="Hlavní navigace"><a class="brand" href="/">🔥 FLAMBRO</a><a href="/magazin/">Magazín</a><a href="/#prislusenstvi">Truhlíky</a><a href="/#kontakt">Kontakt</a></nav></header>
+<header class="article-header"><nav class="nav article-nav" aria-label="Hlavní navigace">
+<a class="brand article-brand" href="/" aria-label="FLAMBRO – Úvod"><svg viewBox="0 0 60 72" fill="none" aria-hidden="true"><path d="M30 2C30 2 14 20 14 36C14 44.837 21.163 52 30 52C38.837 52 46 44.837 46 36C46 28 38 22 38 22C38 22 40 30 34 34C34 34 36 24 30 18C30 18 28 28 22 30C22 30 22 20 30 2Z" fill="#D44E1A"/><path d="M30 40C30 40 24 36 24 42C24 45.314 26.686 48 30 48C33.314 48 36 45.314 36 42C36 38 32 36 32 36C32 36 32 40 30 40Z" fill="#E8701A"/></svg>FLAMBRO</a>
+<div class="article-links"><a href="/magazin/" aria-current="page">Magazín</a><a href="/#prislusenstvi">Truhlíky</a><a href="/#kontakt">Kontakt</a></div>
+</nav></header>
 <main>
-<section class="intro"><div class="wrap"><span class="eyebrow">Průvodce · Základy grilování</span><h1>Jak začít s grilováním na dřevěném uhlí</h1><p class="lead">První grilování nemusí být boj s ohněm. Stačí připravit bezpečné místo, správně rozžhavit uhlí a naučit se pracovat se dvěma zónami.</p><p class="meta">FLAMBRO · Redakční průvodce vycházející z uvedených zdrojů · 30. 11. 2026</p></div></section>
-<div class="wrap layout">
-<aside class="toc" aria-label="Obsah článku"><strong>V tomto průvodci</strong><ol><li><a href="#vybaveni">Co připravit</a></li><li><a href="#bezpecnost">Bezpečné místo</a></li><li><a href="#rozpaleni">Jak rozžhavit uhlí</a></li><li><a href="#zony">Dvě teplotní zóny</a></li><li><a href="#jidlo">První grilování</a></li><li><a href="#teploty">Teplota masa</a></li><li><a href="#dokonceni">Po grilování</a></li></ol></aside>
-<article class="body">
-<p><strong>Krátká odpověď:</strong> Gril postavte ven na stabilní nehořlavé místo, uhlí rozžhavte ideálně v podpalovacím komínu, rozložte jej jen na jednu část grilu a vytvořte si tak přímou a nepřímou zónu. Jídlo kontrolujte teploměrem. Po skončení nechte uhlí i popel zcela vychladnout.</p>
+<section class="intro article-intro"><div class="wrap">
+<p class="article-breadcrumb"><a href="/">Úvod</a> <span aria-hidden="true">/</span> <a href="/magazin/">Magazín</a> <span aria-hidden="true">/</span> Průvodce grilováním</p>
+<div class="intro-inner"><div class="intro-copy">
+<span class="eyebrow">Průvodce / Základy grilování</span>
+<h1>Jak začít s grilováním na dřevěném uhlí</h1>
+<p class="lead">První grilování nemusí být boj s ohněm. Stačí připravit bezpečné místo, správně rozžhavit uhlí a naučit se pracovat se dvěma zónami.</p>
+<p class="meta">FLAMBRO · Redakční průvodce z uvedených zdrojů · 30. 11. 2026</p>
+</div>
+<div class="hero-symbol" aria-hidden="true">
+<svg viewBox="0 0 340 340" fill="none"><circle cx="170" cy="170" r="141" stroke="#573526" stroke-width="1"/><circle cx="170" cy="170" r="116" stroke="#9D441D" stroke-width="1" stroke-dasharray="2 10"/><circle cx="170" cy="170" r="80" fill="#241713" stroke="#7D3217" stroke-width="1.5"/><path d="M170 68C170 68 111 126 111 183C111 215 137 241 170 241S229 215 229 183C229 148 201 130 201 130C207 154 188 164 188 164C196 131 176 108 170 102C164 125 149 143 139 147C137 116 156 87 170 68Z" fill="#D44E1A"/><path d="M169 166C169 166 144 189 144 208C144 222 155 233 169 233C183 233 195 222 195 208C195 192 179 181 179 181C183 197 174 203 174 203C176 188 169 178 169 166Z" fill="#E8701A"/></svg>
+<span class="hero-figcaption">FLAMBRO / CHUŤ OHNĚ</span>
+</div></div></div></section>
+<div class="wrap layout article-layout">
+<aside class="toc article-toc" aria-label="Obsah článku"><strong>V tomto průvodci</strong><ol><li><a href="#vybaveni">Co připravit</a></li><li><a href="#bezpecnost">Bezpečné místo</a></li><li><a href="#rozpaleni">Jak rozžhavit uhlí</a></li><li><a href="#zony">Dvě teplotní zóny</a></li><li><a href="#jidlo">První grilování</a></li><li><a href="#teploty">Teplota masa</a></li><li><a href="#dokonceni">Po grilování</a></li></ol></aside>
+<article class="body article-body">
+<div class="quick-answer"><span class="quick-label">To nejdůležitější na začátek</span><p>Gril postavte ven na stabilní nehořlavé místo, uhlí rozžhavte ideálně v podpalovacím komínu, rozložte jej jen na jednu část grilu a vytvořte si tak přímou a nepřímou zónu. Jídlo kontrolujte teploměrem. Po skončení nechte uhlí i popel zcela vychladnout.</p></div>
 <h2 id="vybaveni">1. Co si připravit předem</h2>
 <ul><li>Gril určený na dřevěné uhlí, stabilně postavený podle návodu výrobce.</li><li>Dřevěné uhlí nebo brikety vhodné pro daný typ grilu.</li><li>Podpalovací komín a určený podpalovač (pokud používáte komín).</li><li>Žáruvzdorné rukavice a dlouhé kleště.</li><li>Čistý rošt, kuchyňský teploměr a dvě čisté nádoby na syrové a hotové potraviny.</li></ul>
-<div class="note"><strong>Proč teploměr?</strong><p>Barva masa ani čas na grilu nejsou spolehlivým ukazatelem zdravotní nezávadnosti. Teplotu kontrolujte v nejsilnější části pokrmu, mimo kost.</p></div>
+<div class="note article-note"><strong>Proč teploměr?</strong><p>Barva masa ani čas na grilu nejsou spolehlivým ukazatelem zdravotní nezávadnosti. Teplotu kontrolujte v nejsilnější části pokrmu, mimo kost.</p></div>
 <h2 id="bezpecnost">2. Bezpečné místo je základ</h2>
 <p>Gril na uhlí používejte <strong>pouze venku</strong> a s dostatkem volného prostoru od hořlavých materiálů. Nikdy jej nepřenášejte do místnosti, garáže, stanu ani jiného uzavřeného nebo nedostatečně větraného prostoru: spalováním uhlí vzniká nebezpečný oxid uhelnatý.</p>
 <p>Gril nenechávejte bez dozoru, chraňte okolí před dětmi a domácími zvířaty a respektujte pokyny výrobce i případná lokální omezení. K zapalování nepoužívejte benzín ani jiné nevhodné hořlaviny.</p>
@@ -34,21 +49,41 @@ a{color:#f18a52}a:hover{color:#ffb081}header{position:sticky;top:0;z-index:5;bac
 <p>Podpalovací komín nedávejte na dřevěnou terasu ani na povrchy, které vysoké teplo může poškodit. Při manipulaci dodržujte pokyny konkrétního výrobce.</p>
 <h2 id="zony">4. Přímý a nepřímý žár</h2>
 <p>U kotlového grilu je praktické nerozprostřít žhavé uhlí po celém dně. Jedna část roštu má intenzivní přímý žár; druhá zůstává bez uhlí pod sebou a je vhodnější pro šetrnější dopékání. S poklopem pak gril do určité míry funguje podobně jako trouba.</p>
+<figure class="diagram" aria-labelledby="zone-diagram-title">
+<div class="diagram-header"><strong id="zone-diagram-title">Jak rozdělit žár v kotlovém grilu</strong><span>Schéma / Pohled shora</span></div>
+<div class="diagram-visual">
+<svg viewBox="0 0 520 285" role="img" aria-labelledby="zone-svg-title zone-svg-desc">
+<title id="zone-svg-title">Dvě zóny v kulatém grilu</title>
+<desc id="zone-svg-desc">Kruh představuje gril: vlevo je vyznačené žhavé uhlí pod roštem, vpravo část bez uhlí. Mezi zónami je dělící čára.</desc>
+<defs><clipPath id="grill-mask"><circle cx="259" cy="140" r="113"/></clipPath><pattern id="grate" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M0 0H17 M0 0V17" stroke="#C4B49F" stroke-opacity=".22" stroke-width="1"/></pattern></defs>
+<circle cx="259" cy="140" r="122" fill="#0F0E0D" stroke="#8A6551" stroke-width="3"/><g clip-path="url(#grill-mask)"><rect x="146" y="27" width="113" height="226" fill="#472219"/>
+<g fill="#D44E1A" stroke="#E8701A" stroke-width="1.5">
+<path d="M163 47l16-9 12 16-10 14-18-2z"/><path d="M213 40l23 8-7 21-21-5z"/><path d="M170 91l24-12 11 19-16 20-23-8z"/><path d="M217 85l21-12 14 22-12 17-22-5z"/><path d="M155 135l25-13 18 19-14 26-28-6z"/><path d="M208 128l28-11 12 24-19 18-21-7z"/><path d="M169 183l23-16 16 22-11 23-26-5z"/><path d="M215 179l24-15 13 27-16 19-23-8z"/><path d="M181 219l20-13 16 22-15 21-20-10z"/><path d="M229 222l17-13 15 24-22 14z"/></g>
+<rect x="259" y="27" width="113" height="226" fill="#252522"/><rect x="146" y="27" width="226" height="226" fill="url(#grate)"/></g>
+<circle cx="259" cy="140" r="113" stroke="#8A6551" stroke-width="2"/><path d="M259 28v225" stroke="#E8B494" stroke-dasharray="5 7" opacity=".8"/>
+<path d="M142 140H65" stroke="#D44E1A" stroke-width="2"/><path d="M376 140h76" stroke="#C4B49F" stroke-width="2"/>
+<circle cx="65" cy="140" r="4" fill="#D44E1A"/><circle cx="452" cy="140" r="4" fill="#C4B49F"/>
+<text x="64" y="118" fill="#E8701A" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="21">ŽÁR</text>
+<text x="454" y="118" fill="#F2EBE0" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="21">BEZ UHLÍ</text>
+</svg></div>
+<div class="diagram-key"><div><b style="color:#e8701a">01 / Přímý žár</b><p>Uhlí je přímo pod částí roštu; tato strana slouží k intenzivnějšímu opečení.</p></div><div><b>02 / Nepřímý žár</b><p>Pod touto částí roštu neleží uhlí; pomáhá šetrněji dopékat jídlo s poklopem.</p></div></div>
+<figcaption>Ilustrační schéma rozložení uhlí, nikoliv přesný plán množství paliva. Vycházejte z návodu ke konkrétnímu grilu.</figcaption>
+</figure>
 <div class="split"><div class="zone"><span>01 — Přímá zóna 🔥</span><p>Jídlo je přímo nad uhlím. Hodí se pro rychlé opečení povrchu a menší kusy, které zvládnete průběžně kontrolovat.</p></div><div class="zone"><span>02 — Nepřímá zóna ◯</span><p>Pod jídlem nejsou žhavé uhlíky. Hodí se k dopékání a pro přípravu, při níž chcete omezit prudké spalování povrchu.</p></div></div>
 <p><strong>Praktický příklad:</strong> Potravinu krátce opečete nad uhlím a podle potřeby ji přesunete do nepřímé zóny. Délka přípravy závisí na tloušťce, teplotě grilu a druhu suroviny.</p>
 <h2 id="jidlo">5. První grilování krok za krokem</h2>
 <ol><li>Rošt očistěte a předehřejte podle typu grilu.</li><li>Potraviny připravte v čisté nádobě. Syrové maso uchovávejte chlazené do chvíle použití.</li><li>Přímou zónu používejte tam, kde potřebujete výraznější opečení; při příliš prudkém žáru jídlo přesuňte mimo uhlí.</li><li>Jídlo obracejte čistým náčiním. Nepokládejte hotové jídlo na talíř po syrovém mase.</li><li>Propečení kontrolujte vpichovým teploměrem a řiďte se odpovídající minimální vnitřní teplotou.</li></ol>
 <h2 id="teploty">6. Orientační bezpečné vnitřní teploty</h2>
 <p>Následující hodnoty vycházejí z doporučení americké USDA/FSIS. Nejde o nastavení teploty grilu, ale o <strong>teplotu uvnitř potraviny</strong>.</p>
-<div class="tablebox"><table><thead><tr><th>Potravina</th><th>Minimální vnitřní teplota</th></tr></thead><tbody><tr><td>Drůbež včetně mletého drůbežího masa</td><td>74 °C</td></tr><tr><td>Mleté hovězí, vepřové a další červené maso</td><td>71 °C</td></tr><tr><td>Celé steaky a kotlety z hovězího, vepřového, jehněčího či telecího masa</td><td>63 °C + alespoň 3 minuty odpočinku</td></tr></tbody></table></div>
+<div class="tablebox article-table"><table><thead><tr><th>Potravina</th><th>Minimální vnitřní teplota</th></tr></thead><tbody><tr><td>Drůbež včetně mletého drůbežího masa</td><td>74 °C</td></tr><tr><td>Mleté hovězí, vepřové a další červené maso</td><td>71 °C</td></tr><tr><td>Celé steaky a kotlety z hovězího, vepřového, jehněčího či telecího masa</td><td>63 °C + alespoň 3 minuty odpočinku</td></tr></tbody></table></div>
 <p class="sources">Poznámka: Hodnoty jsou zaokrouhlené z 165 °F, 160 °F a 145 °F. U konkrétních výrobků a surovin dodržujte také pokyny na obalu.</p>
 <h2 id="dokonceni">7. Co udělat po grilování</h2>
 <p>Horký popel nedávejte do plastových nádob ani do běžného odpadu. Gril a zbytky paliva nechte úplně vychladnout na bezpečném místě. Teprve poté popel bezpečně odstraňte podle místních pravidel. Nikdy nenechávejte žhavé palivo bez dozoru.</p>
-<div class="note"><strong>Rychlý checklist</strong><ul><li>Gril stojí stabilně a bezpečně venku.</li><li>Mám rukavice, kleště, teploměr a čisté nádoby.</li><li>Uhlí je správně rozžhavené a gril má přímou i nepřímou zónu.</li><li>Kontroluji vnitřní teplotu jídla.</li><li>Po skončení nechám vše zcela vychladnout.</li></ul></div>
+<div class="note article-note"><strong>Rychlý checklist</strong><ul><li>Gril stojí stabilně a bezpečně venku.</li><li>Mám rukavice, kleště, teploměr a čisté nádoby.</li><li>Uhlí je správně rozžhavené a gril má přímou i nepřímou zónu.</li><li>Kontroluji vnitřní teplotu jídla.</li><li>Po skončení nechám vše zcela vychladnout.</li></ul></div>
 <h2>Zdroje a redakční poznámka</h2>
 <p>Tento článek je rešeršní průvodce. Flambro zde netvrdí, že provedlo vlastní srovnávací testy grilů či paliva. Konkrétní bezpečnostní pokyny mohou záviset na modelu grilu.</p>
 <ul class="sources"><li><a href="https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne" rel="noopener noreferrer">HZS ČR: Grilování má svá pravidla</a></li><li><a href="https://www.weber.com/GB/en/blog/how-to-use-a-charcoal-chimney-starter/weber-30557.html" rel="noopener noreferrer">Weber: How to use a charcoal chimney starter</a></li><li><a href="https://ask.fsis.usda.gov/article/What-is-a-safe-internal-temperature-for-cooking-meat-and-poultry" rel="noopener noreferrer">USDA FSIS: Safe internal temperatures</a></li></ul>
 <a class="btn" href="/magazin/">← Zpět do magazínu</a>
 </article></div></main>
-<footer>FLAMBRO · Chuť ohně · <a href="/">Úvodní stránka</a> · <a href="/#kontakt">Kontakt</a></footer>
+<footer class="article-footer">FLAMBRO · Chuť ohně · <a href="/">Úvodní stránka</a> · <a href="/#kontakt">Kontakt</a></footer>
 </body></html>
