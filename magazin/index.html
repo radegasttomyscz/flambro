@@ -39,6 +39,39 @@ nav ul{display:flex;gap:31px;list-style:none;padding:0;margin:0}nav a{text-decor
 @media(max-width:850px){.hero-grid,.feature,.upcoming{grid-template-columns:1fr}.hero{padding:56px 0}.hero-aside{max-width:430px}.feature-art{min-height:260px}.feature-copy{padding:30px}.topics{grid-template-columns:1fr 1fr}.upcoming{padding:28px}.hero h1{font-size:clamp(82px,15vw,140px)}}
 @media(max-width:580px){.nav{min-height:72px;flex-wrap:wrap;justify-content:center;padding:12px 0}.nav ul{gap:17px;flex-wrap:wrap;justify-content:center}nav a{font-size:16px}.logo{font-size:28px}.logo svg{height:30px;width:22px}.hero h1{font-size:clamp(76px,20vw,105px)}.hero{padding:43px 0 52px}.topics{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column;gap:4px}.feature-art{min-height:225px}.ember-ring{width:175px}.upcoming{gap:15px}.wrap{padding:0 18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.feature,.btn{transition:none}}
+
+/* FLAMBRO magazine refinement: restrained editorial hierarchy */
+.hero{padding:67px 0 57px;max-width:var(--max)}
+.hero h1{font-size:clamp(72px,10vw,119px);letter-spacing:.015em;margin:19px 0 18px;line-height:.95;text-transform:uppercase}
+.hero>p{max-width:710px;font-size:clamp(21px,2.4vw,25px);line-height:1.55;color:var(--warm);margin:0}
+.hero-rule{background:linear-gradient(90deg,rgba(212,78,26,.55),rgba(212,78,26,.04))}
+.section-head{margin:54px 0 25px}
+.section-head h2{font-size:clamp(33px,4.2vw,48px);margin-top:7px}
+.feature{grid-template-columns: minmax(0,.82fr) minmax(0,1.18fr);min-height:320px;transform:none!important}
+.feature-art{min-height:315px;background:radial-gradient(circle at 50% 50%,rgba(212,78,26,.095),transparent 60%),#181615}
+.feature-art:after{display:none}
+.ember-ring{width:205px;border-color:rgba(232,112,26,.4);box-shadow:none;background:rgba(212,78,26,.025)}
+.ember-ring svg{width:39%;filter:none}
+.feature-copy{padding:35px 39px}
+.feature-copy h3{font-size:clamp(34px,4vw,49px);line-height:1.09;margin:13px 0}
+.feature-copy p{font-size:19px;margin-bottom:21px}
+.feature-meta{font-size:14px}
+.feature-art .art-caption{font-size:15px;bottom:20px;left:25px;color:var(--warm)}
+.btn{padding:10px 19px;font-size:19px}
+.categories{padding-bottom:85px}
+.categories .section-head{margin-top:64px}
+.topics{gap:0;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.topic{min-height:0;border:0;border-right:1px solid var(--line);background:transparent;padding:24px 23px 26px 0}
+.topic:not(:first-child){padding-left:23px}
+.topic:last-child{border-right:0}
+.topic:before{display:none}
+.topic .num{font-size:15px}
+.topic h3{font-size:27px;margin:9px 0 7px}
+.topic p{font-size:17px}
+.editorial-note{font-size:17px;line-height:1.65;color:var(--warm);max-width:900px;margin:27px 0 0}
+.editorial-note strong{color:var(--cream);font-weight:600}
+@media(max-width:850px){.hero{padding:52px 0 42px}.feature{grid-template-columns:1fr}.feature-art{min-height:205px}.ember-ring{width:150px}.feature-copy{padding:28px}.hero h1{font-size:clamp(68px,11vw,100px)}}
+@media(max-width:580px){.hero{padding:38px 0 38px}.hero h1{font-size:clamp(62px,17vw,88px)}.hero>p{font-size:20px}.section-head{margin:41px 0 19px}.topics{grid-template-columns:1fr}.topic,.topic:not(:first-child){border-right:0;border-bottom:1px solid var(--line);padding:17px 0}.topic:last-child{border-bottom:0}.categories{padding-bottom:56px}.feature-art{min-height:185px}.feature-copy h3{font-size:37px}.feature-meta{gap:6px 12px}}
 </style>
 </head>
 <body>
@@ -48,26 +81,27 @@ nav ul{display:flex;gap:31px;list-style:none;padding:0;margin:0}nav a{text-decor
 <main>
 <div class="wrap"><div class="breadcrumb"><a href="/">Úvod</a> <span aria-hidden="true">/</span> Magazín</div></div>
 <section class="hero wrap" aria-labelledby="magazine-title">
-<span class="overline">Zápisky od ohně · FLAMBRO</span>
-<h1 id="magazine-title">MAGAZ<span>ÍN.</span></h1>
-<div class="hero-grid"><p>Poctivé informace o grilování. Od prvního rozžhaveného uhlíku až po rozhodnutí, jaké vybavení má skutečně smysl.</p><div class="hero-aside"><strong>Chuť ohně. Bez omáčky.</strong><div>Méně článků. Více odpovědí. Praktické návody, otevřené zdroje a žádné vymyšlené testy.</div></div></div>
+  <span class="overline">FLAMBRO / ČLÁNKY A PRŮVODCI</span>
+  <h1 id="magazine-title">Magazín<span>.</span></h1>
+  <p>Praktické návody a užitečné informace o grilování. Srozumitelně, poctivě a bez zbytečných řečí.</p>
 </section>
 <hr class="hero-rule">
 <section class="wrap" aria-labelledby="published-title">
-<div class="section-head"><div><span class="overline">01 / Číst teď</span><h2 id="published-title">Poslední z ohně</h2></div><div class="count">01 publikovaný průvodce</div></div>
+<div class="section-head"><div><span class="overline">Články</span><h2 id="published-title">Nejnovější články</h2></div><div class="count">1 článek</div></div>
 <article class="feature">
-<div class="feature-art" aria-hidden="true"><div class="ember-ring"><svg viewBox="0 0 60 72" fill="none"><path d="M30 2C30 2 14 20 14 36C14 44.837 21.163 52 30 52C38.837 52 46 44.837 46 36C46 28 38 22 38 22C38 22 40 30 34 34C34 34 36 24 30 18C30 18 28 28 22 30C22 30 22 20 30 2Z" fill="#D44E1A"/><path d="M30 40C30 40 24 36 24 42C24 45.314 26.686 48 30 48C33.314 48 36 45.314 36 42C36 38 32 36 32 36C32 36 32 40 30 40Z" fill="#E8701A"/></svg></div><span class="art-caption">001 / ZÁKLADY GRILOVÁNÍ</span></div>
+<div class="feature-art" aria-hidden="true"><div class="ember-ring"><svg viewBox="0 0 60 72" fill="none"><path d="M30 2C30 2 14 20 14 36C14 44.837 21.163 52 30 52C38.837 52 46 44.837 46 36C46 28 38 22 38 22C38 22 40 30 34 34C34 34 36 24 30 18C30 18 28 28 22 30C22 30 22 20 30 2Z" fill="#D44E1A"/><path d="M30 40C30 40 24 36 24 42C24 45.314 26.686 48 30 48C33.314 48 36 45.314 36 42C36 38 32 36 32 36C32 36 32 40 30 40Z" fill="#E8701A"/></svg></div><span class="art-caption">ZÁKLADY GRILOVÁNÍ</span></div>
 <div class="feature-copy"><div class="feature-meta"><span>Průvodce</span><span>Grilování na uhlí</span><span>30. 11. 2026</span></div><h3>Jak začít s grilováním na dřevěném uhlí</h3><p>Bezpečný první oheň, přímá a nepřímá zóna, práce se žárem i teploměrem. Srozumitelně a krok za krokem.</p><a class="btn" href="/grilovani-na-drevenem-uhli/">Přečíst článek <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></div>
 </article>
 </section>
-<section class="wrap" aria-labelledby="themes-title">
-<div class="section-head"><div><span class="overline">02 / Co řešíme</span><h2 id="themes-title">Tři směry. Jeden oheň.</h2></div></div>
-<div class="topics"><div class="topic"><span class="num">01 / TECHNIKY</span><h3>Ovládnout žár</h3><p>Rozpalování, přímé a nepřímé grilování, regulace teploty a chyby, které se dají napravit.</p></div><div class="topic"><span class="num">02 / VYBAVENÍ</span><h3>Vybírat s rozumem</h3><p>Výběr a péče o grily, náčiní a další vybavení. Bez předstíraných recenzí.</p></div><div class="topic"><span class="num">03 / KOLEM GRILU</span><h3>Víc než rošt</h3><p>Bylinky, příprava prostoru, údržba a praktičnost při venkovním vaření.</p></div></div>
+<section class="wrap categories" aria-labelledby="themes-title">
+  <div class="section-head"><div><span class="overline">Témata magazínu</span><h2 id="themes-title">Co tu najdeš</h2></div></div>
+  <div class="topics">
+    <div class="topic"><span class="num">01</span><h3>Techniky grilování</h3><p>Oheň, teploty, postupy a řešení běžných problémů.</p></div>
+    <div class="topic"><span class="num">02</span><h3>Grily a vybavení</h3><p>Výběr a údržba vybavení bez zbytečných marketingových frází.</p></div>
+    <div class="topic"><span class="num">03</span><h3>Kolem grilu</h3><p>Bylinky, venkovní vaření a praktické doplňky.</p></div>
+  </div>
+  <p class="editorial-note">Flambro je malý nezávislý projekt. Nové články přidáváme postupně a stavíme je na ověřitelných informacích. <strong>Další připravovaná témata:</strong> přímé a nepřímé grilování, brikety versus uhlí a regulace teploty.</p>
 </section>
-<section class="wrap" aria-labelledby="upcoming-title">
-<div class="upcoming"><div><span class="overline">03 / Na co se chystáme</span><h2 id="upcoming-title">Další témata jsou na cestě.</h2><p>Neodkazujeme na články, které ještě neexistují. Toto je pouze redakční plán, který se může změnit podle kvality podkladů.</p></div><ul><li>Přímé vs. nepřímé grilování</li><li>Brikety vs. dřevěné uhlí</li><li>Jak regulovat teplotu v grilu</li></ul></div>
-</section>
-<section class="wrap philosophy" aria-labelledby="philosophy-title"><span class="overline">Jak tvoříme</span><h2 id="philosophy-title" style="font-size:42px;margin:12px 0">Žádná továrna na články.</h2><p>Flambro je malý nezávislý projekt. Upřednostňujeme ověřitelná fakta, užitečná vysvětlení a otevřeně uváděné zdroje. Kde nemáme vlastní zkušenost nebo měření, netvrdíme opak.</p></section>
 </main>
 <footer class="footer"><div class="wrap"><span>© 2026 FLAMBRO · Chuť ohně</span><span><a href="/">Úvod</a> · <a href="/#prislusenstvi">Dřevěné truhlíky</a> · <a href="/#kontakt">Kontakt</a></span></div></footer>
 </body></html>
