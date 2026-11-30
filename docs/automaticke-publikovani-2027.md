@@ -53,3 +53,37 @@ Alternativa: přejít na GitHub Pages Actions build, který skládá pouze člá
 
 ### Podmínka vydání
 **Stav `approved` lze přiřadit pouze po kontrole doložitelnosti všech podstatných tvrzení. Není-li kontrola dokončena, automatické zveřejnění je zakázáno.** Ověřené zdroje a redakční kontrola mohou snížit riziko, ale neposkytují právní záruku. U složitých právních, produktových a bezpečnostních otázek je vhodné kvalifikované odborné posouzení.
+
+## Implementace publikační automatizace – 30. 11. 2026
+
+### Provozní řešení
+- `.github/workflows/flambro-publish.yml` kontroluje frontu denně v 09:30 v časové zóně Europe/Prague. Umožňuje také ruční spuštění v režimu preview (bez zápisu) nebo publish. Při změně fronty či kódu na main se kontrola spustí rovněž.
+- `.github/flambro/queue.json`: společná fronta devíti článků leden–březen. Návrhy zůstávají na větvích drafts/leden-2027, drafts/unor-2027 a drafts/brezen-2027. V okamžiku instalace mají všechny stav hold, žádný není schválený.
+- `tools/publish-queue.mjs` načte schválenou verzi pouze jako data z přesného commitu pracovní větve, ověří hash a skutečný úspěšný běh odpovídajícího vizuálního QA přes API GitHubu. `tools/plan-release.mjs` připraví veřejnou stránku, magazín a sitemap. U již vydaných článků ověřuje publikační záznamy.
+- Změny veřejných souborů a záznamů `.github/flambro/receipts.json` se uloží společným commitem na main. Žádné force push. Souběžná změna main způsobí bezpečné selhání a pozdější opakování.
+- Zachováno stávající GitHub Pages nastavení: legacy, main, /, flambro.cz. Po zápisu automatického commitu workflow výslovně vyžádá Pages build přes REST API a ověří, že byl sestaven konkrétní commit. Nevyžaduje další tajný klíč ani přepnutí Pages. Běžné ruční změny webu se nasazují dosavadním způsobem.
+- Pokud žádný článek není splatný a schválený, nevzniká obsahový commit. Pokud chybí potvrzený Pages build posledního commitu, lze požadavek opakovat.
+
+### Jak článek uvolnit do fronty
+V queue.json změnit hold na approved **pouze po doloženém redakčním schválení** a vyplnit approval:
+- ownerApproved, sourceReview, visualReview, safetyReview: true pouze pokud reálně splněno.
+- reviewedAt, validUntil: přesný ISO čas kontroly a její platnosti; u proměnlivých údajů kontrolu zopakovat před termínem. Záměrně není přednastaveno univerzální datum platnosti.
+- draftCommit: přesný 40místný Git commit návrhu, který patří do příslušné pracovní větve.
+- sha256: SHA-256 UTF-8 obsahu souboru v tomto commitu; získat například `git show COMMIT:CESTA | sha256sum`.
+- qaRunUrl: URL skutečného úspěšného workflow FLAMBRO draft visual QA pro stejnou větev a stejný commit; kód kontroluje API. Důkaz o ručním prohlédnutí screenshotů patří do evidence.
+- evidenceRef: odkaz nebo identifikace protokolu zdrojové a bezpečnostní revize a schválení vlastníkem.
+
+Nikdy nepoužívat syntetické testovací schválení jako skutečné. Když kontrola propadne nebo je změněn soubor, publikace se bezpečně zastaví. Pro bezpečné přeskočení problematického článku jej vrátit na hold a zaznamenat důvod. Redakční kalendář je pracovní přehled; skutečné datum a schválení řídí queue.json. Při záměrné opravě již publikovaného HTML je nutné společně prověřit a aktualizovat jeho publikační hash; jinak ochrana integrity zastaví další běh.
+
+### Ověřeno
+- Skutečný test oprávnění k vyžádání Pages buildu při zachování main a domény flambro.cz: https://github.com/radegasttomyscz/flambro/actions/runs/46501665035 (úspěch, API vrátilo queued).
+- CI simulace všech devíti termínů s reálným SHA-256, ochranou HOLD, expirace, duplicit, porušení integrity a opakovaným během: https://github.com/radegasttomyscz/flambro/actions/runs/46502126627 (úspěch; žádný zápis produkčního obsahu).
+- Skutečné vydání nového článku dosud neproběhlo. Úspěšný test simulace není potvrzením odborného schválení.
+
+### Omezení a obsluha
+Cron se může opozdit; u veřejného repozitáře může GitHub po 60 dnech nečinnosti plánovaný workflow deaktivovat. Kontrolovat Actions a zveřejněné URL; při potřebě lze použít ruční spuštění. Návrhy v pracovních větvích veřejného repozitáře nejsou tajné, pouze nejsou nasazeny na flambro.cz. Zůstává nutnost lidské redakční kontroly a ověření aktuálnosti zdrojů; automatizace sama neověří pravdivost textu.
+
+Dokumentace GitHub:
+- https://docs.github.com/en/rest/pages/pages#request-a-github-pages-build
+- https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+- https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows

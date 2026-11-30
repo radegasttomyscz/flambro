@@ -1,0 +1,107 @@
+// Flambro: explicit approval-gated publishing. Draft branches are DATA only.
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
+import { dirname } from "node:path";
+import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
+import assert from "node:assert/strict";
+import { planRelease } from "./plan-release.mjs";
+const mode = process.argv[2] || "--preview";
+assert.ok(["--test","--preview","--apply"].includes(mode), "Invalid mode");
+const root = ".github/flambro/";
+const read = p => readFileSync(p,"utf8");
+const digest = s => createHash("sha256").update(s,"utf8").digest("hex");
+const git = (...args) => execFileSync("git",args,{encoding:"utf8",maxBuffer:10*1024*1024}).trimEnd();
+const blob = (ref,path) => execFileSync("git",["show",ref+":"+path],{encoding:"utf8",maxBuffer:10*1024*1024});
+const queue = JSON.parse(read(root+"queue.json"));
+const receipts = JSON.parse(read(root+"receipts.json"));
+const magazine=read("magazin/index.html"), sitemap=read("sitemap.xml");
+const drafts={}, previous={receipts,files:{}}, now=new Date().toISOString();
+const repo="radegasttomyscz/flambro";
+if(mode==="--apply"){
+  assert.equal(process.env.GITHUB_REPOSITORY,repo);
+  assert.equal(process.env.GITHUB_REF,"refs/heads/main");
+  assert.ok(["schedule","workflow_dispatch","push"].includes(process.env.GITHUB_EVENT_NAME));
+  assert.equal(process.env.FLAMBRO_PUBLISH,"1");
+}
+for(const a of queue.articles){
+  assert.match(a.slug,/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+  assert.match(a.draftBranch,/^drafts\/(leden|unor|brezen|duben|kveten|cerven|cervenec|srpen|zari|rijen|listopad|prosinec)-2027$/);
+  assert.equal(a.draftPath,"redakcni-zasoba/2027/"+a.slug+"/index.html");
+  const dest=a.slug+"/index.html";
+  if(existsSync(dest)) previous.files[dest]=read(dest);
+  if(receipts[a.slug]) continue;
+  const branch="refs/remotes/origin/"+a.draftBranch;
+  if(mode==="--test"){
+    drafts[a.slug]=blob(branch,a.draftPath);
+    continue;
+  }
+  if(a.status!=="approved" || Date.parse(a.scheduledAt)>Date.parse(now)) continue;
+  const p=a.approval;
+  assert.ok(p,"Missing approval");
+  assert.match(p.draftCommit,/^[0-9a-f]{40}$/,"Missing exact approved commit");
+  git("merge-base","--is-ancestor",p.draftCommit,branch);
+  drafts[a.slug]=blob(p.draftCommit,a.draftPath);
+  const match=String(p.qaRunUrl).match(/^https:\/\/github\.com\/radegasttomyscz\/flambro\/actions\/runs\/(\d+)$/);
+  assert.ok(match,"Invalid QA link");
+  const token=process.env.GH_TOKEN;
+  assert.ok(token,"QA verification requires workflow token");
+  const response=await fetch("https://api.github.com/repos/"+repo+"/actions/runs/"+match[1],{headers:{Authorization:"Bearer "+token,Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"}});
+  assert.ok(response.ok,"Cannot verify QA run: "+response.status);
+  const run=await response.json();
+  assert.equal(run.conclusion,"success","QA did not pass");
+  assert.equal(run.head_sha,p.draftCommit,"QA does not match approved draft commit");
+  assert.ok(String(run.name).startsWith("FLAMBRO draft visual QA"),"Not the visual QA workflow");
+  assert.equal(run.head_branch,a.draftBranch,"QA branch mismatch");
+}
+const clone=x=>JSON.parse(JSON.stringify(x));
+if(mode==="--test"){
+  assert.equal(queue.articles.length,9);
+  assert.ok(queue.articles.every(a=>a.status==="hold" && a.approval===null));
+  assert.equal(Object.keys(receipts).length,0,"Initial test requires empty receipt history");
+  assert.equal(Object.keys(planRelease(queue,magazine,sitemap,drafts,"2027-03-30T10:00:00+02:00",digest).files).length,0);
+  const q=clone(queue);
+  for(const a of q.articles){
+    const t=Date.parse(a.scheduledAt);
+    a.status="approved";
+    a.approval={ownerApproved:true,sourceReview:true,visualReview:true,safetyReview:true,reviewedAt:new Date(t-86400000).toISOString(),validUntil:new Date(t+86400000).toISOString(),qaRunUrl:"https://github.com/radegasttomyscz/flambro/actions/runs/123",evidenceRef:"SYNTHETIC TEST ONLY",sha256:digest(drafts[a.slug])};
+  }
+  assert.equal(Object.keys(planRelease(q,magazine,sitemap,drafts,"2027-01-07T09:29:59+01:00",digest).files).length,0);
+  assert.throws(()=>planRelease(q,magazine,sitemap,{...drafts,[q.articles[0].slug]:drafts[q.articles[0].slug]+" "},q.articles[0].scheduledAt,digest),/Unapproved content version/);
+  const bad=clone(q);bad.articles[0].approval.safetyReview=false;
+  assert.throws(()=>planRelease(bad,magazine,sitemap,drafts,q.articles[0].scheduledAt,digest),/Missing approval gates/);
+  assert.throws(()=>planRelease(q,magazine,sitemap,drafts,"2027-01-10T09:30:00+01:00",digest),/Approval expired/);
+  let mag=magazine,map=sitemap,prev={receipts:{},files:{}};
+  for(const a of q.articles){
+    const out=planRelease(q,mag,map,drafts,a.scheduledAt,digest,prev);
+    assert.equal(Object.keys(out.files).length,3);
+    const path=a.slug+"/index.html";
+    assert.ok(out.files[path].includes('target="_blank" rel="sponsored nofollow noopener noreferrer"'));
+    assert.ok(!out.files[path].includes("noindex"));
+    mag=out.files["magazin/index.html"];map=out.files["sitemap.xml"];
+    prev={receipts:out.receipts,files:{...prev.files,[path]:out.files[path]}};
+    console.log("PASS synthetic publication:",a.scheduledAt,a.slug);
+  }
+  assert.equal(Object.keys(prev.receipts).length,9);
+  assert.ok(mag.includes('<div class="count">10 článků</div>'));
+  for(const a of q.articles){
+    assert.equal(map.split("<loc>https://flambro.cz/"+a.slug+"/</loc>").length,2);
+    assert.equal(mag.split('href="/'+a.slug+'/"').length,2);
+  }
+  assert.equal(Object.keys(planRelease(q,mag,map,drafts,"2027-04-01T10:00:00+02:00",digest,prev).files).length,0);
+  assert.throws(()=>planRelease(q,mag,map,drafts,"2027-04-01T10:00:00+02:00",digest),/without verified receipt/);
+  assert.throws(()=>planRelease(q,mag,map,drafts,"2027-04-01T10:00:00+02:00",digest,{receipts:prev.receipts,files:{...prev.files,[q.articles[0].slug+"/index.html"]:"corrupt"}}),/Published receipt conflicts/);
+  console.log("PASS 9 successive releases, HOLD, approval gates, expiry, SHA-256, canonical, footer, magazine, sitemap, retry, corruption. No writes.");
+}else{
+  const result=planRelease(queue,magazine,sitemap,drafts,now,digest,previous);
+  console.log(JSON.stringify(result.report,null,2));
+  if(mode==="--apply" && Object.keys(result.files).length){
+    for(const [path,html] of Object.entries(result.files)){
+      assert.ok(path==="magazin/index.html"||path==="sitemap.xml"||queue.articles.some(a=>path===a.slug+"/index.html"),"Unexpected output path");
+      mkdirSync(dirname(path),{recursive:true});writeFileSync(path,html);
+    }
+    writeFileSync(root+"receipts.json",JSON.stringify(result.receipts,null,2)+"\n");
+    console.log("Prepared",Object.keys(result.files).length,"public files; workflow will commit and request Pages build.");
+  }else{
+    console.log("No production files written.");
+  }
+}
