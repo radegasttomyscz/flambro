@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- SEO -->
-  <title>FLAMBRO – Příslušenství ke grilování | Uherský Brod</title>
-  <meta name="description" content="Flambro – ručně vyráběné příslušenství ke grilování z Uherského Brodu. Dřevěné truhlíky na bylinky a rostliny, ideální ke grilu i do kuchyně. Osobní odběr UB, doprava ČR." />
+  <title>FLAMBRO – Grilování bez zbytečných řečí</title>
+  <meta name="description" content="FLAMBRO: praktický magazín o grilování, technikách, vybavení a bezpečném vaření venku. Také dřevěné truhlíky ručně vyráběné v Uherském Brodě." />
   <meta name="keywords" content="příslušenství ke grilování Uherský Brod, gril Uherský Brod, dřevěné truhlíky bylinky, bedýnky na rostliny, ruční výroba gril, Flambro" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://flambro.cz/" />
@@ -15,7 +15,7 @@
   <meta property="og:type"        content="website" />
   <meta property="og:url"         content="https://flambro.cz/" />
   <meta property="og:title"       content="FLAMBRO – Příslušenství ke grilování | Uherský Brod" />
-  <meta property="og:description" content="Ručně vyráběné příslušenství ke grilování z Uherského Brodu. Dřevěné truhlíky na bylinky a rostliny ke grilu i do kuchyně." />
+  <meta property="og:description" content="Praktické návody a užitečné informace o grilování. Dřevěné truhlíky z vlastní dílny." />
   <meta property="og:locale"      content="cs_CZ" />
   <meta property="og:image"       content="https://flambro.cz/logo.webp" />
   <meta property="og:image:width" content="1024" />
@@ -306,6 +306,14 @@
       .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
       .gallery-main { aspect-ratio: 4/3; }
     }
+    .magazine-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:1.25rem}
+    .magazine-feature,.magazine-topics{background:var(--ash);border:1px solid rgba(212,78,26,.2);padding:2rem;border-radius:4px}
+    .magazine-feature h3,.magazine-topics h3{font-family:var(--font-display);font-weight:400;line-height:1.1;letter-spacing:.05em}
+    .magazine-feature h3{font-size:clamp(2rem,4vw,3rem);margin:.65rem 0 1rem}
+    .magazine-feature p,.magazine-topics p{color:var(--warm);margin-bottom:1rem}
+    .magazine-topics h3{font-size:2rem;margin-bottom:1rem}
+    .magazine-topics p{padding-bottom:.8rem;border-bottom:1px solid rgba(196,180,159,.14)}
+    @media(max-width:750px){.magazine-grid{grid-template-columns:1fr}.magazine-feature,.magazine-topics{padding:1.35rem}}
   </style>
 </head>
 <body>
@@ -339,8 +347,9 @@
       <span class="nav-logo-text">FLAMBRO</span>
     </a>
     <ul class="nav-links">
-      <li><a href="#o-nas">O nás</a></li>
-      <li><a href="#prislusenstvi">Příslušenství</a></li>
+      <li><a href="#magazin">Magazín</a></li>
+      <li><a href="#o-nas">O projektu</a></li>
+      <li><a href="#prislusenstvi">Truhlíky</a></li>
       <li><a href="#kontakt">Kontakt</a></li>
     </ul>
   </div>
@@ -355,11 +364,10 @@
   <h1 class="hero-brand">FLAMBRO</h1>
   <p class="hero-sub">Chuť ohně</p>
   <p class="hero-tagline">
-    Věci, které vznikají ručně – kus po kusu. Žádná sériová výroba,<br>
-    žádné úplně stejné kusy. Jen to, co nám zrovna dává smysl.
+    Grilování bez zbytečných řečí. Poctivé postupy, srozumitelné návody<br> a informace, které mají skutečnou hodnotu.
   </p>
   <div class="hero-cta">
-    <a class="btn btn-primary" href="#prislusenstvi">Zobrazit příslušenství</a>
+    <a class="btn btn-primary" href="#magazin">Prohlédnout magazín</a>
     <a class="btn btn-outline" href="#kontakt">Napsat nám</a>
   </div>
 </section>
@@ -372,34 +380,52 @@
       <h2 class="section-title">Jsme<br>FLAMBRO.</h2>
       <div class="divider"></div>
       <p style="font-size:1.1rem; color:var(--warm); max-width:580px;">
-        Začínali jsme s grily. Dnes nabízíme příslušenství ke grilování a věci do domácnosti,
-        které vznikají ručně a s hlavou. Vyrábíme z Uherského Brodu – pomalu, postupně,
-        bez kompromisů.
+        Flambro začalo jako nápad na vlastní značku grilů a ruční výrobky. Dnes z něj postupně vzniká český magazín o grilování. Chceme méně článků, ale kvalitních – s jasnými zdroji, praktickými postupy a bez vymyšlených testů. Vedle magazínu dál nabízíme ručně vyráběné truhlíky z Uherského Brodu.
       </p>
     </div>
     <div class="o-nas-values reveal">
       <div class="value-item">
         <div class="value-icon">🪵</div>
-        <div><h4>Ruční výroba</h4><p>Žádná linka. Každý kus prochází rukama, ne strojem.</p></div>
+        <div><h4>Praktické návody</h4><p>Konkrétní postupy a vysvětlení bez zbytečné omáčky.</p></div>
       </div>
       <div class="value-item">
         <div class="value-icon">🔥</div>
-        <div><h4>Podle sebe</h4><p>Vyrábíme věci, které sami reálně používáme u ohně i doma.</p></div>
+        <div><h4>Otevřené zdroje</h4><p>Odborné informace průběžně ověřujeme a uvádíme jejich původ.</p></div>
       </div>
       <div class="value-item">
         <div class="value-icon">🌿</div>
-        <div><h4>Postupně</h4><p>Nabídka roste organicky – jen to, co má smysl a co děláme dobře.</p></div>
+        <div><h4>Kvalita před kvantitou</h4><p>Neplníme web články jen kvůli počtu nebo SEO.</p></div>
       </div>
     </div>
   </div>
 </section>
 
+<!-- MAGAZÍN -->
+<section id="magazin" style="border-top:1px solid rgba(212,78,26,.17);border-bottom:1px solid rgba(212,78,26,.17)">
+<div class="section-inner">
+<span class="section-label">Magazín Flambro</span>
+<h2 class="section-title">Grilování, které dává smysl.</h2><div class="divider"></div>
+<p style="color:var(--warm);max-width:680px;margin-bottom:2rem">První odborný průvodce je na světě. Další témata připravujeme postupně: techniky, vybavení i praktické rady kolem grilu.</p>
+<div class="magazine-grid">
+<article class="magazine-feature">
+<span class="section-label">První průvodce · Základy</span>
+<h3>Jak začít s grilováním na dřevěném uhlí</h3>
+<p>Rozžhavení paliva, přímá a nepřímá zóna, práce s teplotou a bezpečnost krok za krokem.</p>
+<a class="btn btn-primary" href="/grilovani-na-drevenem-uhli/">Přečíst průvodce</a>
+</article>
+<div class="magazine-topics">
+<h3>Co na webu najdeš</h3>
+<p><strong>🔥 Techniky grilování</strong><br>Postupy, uhlí a regulace žáru.</p>
+<p><strong>🛠 Vybavení</strong><br>Jak vybírat bez reklamních frází.</p>
+<p><strong>🌿 Kolem grilu</strong><br>Bylinky, údržba a venkovní prostor.</p>
+<small style="color:var(--warm)">Další články teprve připravujeme. Nepředstíráme, že už jsou hotové.</small>
+</div></div></div></section>
 <!-- PŘÍSLUŠENSTVÍ -->
 <section id="prislusenstvi">
   <div class="section-inner">
     <div class="reveal">
-      <span class="section-label">Příslušenství</span>
-      <h2 class="section-title">Co teď nabízíme</h2>
+      <span class="section-label">Z naší dílny</span>
+      <h2 class="section-title">Dřevěné truhlíky</h2>
       <div class="divider"></div>
     </div>
 
@@ -494,7 +520,7 @@
     -->
 
     <p class="note reveal" style="text-align:center; margin-top:2rem;">
-      Do budoucna se mohou objevit další doplňky – vždy jen to, co sami používáme a co dává smysl.
+      Truhlíky zůstávají v nabídce vedle magazínu. Další výrobky nyní nepřipravujeme.
     </p>
   </div>
 </section>
