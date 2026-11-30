@@ -100,6 +100,105 @@
       "status": "hold",
       "approval": null,
       "reason": "Návrh; čeká na redakční, bezpečnostní a vizuální kontrolu a schválení."
+    },
+    {
+      "slug": "jak-grilovat-kureci-maso",
+      "title": "Jak grilovat kuřecí maso: od přípravy po kontrolu propečení",
+      "description": "Kuřecí prsa, stehna a další porce na grilu. Jak připravit maso, zvolit zónu žáru, měřit vnitřní teplotu a předejít křížové kontaminaci.",
+      "scheduledAt": "2027-04-07T09:30:00+02:00",
+      "draftBranch": "drafts/duben-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-grilovat-kureci-maso/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na finální kontrolu jednotlivých tvrzení, bezpečnostní a vizuální QA, schválení a ověření aktuálnosti."
+    },
+    {
+      "slug": "jak-grilovat-steak",
+      "title": "Jak grilovat steak: žár, propečení a odpočinek",
+      "description": "Praktický průvodce přípravou hovězího steaku, dvěma zónami grilu, měřením vnitřní teploty a bezpečným odpočinkem masa.",
+      "scheduledAt": "2027-04-17T09:30:00+02:00",
+      "draftBranch": "drafts/duben-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-grilovat-steak/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na finální kontrolu jednotlivých tvrzení, bezpečnostní a vizuální QA, schválení a ověření aktuálnosti."
+    },
+    {
+      "slug": "proc-se-maso-lepi-na-grilovaci-rost",
+      "title": "Proč se maso lepí na grilovací rošt a jak tomu předcházet",
+      "description": "Diagnostika přilepeného masa na grilu: předehřátí, čistota roštu, olej, intenzita žáru a správný okamžik obracení.",
+      "scheduledAt": "2027-04-27T09:30:00+02:00",
+      "draftBranch": "drafts/duben-2027",
+      "draftPath": "redakcni-zasoba/2027/proc-se-maso-lepi-na-grilovaci-rost/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na finální kontrolu jednotlivých tvrzení, bezpečnostní a vizuální QA, schválení a ověření aktuálnosti."
+    },
+    {
+      "slug": "teploty-masa-pri-grilovani",
+      "title": "Teploty masa při grilování: praktický přehled pro domácí přípravu",
+      "description": "Přehled doporučených minimálních vnitřních teplot masa podle FoodSafety.gov, rozdíl mezi teplotou roštu a potraviny a správná kontrola sondou.",
+      "scheduledAt": "2027-05-07T09:30:00+02:00",
+      "draftBranch": "drafts/kveten-2027",
+      "draftPath": "redakcni-zasoba/2027/teploty-masa-pri-grilovani/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na finální kontrolu jednotlivých tvrzení, bezpečnostní a vizuální QA, schválení a ověření aktuálnosti."
+    },
+    {
+      "slug": "jak-grilovat-zeleninu",
+      "title": "Jak grilovat zeleninu, aby se nepálila a zůstala podle vašich představ",
+      "description": "Grilovaná zelenina krok za krokem: příprava, velikost kousků, jemné potření olejem, rozložení žáru a kontrola měkkosti.",
+      "scheduledAt": "2027-05-17T09:30:00+02:00",
+      "draftBranch": "drafts/kveten-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-grilovat-zeleninu/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na finální kontrolu jednotlivých tvrzení, bezpečnostní a vizuální QA, schválení a ověření aktuálnosti."
+    },
+    {
+      "slug": "proc-gril-kouri-a-vznikaji-plameny",
+      "title": "Proč gril kouří, hoří v něm tuk a vznikají plameny",
+      "description": "Jak rozlišit běžný kouř od nebezpečného hoření tuku, předcházet vzplanutí a kdy grilování ukončit. Bezpečnostní rady HZS a pokyny výrobců.",
+      "scheduledAt": "2027-05-27T09:30:00+02:00",
+      "draftBranch": "drafts/kveten-2027",
+      "draftPath": "redakcni-zasoba/2027/proc-gril-kouri-a-vznikaji-plameny/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na finální kontrolu jednotlivých tvrzení, bezpečnostní a vizuální QA, schválení a ověření aktuálnosti."
+    },
+    {
+      "slug": "kolik-jidla-na-grilovaci-party",
+      "title": "Kolik masa a dalšího jídla připravit na grilovací párty",
+      "description": "Vlastní plán množství masa, příloh a pečiva podle hostů, zvoleného menu a kapacity grilu. Vzorový výpočet a bezpečné skladování.",
+      "scheduledAt": "2027-06-07T09:30:00+02:00",
+      "draftBranch": "drafts/cerven-2027",
+      "draftPath": "redakcni-zasoba/2027/kolik-jidla-na-grilovaci-party/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na finální kontrolu jednotlivých tvrzení, bezpečnostní a vizuální QA, schválení a ověření aktuálnosti."
+    },
+    {
+      "slug": "jak-grilovat-burgery",
+      "title": "Jak grilovat burgery: maso, tvarování a bezpečné propečení",
+      "description": "Hovězí burger na grilu od výběru mletého masa a tvarování placek až po měření vnitřní teploty, hygienu a servírování.",
+      "scheduledAt": "2027-06-17T09:30:00+02:00",
+      "draftBranch": "drafts/cerven-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-grilovat-burgery/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na finální kontrolu jednotlivých tvrzení, bezpečnostní a vizuální QA, schválení a ověření aktuálnosti."
+    },
+    {
+      "slug": "jak-bezpecne-grilovat-na-zahrade-a-terase",
+      "title": "Jak bezpečně grilovat na zahradě a terase",
+      "description": "Výběr bezpečného venkovního stanoviště, dohled nad grilem, práce s palivem, vítr, ochrana před požárem a kontrola po vychladnutí.",
+      "scheduledAt": "2027-06-27T09:30:00+02:00",
+      "draftBranch": "drafts/cerven-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-bezpecne-grilovat-na-zahrade-a-terase/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na finální kontrolu jednotlivých tvrzení, bezpečnostní a vizuální QA, schválení a ověření aktuálnosti."
     }
   ]
 }
