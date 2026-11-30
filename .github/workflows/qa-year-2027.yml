@@ -1,0 +1,39 @@
+name: FLAMBRO annual visual audit (never publish)
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  visual:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'automation/full-year-2027'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        month: [leden, unor, brezen, duben, kveten, cerven, cervenec, srpen, zari, rijen, listopad, prosinec]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: audit-tools
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: drafts/${{ matrix.month }}-2027
+          path: draft
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - run: python audit-tools/tools/qa-year-2027.py draft
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: visual-${{ matrix.month }}-2027
+          path: draft/qa-vystupy/
+          if-no-files-found: warn
+          retention-days: 30
