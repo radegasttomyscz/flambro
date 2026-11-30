@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "timezone": "Europe/Prague",
+  "articles": [
+    {
+      "slug": "prime-vs-neprime-grilovani",
+      "title": "Přímé vs. nepřímé grilování: kdy použít kterou metodu",
+      "description": "Přímý a nepřímý žár v grilu: názorné vysvětlení, uspořádání paliva, kombinace obou metod a chyby, kterým se vyhnout.",
+      "scheduledAt": "2027-01-07T09:30:00+01:00",
+      "draftBranch": "drafts/leden-2027",
+      "draftPath": "redakcni-zasoba/2027/prime-vs-neprime-grilovani/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Redakčně revidováno; čeká na aktuálnost, schválení a potvrzení QA přesné verze."
+    },
+    {
+      "slug": "drevene-uhli-vs-brikety",
+      "title": "Dřevěné uhlí vs. brikety: jaké palivo zvolit do grilu",
+      "description": "Jaký je rozdíl mezi dřevěným uhlím a grilovacími briketami? Srovnání struktury, použití, chování při hoření a praktická kritéria výběru.",
+      "scheduledAt": "2027-01-17T09:30:00+01:00",
+      "draftBranch": "drafts/leden-2027",
+      "draftPath": "redakcni-zasoba/2027/drevene-uhli-vs-brikety/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Redakčně revidováno; čeká na aktuálnost, schválení a potvrzení QA přesné verze."
+    },
+    {
+      "slug": "jak-rozpalit-gril-podpalovaci-komin",
+      "title": "Jak rozpálit gril pomocí podpalovacího komína: postup a bezpečnost",
+      "description": "Podpalovací komín krok za krokem: příprava, zapálení, poznání rozžhaveného uhlí, přesypání paliva a bezpečnostní chyby.",
+      "scheduledAt": "2027-01-27T09:30:00+01:00",
+      "draftBranch": "drafts/leden-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-rozpalit-gril-podpalovaci-komin/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Redakčně revidováno; čeká na aktuálnost, schválení a potvrzení QA přesné verze."
+    },
+    {
+      "slug": "jak-regulovat-teplotu-v-grilu-na-uhli",
+      "title": "Jak regulovat teplotu v grilu na dřevěné uhlí",
+      "description": "Jak ovládat žár v kotlovém grilu: množství paliva, průduchy, poklop, měření teploty a bezpečná diagnostika nejčastějších problémů.",
+      "scheduledAt": "2027-02-07T09:30:00+01:00",
+      "draftBranch": "drafts/unor-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-regulovat-teplotu-v-grilu-na-uhli/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na redakční, bezpečnostní a vizuální kontrolu a schválení."
+    },
+    {
+      "slug": "gril-na-uhli-plyn-nebo-elektrinu",
+      "title": "Gril na uhlí, plyn nebo elektřinu? Jak vybrat správný zdroj žáru",
+      "description": "Srovnání grilů na uhlí, plyn a elektřinu podle způsobu obsluhy, nároků na prostor, zdroje energie a údržby.",
+      "scheduledAt": "2027-02-17T09:30:00+01:00",
+      "draftBranch": "drafts/unor-2027",
+      "draftPath": "redakcni-zasoba/2027/gril-na-uhli-plyn-nebo-elektrinu/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na redakční, bezpečnostní a vizuální kontrolu a schválení."
+    },
+    {
+      "slug": "jak-vybrat-prvni-zahradni-gril",
+      "title": "Jak vybrat první zahradní gril: praktický průvodce před nákupem",
+      "description": "Kontrolní seznam pro výběr prvního zahradního grilu: rozměry, plocha roštu, konstrukce, bezpečné místo, servis a celkový rozpočet.",
+      "scheduledAt": "2027-02-27T09:30:00+01:00",
+      "draftBranch": "drafts/unor-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-vybrat-prvni-zahradni-gril/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na redakční, bezpečnostní a vizuální kontrolu a schválení."
+    },
+    {
+      "slug": "jak-vycistit-gril-po-zime",
+      "title": "Jak vyčistit gril po zimě a připravit ho na sezónu",
+      "description": "Předsezónní kontrolní seznam pro gril na uhlí, plyn a elektřinu. Bezpečné čištění, kontrola stavu a příprava před prvním použitím.",
+      "scheduledAt": "2027-03-07T09:30:00+01:00",
+      "draftBranch": "drafts/brezen-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-vycistit-gril-po-zime/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na redakční, bezpečnostní a vizuální kontrolu a schválení."
+    },
+    {
+      "slug": "jak-vybrat-grilovaci-teplomer",
+      "title": "Jak vybrat grilovací teploměr: typy sond a správné měření",
+      "description": "Rozdíly mezi vpichovým a průběžným teploměrem, umístění sondy, důležité parametry a kontrola měření při grilování.",
+      "scheduledAt": "2027-03-17T09:30:00+01:00",
+      "draftBranch": "drafts/brezen-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-vybrat-grilovaci-teplomer/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na redakční, bezpečnostní a vizuální kontrolu a schválení."
+    },
+    {
+      "slug": "co-potrebuji-ke-grilovani",
+      "title": "Co skutečně potřebujete ke grilování: základní výbava bez zbytečností",
+      "description": "Praktický seznam pomůcek ke grilu: ochranné rukavice, náčiní, teploměr, čisticí prostředky a výbava podle typu grilu.",
+      "scheduledAt": "2027-03-27T09:30:00+01:00",
+      "draftBranch": "drafts/brezen-2027",
+      "draftPath": "redakcni-zasoba/2027/co-potrebuji-ke-grilovani/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na redakční, bezpečnostní a vizuální kontrolu a schválení."
+    }
+  ]
+}
