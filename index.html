@@ -7,7 +7,7 @@
   <!-- SEO -->
   <title>FLAMBRO – Grilování bez zbytečných řečí</title>
   <meta name="description" content="FLAMBRO: praktický magazín o grilování, technikách, vybavení a bezpečném vaření venku. Také dřevěné truhlíky ručně vyráběné v Uherském Brodě." />
-  <meta name="keywords" content="příslušenství ke grilování Uherský Brod, gril Uherský Brod, dřevěné truhlíky bylinky, bedýnky na rostliny, ruční výroba gril, Flambro" />
+
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://flambro.cz/" />
 
@@ -18,29 +18,52 @@
   <meta property="og:description" content="Praktické návody a užitečné informace o grilování. Dřevěné truhlíky z vlastní dílny." />
   <meta property="og:locale"      content="cs_CZ" />
   <meta property="og:image"       content="https://flambro.cz/logo.webp" />
-  <meta property="og:image:width" content="1024" />
-  <meta property="og:image:height" content="1024" />
   <meta property="og:image:alt"   content="Flambro – Chuť ohně" />
   <meta name="twitter:card"       content="summary" />
   <meta name="twitter:image"      content="https://flambro.cz/logo.webp" />
 
-  <!-- Structured data – LocalBusiness -->
+  <!-- Structured data – factual organization and website identity -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Flambro",
-    "description": "Ručně vyráběné příslušenství ke grilování a do domácnosti.",
-    "url": "https://flambro.cz",
-    "email": "flambro@email.cz",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Uherský Brod",
-      "addressCountry": "CZ"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://flambro.cz/#organization",
+      "name": "FLAMBRO",
+      "url": "https://flambro.cz/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://flambro.cz/logo.webp"
+      },
+      "email": "flambro@email.cz",
+      "description": "Český magazín o grilování a ručně vyráběné dřevěné truhlíky z Uherského Brodu."
     },
-    "areaServed": "CZ",
-    "priceRange": "Kč"
-  }
+    {
+      "@type": "WebSite",
+      "@id": "https://flambro.cz/#website",
+      "name": "FLAMBRO",
+      "url": "https://flambro.cz/",
+      "inLanguage": "cs",
+      "publisher": {
+        "@id": "https://flambro.cz/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://flambro.cz/#webpage",
+      "url": "https://flambro.cz/",
+      "name": "FLAMBRO – Grilování bez zbytečných řečí",
+      "inLanguage": "cs",
+      "isPartOf": {
+        "@id": "https://flambro.cz/#website"
+      },
+      "about": {
+        "@id": "https://flambro.cz/#organization"
+      }
+    }
+  ]
+}
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
