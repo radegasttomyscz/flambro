@@ -37,3 +37,19 @@ Alternativa: přejít na GitHub Pages Actions build, který skládá pouze člá
 2. Zvolit skladování draftů a automatizační variantu.
 3. Implementovat a otestovat publikování na testovacím článku.
 4. Teprve poté naplánovat první schválené články; ostatní zůstávají ve stavu plan.
+
+## Závazné pravidlo věcné správnosti a doložitelnosti — schváleno zadavatelem 30. 11. 2026
+
+**V článcích Flambro se nesmí publikovat žádné nedoložené, domnělé, zavádějící nebo pochybné faktické tvrzení. Pokud jej nelze spolehlivě ověřit, vypustit ho — nikoliv změkčit formulací „údajně“ nebo ho nechat bez zdroje.** Platí pro text, tabulky, titulky, schema.org, infografiky, produktová doporučení a sociální upoutávky.
+
+### Povinný postup před schválením
+1. Identifikovat všechna ověřitelná faktická tvrzení, zejména přesná čísla, časy, teploty, technické parametry, legislativu, zdravotní či požární bezpečnost, účinky přípravků, tvrzení o značkách a výhodnosti produktů.
+2. Pro důležitá tvrzení zajistit přímo dohledatelný důvěryhodný podklad (autor/instituce, název, URL či identifikace dokumentu, datum kontroly, konkrétní údaj). Přednost mají aktuální primární zdroje, předpisy, normy a oficiální návody. Ověřit, že zdroj konkrétní formulaci opravdu podporuje a platí pro ČR/EU, pokud se týká českého čtenáře.
+3. Rozlišit obecná fakta, doporučení výrobce, vlastní odzkoušené poznatky a odhady. Nevydávat převzaté informace za vlastní testy. Fotografie a ilustrace neprezentovat jako důkaz skutečného měření, pokud jím nejsou.
+4. U bezpečnosti grilu, požárů, potravin, zdraví, právních povinností a označení produktů použít zvlášť přísné posouzení. Rozdíly mezi jurisdikcemi či podmínkami výslovně vymezit. Při rozporu zdrojů nevybírat libovolné tvrzení; ověřit, rozpor uvést, nebo údaj vynechat.
+5. Při nedostatku spolehlivých zdrojů problematickou pasáž odstranit nebo celý článek pozdržet. Žádné automatické doplnění „pravděpodobných“ čísel nebo referencí pomocí AI.
+6. Před publikací a také před automatickým zveřejněním po delší prodlevě znovu prověřit časově proměnlivé údaje. V případě nejasností automatizaci zablokovat.
+7. Ke každému článku uchovat interní evidenci podkladů s datem kontroly a redakčním schválením; čtenáři zpřístupnit podstatné zdroje a vysvětlit metodiku. Po upozornění na chybu mít postup opravy či stažení.
+
+### Podmínka vydání
+**Stav `approved` lze přiřadit pouze po kontrole doložitelnosti všech podstatných tvrzení. Není-li kontrola dokončena, automatické zveřejnění je zakázáno.** Ověřené zdroje a redakční kontrola mohou snížit riziko, ale neposkytují právní záruku. U složitých právních, produktových a bezpečnostních otázek je vhodné kvalifikované odborné posouzení.
