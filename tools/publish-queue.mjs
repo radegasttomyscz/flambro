@@ -55,10 +55,11 @@ for(const a of queue.articles){
 }
 const clone=x=>JSON.parse(JSON.stringify(x));
 if(mode==="--test"){
-  assert.equal(queue.articles.length,9);
+  assert.ok(queue.articles.length>0, "Queue must not be empty");
+  const finalDate = new Date(Math.max(...queue.articles.map(a=>Date.parse(a.scheduledAt)))+7*86400000).toISOString();
   assert.ok(queue.articles.every(a=>a.status==="hold" && a.approval===null));
   assert.equal(Object.keys(receipts).length,0,"Initial test requires empty receipt history");
-  assert.equal(Object.keys(planRelease(queue,magazine,sitemap,drafts,"2027-03-30T10:00:00+02:00",digest).files).length,0);
+  assert.equal(Object.keys(planRelease(queue,magazine,sitemap,drafts,finalDate,digest).files).length,0);
   const q=clone(queue);
   for(const a of q.articles){
     const t=Date.parse(a.scheduledAt);
@@ -81,16 +82,17 @@ if(mode==="--test"){
     prev={receipts:out.receipts,files:{...prev.files,[path]:out.files[path]}};
     console.log("PASS synthetic publication:",a.scheduledAt,a.slug);
   }
-  assert.equal(Object.keys(prev.receipts).length,9);
-  assert.ok(mag.includes('<div class="count">10 článků</div>'));
+  assert.equal(Object.keys(prev.receipts).length,q.articles.length);
+  const expectedCount=q.articles.length+1;
+  assert.ok(mag.includes('<div class="count">'+expectedCount+' '+(expectedCount===1?"článek":expectedCount<=4?"články":"článků")+'</div>'));
   for(const a of q.articles){
     assert.equal(map.split("<loc>https://flambro.cz/"+a.slug+"/</loc>").length,2);
     assert.equal(mag.split('href="/'+a.slug+'/"').length,2);
   }
-  assert.equal(Object.keys(planRelease(q,mag,map,drafts,"2027-04-01T10:00:00+02:00",digest,prev).files).length,0);
-  assert.throws(()=>planRelease(q,mag,map,drafts,"2027-04-01T10:00:00+02:00",digest),/without verified receipt/);
-  assert.throws(()=>planRelease(q,mag,map,drafts,"2027-04-01T10:00:00+02:00",digest,{receipts:prev.receipts,files:{...prev.files,[q.articles[0].slug+"/index.html"]:"corrupt"}}),/Published receipt conflicts/);
-  console.log("PASS 9 successive releases, HOLD, approval gates, expiry, SHA-256, canonical, footer, magazine, sitemap, retry, corruption. No writes.");
+  assert.equal(Object.keys(planRelease(q,mag,map,drafts,finalDate,digest,prev).files).length,0);
+  assert.throws(()=>planRelease(q,mag,map,drafts,finalDate,digest),/without verified receipt/);
+  assert.throws(()=>planRelease(q,mag,map,drafts,finalDate,digest,{receipts:prev.receipts,files:{...prev.files,[q.articles[0].slug+"/index.html"]:"corrupt"}}),/Published receipt conflicts/);
+  console.log("PASS "+q.articles.length+" successive releases, HOLD, approval gates, expiry, SHA-256, canonical, footer, magazine, sitemap, retry, corruption. No writes.");
 }else{
   const result=planRelease(queue,magazine,sitemap,drafts,now,digest,previous);
   console.log(JSON.stringify(result.report,null,2));
