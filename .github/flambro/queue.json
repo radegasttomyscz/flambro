@@ -199,6 +199,204 @@
       "status": "hold",
       "approval": null,
       "reason": "Návrh; čeká na finální kontrolu jednotlivých tvrzení, bezpečnostní a vizuální QA, schválení a ověření aktuálnosti."
+    },
+    {
+      "slug": "jak-grilovat-ryby",
+      "title": "Jak grilovat ryby, aby se nerozpadaly",
+      "description": "Ryby na roštu: výběr řezu, příprava, obracení, měření teploty a čisté servírování.",
+      "scheduledAt": "2027-07-07T09:30:00+02:00",
+      "draftBranch": "drafts/cervenec-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-grilovat-ryby/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+    },
+    {
+      "slug": "jak-udrzet-stabilni-teplotu-pri-dlouhem-grilovani",
+      "title": "Jak udržet stabilní teplotu při dlouhém grilování",
+      "description": "Praktický záznam průběhu žáru, měření, plán paliva a řešení výkyvů při delším grilování.",
+      "scheduledAt": "2027-07-17T09:30:00+02:00",
+      "draftBranch": "drafts/cervenec-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-udrzet-stabilni-teplotu-pri-dlouhem-grilovani/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+    },
+    {
+      "slug": "rost-grilu-litina-nerez-smalt",
+      "title": "Rošt grilu: litina, nerez nebo smalt?",
+      "description": "Jak porovnat materiál a povrch grilovacího roštu podle návodu, údržby a kompatibility.",
+      "scheduledAt": "2027-07-27T09:30:00+02:00",
+      "draftBranch": "drafts/cervenec-2027",
+      "draftPath": "redakcni-zasoba/2027/rost-grilu-litina-nerez-smalt/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+    },
+    {
+      "slug": "low-and-slow-jak-zacit",
+      "title": "Low & Slow: co to je a jak začít",
+      "description": "Jak naplánovat delší nepřímou přípravu, měřit prostředí i pokrm a držet se ověřeného bezpečného postupu.",
+      "scheduledAt": "2027-08-07T09:30:00+02:00",
+      "draftBranch": "drafts/srpen-2027",
+      "draftPath": "redakcni-zasoba/2027/low-and-slow-jak-zacit/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+    },
+    {
+      "slug": "uzeni-na-grilu-jake-drevo",
+      "title": "Uzení na grilu: jaké dřevo použít a proč",
+      "description": "Výběr dřeva určeného pro uzení potravin, kompatibilita štěpek a kusů a bezpečnost teplého uzení.",
+      "scheduledAt": "2027-08-17T09:30:00+02:00",
+      "draftBranch": "drafts/srpen-2027",
+      "draftPath": "redakcni-zasoba/2027/uzeni-na-grilu-jake-drevo/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+    },
+    {
+      "slug": "jak-naplanovat-grilovani-pro-vice-lidi",
+      "title": "Grilování pro více lidí: jak naplánovat přípravu jídla",
+      "description": "Časový plán grilovacího setkání, várky, rozdělení rolí a bezpečné podávání.",
+      "scheduledAt": "2027-08-27T09:30:00+02:00",
+      "draftBranch": "drafts/srpen-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-naplanovat-grilovani-pro-vice-lidi/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+    },
+    {
+      "slug": "jak-vycistit-grilovaci-rost",
+      "title": "Jak správně vyčistit a udržovat grilovací rošt",
+      "description": "Údržba roštu po použití, volba pomůcek podle povrchu a kontrola poškození.",
+      "scheduledAt": "2027-09-07T09:30:00+02:00",
+      "draftBranch": "drafts/zari-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-vycistit-grilovaci-rost/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+    },
+    {
+      "slug": "nejcastejsi-chyby-pri-grilovani",
+      "title": "Nejčastější chyby při grilování a jak je napravit",
+      "description": "Praktická diagnostika problémů s přípravou grilu, žárem, hygienou a kontrolou propečení.",
+      "scheduledAt": "2027-09-17T09:30:00+02:00",
+      "draftBranch": "drafts/zari-2027",
+      "draftPath": "redakcni-zasoba/2027/nejcastejsi-chyby-pri-grilovani/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+    },
+    {
+      "slug": "jak-pestovat-bylinky-ke-grilovani",
+      "title": "Jak pěstovat bylinky ke grilování",
+      "description": "Pěstování kuchyňských bylinek v nádobách, výběr stanoviště, zálivka a sklizeň.",
+      "scheduledAt": "2027-09-27T09:30:00+02:00",
+      "draftBranch": "drafts/zari-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-pestovat-bylinky-ke-grilovani/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+    },
+    {
+      "slug": "jak-zazimovat-gril",
+      "title": "Jak zazimovat gril a správně ho skladovat",
+      "description": "Podzimní kontrola, čištění, bezpečné odpojení paliva a skladování grilu podle typu.",
+      "scheduledAt": "2027-10-07T09:30:00+02:00",
+      "draftBranch": "drafts/rijen-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-zazimovat-gril/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+    },
+    {
+      "slug": "grilovani-v-zime",
+      "title": "Dá se grilovat v zimě? Co se mění a na co si dát pozor",
+      "description": "Venkovní grilování v zimních podmínkách: žár, vítr, místo, dohled a kontrola teploty.",
+      "scheduledAt": "2027-10-17T09:30:00+02:00",
+      "draftBranch": "drafts/rijen-2027",
+      "draftPath": "redakcni-zasoba/2027/grilovani-v-zime/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+    },
+    {
+      "slug": "jak-prodlouzit-zivotnost-grilu",
+      "title": "Jak prodloužit životnost grilu: péče a kontrola bez zbytečných oprav",
+      "description": "Pravidelná údržba, šetrné čištění, náhradní díly a evidence stavu grilu.",
+      "scheduledAt": "2027-10-27T09:30:00+02:00",
+      "draftBranch": "drafts/rijen-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-prodlouzit-zivotnost-grilu/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+    },
+    {
+      "slug": "jak-vybrat-gril-jako-darek",
+      "title": "Jak vybrat gril jako dárek",
+      "description": "Nákupní checklist při výběru grilu pro druhého: prostor, obsluha, rozpočet, bezpečnost a servis.",
+      "scheduledAt": "2027-11-07T09:30:00+01:00",
+      "draftBranch": "drafts/listopad-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-vybrat-gril-jako-darek/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+    },
+    {
+      "slug": "grilovaci-prislusenstvi-jako-darek",
+      "title": "Grilovací příslušenství jako dárek: co má opravdu smysl",
+      "description": "Dárky podle potřeb majitele grilu: teploměr, náčiní, čisticí pomůcky a kompatibilní příslušenství.",
+      "scheduledAt": "2027-11-17T09:30:00+01:00",
+      "draftBranch": "drafts/listopad-2027",
+      "draftPath": "redakcni-zasoba/2027/grilovaci-prislusenstvi-jako-darek/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+    },
+    {
+      "slug": "kotlovy-gril-jak-funguje",
+      "title": "Kotlový gril: jak funguje a pro koho se hodí",
+      "description": "Princip kotlového grilu na uhlí, práce s poklopem, dvě zóny a kritéria vhodnosti.",
+      "scheduledAt": "2027-11-27T09:30:00+01:00",
+      "draftBranch": "drafts/listopad-2027",
+      "draftPath": "redakcni-zasoba/2027/kotlovy-gril-jak-funguje/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+    },
+    {
+      "slug": "jak-pripravit-grilovani-v-chladnem-pocasi",
+      "title": "Jak připravit grilování v chladném počasí",
+      "description": "Praktický plán zimní přípravy jídla: kontrola počasí, stanoviště, práce po dávkách a čisté podávání.",
+      "scheduledAt": "2027-12-07T09:30:00+01:00",
+      "draftBranch": "drafts/prosinec-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-pripravit-grilovani-v-chladnem-pocasi/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+    },
+    {
+      "slug": "jak-vybrat-prenosny-gril",
+      "title": "Jak vybrat přenosný gril na cesty a menší zahradu",
+      "description": "Přenosný gril podle hmotnosti, transportních rozměrů, paliva, stability a povoleného místa provozu.",
+      "scheduledAt": "2027-12-17T09:30:00+01:00",
+      "draftBranch": "drafts/prosinec-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-vybrat-prenosny-gril/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+    },
+    {
+      "slug": "jak-naplanovat-grilovaci-vybaveni-na-dalsi-sezonu",
+      "title": "Jak si naplánovat vlastní grilovací vybavení na další sezónu",
+      "description": "Inventura grilu a příslušenství, plán údržby a nákupů na další sezónu podle skutečných potřeb.",
+      "scheduledAt": "2027-12-27T09:30:00+01:00",
+      "draftBranch": "drafts/prosinec-2027",
+      "draftPath": "redakcni-zasoba/2027/jak-naplanovat-grilovaci-vybaveni-na-dalsi-sezonu/index.html",
+      "status": "hold",
+      "approval": null,
+      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
     }
   ]
 }
