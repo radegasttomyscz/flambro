@@ -1,0 +1,22 @@
+name: FLAMBRO Pages build permission probe
+on:
+  pull_request:
+    branches: [qa/publishing-2027]
+permissions: {}
+jobs:
+  probe:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'automation/publishing-2027'
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      contents: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Check existing Pages source and request rebuild of current main only
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/pages" --jq '{build_type, source, cname}'
+          test "$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.build_type')" = legacy
+          test "$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.source.branch')" = main
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq '{status,url}'
