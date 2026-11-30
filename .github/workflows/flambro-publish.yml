@@ -1,0 +1,137 @@
+name: FLAMBRO automatické publikování
+on:
+  schedule:
+    - cron: '30 9 * * *'
+      timezone: Europe/Prague
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'preview = pouze kontrola; publish = skutečné vydání schválených článků'
+        type: choice
+        options: [preview, publish]
+        default: preview
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/flambro-publish.yml'
+      - '.github/flambro/queue.json'
+      - 'tools/publish-queue.mjs'
+      - 'tools/plan-release.mjs'
+  pull_request:
+    branches: [qa/publishing-2027, main]
+permissions: {}
+concurrency:
+  group: flambro-publish-${{ github.event_name == 'pull_request' && 'qa' || 'production' }}
+  cancel-in-progress: false
+jobs:
+  test:
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'automation/publishing-2027'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Simulate every Q1 release (no writes)
+        run: node tools/publish-queue.mjs --test
+      - name: Real queue preview (no writes)
+        run: node tools/publish-queue.mjs --preview
+  preview:
+    if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.mode == 'preview'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preview actual queue (no writes)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node tools/publish-queue.mjs --preview
+  publish:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'publish'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: write
+      pages: write
+      actions: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify unchanged production Pages configuration
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/pages" --jq '{build_type, source, cname}'
+          test "$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.build_type')" = legacy
+          test "$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.source.branch')" = main
+          test "$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.source.path')" = /
+          test "$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.cname')" = flambro.cz
+      - name: Prepare only due, fully approved articles
+        env:
+          FLAMBRO_PUBLISH: '1'
+        run: node tools/publish-queue.mjs --apply
+      - name: Commit public files and receipts atomically
+        run: |
+          set -euo pipefail
+          git add -- .github/flambro/receipts.json magazin/index.html sitemap.xml
+          node -e 'for (const slug of Object.keys(JSON.parse(require("fs").readFileSync(".github/flambro/receipts.json","utf8")))) { if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) throw Error("Invalid slug"); console.log(slug+"/index.html") }' > "$RUNNER_TEMP/flambro-paths"
+          while IFS= read -r path; do git add -- "$path"; done < "$RUNNER_TEMP/flambro-paths"
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Publish approved Flambro articles"
+            git push origin HEAD:refs/heads/main
+          else
+            echo "No approved publication due; no content commit."
+          fi
+      - name: Explicitly request Pages build if necessary; verify target commit
+        run: |
+          set -euo pipefail
+          target="$(git rev-parse HEAD)"
+          latest="$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest")"
+          if [ "$(jq -r '.commit' <<< "$latest")" = "$target" ] && [ "$(jq -r '.status' <<< "$latest")" = built ]; then
+            echo "Pages already built exact target $target."
+            exit 0
+          fi
+          status="$(jq -r '.status' <<< "$latest")"
+          if [ "$(jq -r '.commit' <<< "$latest")" != "$target" ] || { [ "$status" != queued ] && [ "$status" != building ]; }; then
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq '{status,url}'
+          fi
+          for i in $(seq 1 24); do
+            latest="$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest")"
+            status="$(jq -r '.status' <<< "$latest")"
+            commit="$(jq -r '.commit' <<< "$latest")"
+            echo "Pages status: $status / $commit"
+            if [ "$commit" = "$target" ] && [ "$status" = built ]; then
+              echo "PASS: exact Pages target $target built."
+              exit 0
+            fi
+            if [ "$commit" = "$target" ] && [ "$status" = errored ]; then
+              jq -r '.error.message' <<< "$latest"
+              exit 1
+            fi
+            sleep 15
+          done
+          echo "Pages build not confirmed; the next scheduled or manual run can retry."
+          exit 1
