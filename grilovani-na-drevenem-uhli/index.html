@@ -52,19 +52,30 @@ a{color:#f18a52}a:hover{color:#ffb081}header{position:sticky;top:0;z-index:5;bac
 <figure class="diagram" aria-labelledby="zone-diagram-title">
 <div class="diagram-header"><strong id="zone-diagram-title">Jak rozdělit žár v kotlovém grilu</strong><span>Schéma / Pohled shora</span></div>
 <div class="diagram-visual">
-<svg viewBox="0 0 520 285" role="img" aria-labelledby="zone-svg-title zone-svg-desc">
-<title id="zone-svg-title">Dvě zóny v kulatém grilu</title>
-<desc id="zone-svg-desc">Kruh představuje gril: vlevo je vyznačené žhavé uhlí pod roštem, vpravo část bez uhlí. Mezi zónami je dělící čára.</desc>
-<defs><clipPath id="grill-mask"><circle cx="259" cy="140" r="113"/></clipPath><pattern id="grate" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M0 0H17 M0 0V17" stroke="#C4B49F" stroke-opacity=".22" stroke-width="1"/></pattern></defs>
-<circle cx="259" cy="140" r="122" fill="#0F0E0D" stroke="#8A6551" stroke-width="3"/><g clip-path="url(#grill-mask)"><rect x="146" y="27" width="113" height="226" fill="#472219"/>
-<g fill="#D44E1A" stroke="#E8701A" stroke-width="1.5">
-<path d="M163 47l16-9 12 16-10 14-18-2z"/><path d="M213 40l23 8-7 21-21-5z"/><path d="M170 91l24-12 11 19-16 20-23-8z"/><path d="M217 85l21-12 14 22-12 17-22-5z"/><path d="M155 135l25-13 18 19-14 26-28-6z"/><path d="M208 128l28-11 12 24-19 18-21-7z"/><path d="M169 183l23-16 16 22-11 23-26-5z"/><path d="M215 179l24-15 13 27-16 19-23-8z"/><path d="M181 219l20-13 16 22-15 21-20-10z"/><path d="M229 222l17-13 15 24-22 14z"/></g>
-<rect x="259" y="27" width="113" height="226" fill="#252522"/><rect x="146" y="27" width="226" height="226" fill="url(#grate)"/></g>
-<circle cx="259" cy="140" r="113" stroke="#8A6551" stroke-width="2"/><path d="M259 28v225" stroke="#E8B494" stroke-dasharray="5 7" opacity=".8"/>
-<path d="M142 140H65" stroke="#D44E1A" stroke-width="2"/><path d="M376 140h76" stroke="#C4B49F" stroke-width="2"/>
-<circle cx="65" cy="140" r="4" fill="#D44E1A"/><circle cx="452" cy="140" r="4" fill="#C4B49F"/>
-<text x="64" y="118" fill="#E8701A" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="21">ŽÁR</text>
-<text x="454" y="118" fill="#F2EBE0" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="21">BEZ UHLÍ</text>
+<svg viewBox="0 0 520 300" role="img" aria-labelledby="zone-svg-title zone-svg-desc">
+<title id="zone-svg-title">Přímá a nepřímá zóna v kotlovém grilu</title>
+<desc id="zone-svg-desc">Pohled shora na kruhový gril. Levá polovina je oranžová s uhlíky a je určena pro přímé grilování. Pravá tmavá polovina je bez uhlí a slouží pro nepřímé grilování.</desc>
+<defs><clipPath id="zone-grate"><circle cx="260" cy="142" r="107"/></clipPath></defs>
+<circle cx="260" cy="142" r="117" fill="#121110" stroke="#B0876B" stroke-width="4"/>
+<path d="M260 35 A107 107 0 0 0 260 249 Z" fill="#833018"/>
+<path d="M260 35 A107 107 0 0 1 260 249 Z" fill="#30302C"/>
+<g fill="#ED6E22" stroke="#FFB169" stroke-width="1.5">
+<path d="M202 60l21 8 7 19-17 13-21-9-3-15z"/><path d="M239 95l13 17-11 20-20-4-7-19z"/>
+<path d="M183 109l25-11 16 15-7 24-26-2z"/><path d="M162 155l25-13 18 18-10 23-26-3z"/>
+<path d="M213 145l22-8 17 20-13 21-24-9z"/><path d="M181 190l25-11 18 21-14 24-26-7z"/>
+<path d="M232 190l18-12 8 25-16 21-19-9z"/>
+</g>
+<g stroke="#E8D0BA" stroke-width="1.3" opacity=".38" clip-path="url(#zone-grate)">
+<path d="M140 85H380 M140 108H380 M140 131H380 M140 154H380 M140 177H380 M140 200H380 M140 223H380"/>
+<path d="M194 15V270 M220 15V270 M246 15V270 M272 15V270 M298 15V270 M324 15V270"/>
+</g>
+<circle cx="260" cy="142" r="107" fill="none" stroke="#E0AA85" stroke-width="2.5"/>
+<path d="M260 36V248" stroke="#EED9C8" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M142 142H73" stroke="#E8701A" stroke-width="3"/><circle cx="73" cy="142" r="4" fill="#E8701A"/>
+<path d="M378 142H447" stroke="#C4B49F" stroke-width="3"/><circle cx="447" cy="142" r="4" fill="#C4B49F"/>
+<text x="73" y="126" text-anchor="middle" fill="#F18A4D" font-family="Bebas Neue,Impact,sans-serif" font-size="24">ŽÁR</text>
+<text x="447" y="126" text-anchor="middle" fill="#F2EBE0" font-family="Bebas Neue,Impact,sans-serif" font-size="22">BEZ UHLÍ</text>
+<text x="260" y="290" text-anchor="middle" fill="#C4B49F" font-family="Crimson Pro,Georgia,serif" font-size="16">Schéma pohledu shora</text>
 </svg></div>
 <div class="diagram-key"><div><b style="color:#e8701a">01 / Přímý žár</b><p>Uhlí je přímo pod částí roštu; tato strana slouží k intenzivnějšímu opečení.</p></div><div><b>02 / Nepřímý žár</b><p>Pod touto částí roštu neleží uhlí; pomáhá šetrněji dopékat jídlo s poklopem.</p></div></div>
 <figcaption>Ilustrační schéma rozložení uhlí, nikoliv přesný plán množství paliva. Vycházejte z návodu ke konkrétnímu grilu.</figcaption>
@@ -83,7 +94,7 @@ a{color:#f18a52}a:hover{color:#ffb081}header{position:sticky;top:0;z-index:5;bac
 <h2>Zdroje a redakční poznámka</h2>
 <p>Tento článek je rešeršní průvodce. Flambro zde netvrdí, že provedlo vlastní srovnávací testy grilů či paliva. Konkrétní bezpečnostní pokyny mohou záviset na modelu grilu.</p>
 <ul class="sources"><li><a href="https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne" rel="noopener noreferrer">HZS ČR: Grilování má svá pravidla</a></li><li><a href="https://www.weber.com/GB/en/blog/how-to-use-a-charcoal-chimney-starter/weber-30557.html" rel="noopener noreferrer">Weber: How to use a charcoal chimney starter</a></li><li><a href="https://ask.fsis.usda.gov/article/What-is-a-safe-internal-temperature-for-cooking-meat-and-poultry" rel="noopener noreferrer">USDA FSIS: Safe internal temperatures</a></li></ul>
-<a class="btn" href="/magazin/">← Zpět do magazínu</a>
+<aside class="continue-reading" aria-labelledby="continue-title"><span class="eyebrow">Pokračuj ve čtení</span><h2 id="continue-title">Další krok? Pochopit práci se žárem.</h2><p>V magazínu najdeš naše průvodce. Na podrobném vysvětlení přímého a nepřímého grilování pracujeme – nechceme odkazovat na článek, který ještě není hotový.</p><a href="/magazin/">Zpět do magazínu →</a></aside>
 </article></div></main>
 <footer class="article-footer">FLAMBRO · Chuť ohně · <a href="/">Úvodní stránka</a> · <a href="/#kontakt">Kontakt</a></footer>
 </body></html>
