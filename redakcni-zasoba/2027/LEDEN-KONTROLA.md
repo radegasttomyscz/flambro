@@ -50,3 +50,17 @@ Tři články jsou připravené jako HTML návrhy v `redakcni-zasoba/2027/`. Nen
 - https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne
 
 - https://www.krizport.cz/rady/chytre-blondynky-radi/nebezpecne-latky
+
+## Důkladný druhý průchod — 30. 11. 2026
+
+### Přehled zdrojů podle významu
+- **Přímé/nepřímé grilování:** Weber Charcoal Grilling Methods — výslovně popisuje přímé grilování s uhlím pod jídlem, nepřímou metodu s uhlím po stranách a kombinaci 50/50. Weber Fire Configurations popisuje další sestavy grilu. HZS ČR — odstupy, dohled, požár a volání 150/112. Proto jsou obě techniky popsány jako možné konfigurace **u vhodných grilů**, nikoliv bezpodmínečné pravidlo pro všechny modely.
+- **Uhlí/brikety:** Weber FAQ uvádí své konkrétní produkty a jejich zamýšlené použití; nejde o srovnání všech značek. Pro karbonizaci dřeva doplněna primární odborná publikace FAO `https://www.fao.org/4/X5555E/x5555e03.htm`; pro způsob výroby briket FAO `https://www.fao.org/4/x5328e/x5328e0c.htm`. Tvrzení o složení briket Weber má nyní přímý produktový zdroj `https://www.weber.com/GB/en/accessories/fuel/briquettes--and--lumpwood/17591.html`. **Nevydávat obchodní marketing výrobce za nezávislý laboratorní test.**
+- **Podpalovací komín:** Weber How to use a charcoal chimney starter obsahuje kroky, bezpečný povrch, přívod vzduchu, vrstvu světlého popela, dohoření podpalovače, rukavice a zákaz rizikových kapalin i samozápalného uhlí. HZS ČR řeší bezpečné umístění a popel. Krizport HZS JMK `https://www.krizport.cz/rady/chytre-blondynky-radi/nebezpecne-latky` výslovně uvádí, že zahradní gril je zdrojem rizika oxidu uhelnatého a nesmí se používat v uzavřených prostorech.
+
+### Technická kontrola návrhů
+- **PASS (statický kód):** všechny tři mají jednu H1, unikátní HTML ID, platné cíle místních kotev, canonical, description, noindex a veřejné odkazy na ověřitelné zdroje. Počet odkazů na konkrétní zdroje: 3 / 6 / 3; žádná citace nepřekračuje počet položek seznamu.
+- **PŘIPRAVENO / VÝSLEDEK NENÍ DOSTUPNÝ:** Playwright automatická kontrola desktop 1440 px, mobil 390 px a malý mobil 320 px a devět celostránkových screenshotů. Kód `tools/qa-lednove-clanky.py`; automatizace `.github/workflows/qa-lednove-clanky.yml` na pracovní větvi. Test **nepublikuje články**. Nevyvozovat, že screenshoty byly vytvořeny nebo že testy prošly, dokud není ověřený konkrétní běh GitHub Actions a vizuálně zkontrolovány snímky.
+
+### Rozhodnutí
+**Nadále HOLD (nepublikovat).** Ověření zdrojů a statického HTML je dokončeno, ale výsledek reálného testu vykreslení nebylo možné z tohoto pracovního prostředí převzít. Navíc schází nezávislé odborné potvrzení konkrétních bezpečnostních pokynů a finální schválení vlastníkem. Dokud tyto brány nejsou splněny, nepřesouvat žádný článek do `main` ani na stav `approved`.
