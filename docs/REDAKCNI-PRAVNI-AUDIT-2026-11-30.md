@@ -70,3 +70,20 @@ Před schválením: pro každé faktické tvrzení konkrétní pasáž důvěryh
 - Na hlavní stránce je blok prodávajícího s názvem projektu, městem, IČO a e-mailem. Z něj nelze ověřit úplné identifikační a předsmluvní údaje. Pokud se prodávají vlastní truhlíky spotřebitelům na dálku, prověřit právní identitu, sídlo/adresu, reklamační informace, odstoupení, informace o výrobci, identifikaci výrobku a případná bezpečnostní upozornění podle konkrétního prodejního modelu a GPSR. [EU 2023/988 čl. 19](https://eur-lex.europa.eu/eli/reg/2023/988/oj?locale=cs). Bez ověření skutečného prodejního procesu nelze konstatovat porušení.
 - HTML používá vzdálené Google Fonts. Prověřit přenos osobních údajů, licenci fontů, zvážit lokální fonty, doplnit pravdivé informace o ochraně osobních údajů. Samotné vzdálené fonty nejsou důkaz netechnických cookies. [ÚOOÚ](https://uoou.gov.cz/verejnost/qa-otazky-a-odpovedi/cookies). Před analytikou/marketingovým měřením prověřit souhlasy a informační povinnosti.
 - Návrhy jsou v pracovních větvích veřejného repozitáře. Nejsou nasazené na flambro.cz, ale GitHub je může veřejně zobrazit; noindex není ochrana důvěrnosti. Pokud je nutná neveřejnost, řešit oddělené privátní úložiště.
+
+## Závěrečný technický záznam
+- Opakovaný vizuální běh po všech výše uvedených obsahových úpravách: [46511487963](https://github.com/radegasttomyscz/flambro/actions/runs/46511487963), 12/12 měsíčních úloh, 108/108 kontrol PASS. Přesné kontrolované commity:
+- visual (kveten): 9286beafa8459cfc8b0501a9f4e5d99339223dbc (9/9)
+- visual (cerven): fbfcfe939db2497a2403bbe57fe968ddc7e61c57 (9/9)
+- visual (srpen): bb6e610a393fd70034b677709f98c47ef43f01ff (9/9)
+- visual (rijen): 0e2eccf84c473df96f421103a4d76caa3fd2609c (9/9)
+- visual (brezen): 263cca463d3c7fb5b9a70c6273c2386f50ec3de5 (9/9)
+- visual (unor): b4fa556ac0db551f9ecc469f2297e933fc6bd1a8 (9/9)
+- visual (leden): 5939040fc902a6d159b674090f1e7c84d880b4ea (9/9)
+- visual (duben): 098c4745f6e39c3e609f9b7cda2ac1cc3c72f9c3 (9/9)
+- visual (cervenec): 032f123e85a2ae8bf7801cd75f17e02508751e4a (9/9)
+- visual (zari): 420d2432fefab030c35034f1290d8ee33033b574 (9/9)
+- visual (listopad): 85e3ad9d205244caa193e121c7a13fd8b1dde24c (9/9)
+- visual (prosinec): 79af0201fd6abab06bf81dd25d2552ce217fcec4 (9/9)
+- Opakovaná [simulace 46511488012](https://github.com/radegasttomyscz/flambro/actions/runs/46511488012): PASS 36, žádné zápisy.
+- PR #5 sloučen do main, commit 6f8b6ca8ebcdb9d4e19cb4eba1e8d2bae0c9ba4c. Ověřená produkční fronta: 36 HOLD, 0 schválených, prázdné receipts. Žádné skutečné vydání plánovaného článku. Lidské, odborné a individuální zdrojové kontroly zůstávají povinné; snímky nebyly kompletně ručně prohlédnuty.
