@@ -108,3 +108,52 @@ body{overflow-x:hidden}
  .article-body h2{break-after:avoid}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}a{transition:none!important}}
+
+/* Editorial refinements v1.1 — responsive, restrained, legible */
+.article-header{position:relative;top:auto;z-index:10}
+.article-nav{min-height:76px}
+.article-intro{padding:42px 0 42px}
+.article-breadcrumb{margin-bottom:36px}
+.intro-inner{grid-template-columns:minmax(0,1.52fr) minmax(180px,.48fr);gap:28px}
+.article-intro h1{font-size:clamp(54px,6.2vw,80px);max-width:740px}
+.hero-symbol{min-height:225px}
+.hero-symbol svg{width:min(95%,220px)}
+.hero-symbol .hero-figcaption{font-size:12px}
+.article-layout{padding-top:46px}
+.article-body{font-size:20px;line-height:1.75}
+.article-body h2{scroll-margin-top:24px}
+.article-body .quick-answer{padding:21px 0 21px 22px}
+.article-body .quick-answer p{font-size:20px}
+.article-body .note{background:#211c19}
+.article-body .sources a{color:#f09465}
+.article-body .sources a:hover{color:#ffc19d}
+.diagram{background:#1b1816;border-color:rgba(232,112,26,.28)}
+.diagram-visual{padding:17px 18px 4px}
+.diagram-visual svg{max-width:530px}
+.diagram-header{background:rgba(212,78,26,.045)}
+.diagram-key{background:#211c19}
+.diagram-key p{line-height:1.55}
+.continue-reading{margin:57px 0 5px;padding:27px 30px;background:linear-gradient(125deg,#2c211c,#1c1a18 75%);border-top:2px solid var(--accent)}
+.continue-reading .eyebrow{display:block;font-size:15px;margin-bottom:8px}
+.continue-reading h2{font-size:32px!important;margin:0 0 7px!important}
+.continue-reading h2:before{display:none!important}
+.continue-reading p{color:var(--muted);font-size:18px;margin:0 0 15px}
+.continue-reading a{font:20px 'Bebas Neue',Impact,sans-serif;letter-spacing:.06em;text-decoration:none;color:#f29a64}
+.continue-reading a:hover{text-decoration:underline}
+@media(max-width:850px){
+ .intro-inner{grid-template-columns:minmax(0,1fr) 150px;gap:12px}
+ .hero-symbol{min-height:145px}.hero-symbol svg{width:140px}
+ .hero-symbol .hero-figcaption{display:none}
+ .article-breadcrumb{margin-bottom:28px}
+}
+@media(max-width:650px){
+ .article-intro{padding:22px 0 33px}
+ .intro-inner{grid-template-columns:1fr}
+ .hero-symbol{display:none}
+ .article-intro h1{font-size:clamp(45px,11vw,63px)}
+ .article-body{font-size:19px}
+ .article-body .quick-answer p{font-size:19px}
+ .diagram-visual{padding:12px 9px 5px}
+ .diagram-key div{padding:15px 19px}
+ .continue-reading{padding:22px}
+}
