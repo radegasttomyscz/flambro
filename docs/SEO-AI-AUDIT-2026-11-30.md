@@ -23,7 +23,7 @@ Stav: kontrola zdrojových souborů + vybraná veřejná URL. Nejedná se o ově
 
 ### Střední priorita
 - Nahradit generický obrázek `logo.webp` pro sociální náhledy vlastními pravdivými titulními obrázky článků. Uvést skutečnou velikost až po kontrole.
-- Zkontrolovat produktová tvrzení homepage („odolnější a trvanlivější než běžné dřevěné bedýnky“) — jde o srovnání, které může vyžadovat doložení; pokud nelze doložit, odstranit či neutrálně přeformulovat. **Nezpracováno automaticky**, aby se nepoškodil produktový obsah bez redakční kontroly.
+- Produktové tvrzení o vyšší odolnosti a trvanlivosti bylo při auditu odstraněno; další produktová tvrzení je nutné dál redakčně kontrolovat.
 - U článků zavést pečlivou evidenci autora/editorů a datum aktualizace jen pokud je doložené, reálné a čtenářsky viditelné.
 - Rozšířit interní prolinkování a tematické rozcestníky až s nově zveřejněnými články, aby nevznikaly slepé nebo falešné odkazy.
 - Při publikaci dalších článků aktualizovat `ItemList` magazínu a sitemap zároveň, nikoliv ručně později.
