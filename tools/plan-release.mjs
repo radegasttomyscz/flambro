@@ -41,7 +41,7 @@ function planRelease(queue, magazine, sitemap, drafts, now, digest, previous = {
     if(a.status==="hold"){ report.push({slug:a.slug,result:"HOLD"}); continue; }
     if(Date.parse(a.scheduledAt)>instant){ report.push({slug:a.slug,result:"FUTURE"}); continue; }
     const p=a.approval;
-    if(!p||p.ownerApproved!==true||p.sourceReview!==true||p.visualReview!==true||p.safetyReview!==true||!p.reviewedAt||!p.validUntil||!p.qaRunUrl||!p.evidenceRef||!p.sha256) fail("Missing approval gates: "+a.slug);
+    if(!p||p.ownerApproved!==true||p.sourceReview!==true||p.visualReview!==true||p.safetyReview!==true||p.legalReview!==true||p.humanEditorialReview!==true||!p.reviewedAt||!p.validUntil||!p.qaRunUrl||!p.evidenceRef||!p.sha256) fail("Missing approval gates: "+a.slug);
     const reviewed=Date.parse(p.reviewedAt), expires=Date.parse(p.validUntil);
     if(!Number.isFinite(reviewed)||!Number.isFinite(expires)||reviewed>instant||expires<instant||expires<reviewed) fail("Approval expired or invalid: "+a.slug);
     if(!/^https:\/\/github\.com\/radegasttomyscz\/flambro\/actions\/runs\/\d+$/.test(p.qaRunUrl)) fail("Invalid QA run reference");
@@ -54,9 +54,10 @@ function planRelease(queue, magazine, sitemap, drafts, now, digest, previous = {
     if(!html.includes('<link rel="canonical" href="'+url+'">')) fail("Canonical mismatch");
 
     let publicHtml=exact(html,/<meta name="robots" content="noindex,nofollow">/, "", "draft robots");
-    publicHtml=exact(publicHtml,/<p class="meta">[\s\S]*?<\/p>/, '<p class="meta">FLAMBRO · Redakční průvodce · <time datetime="'+dateInPrague+'">'+escape(dateInPrague.split("-").reverse().map(x=>String(Number(x))).join(". "))+'</time></p>',"draft byline");
+    publicHtml=exact(publicHtml,/<p class="meta">[\s\S]*?<\/p>/, '<p class="meta">FLAMBRO · Redakční průvodce · Text připraven s využitím AI · <time datetime="'+dateInPrague+'">'+escape(dateInPrague.split("-").reverse().map(x=>String(Number(x))).join(". "))+'</time></p>',"draft byline");
     publicHtml=exact(publicHtml,/<div class="editorial-footnote">[\s\S]*?<\/div>/,"","internal draft note");
-    if(/noindex|Stále NEPUBLIKOVAT|redakční návrh \/ plánované vydání/i.test(publicHtml)) fail("Draft marker remains");
+    publicHtml=publicHtml.replaceAll("Redakční návrh připraven s využitím AI dne 30. 11. 2026. Uvedené podklady slouží k odborné kontrole;", "Text připraven s využitím AI;").replaceAll(" Před vydáním je nutná kontrola tvrzení a aktuálnosti zdrojů.", "").replaceAll(" Před vydáním ověřit aktuálnost a přesnost formulací.", "");
+    if(/noindex|NEPUBLIKOVAT|redakční návrh \/ plánované vydání/i.test(publicHtml)) fail("Draft marker remains");
     const data={"@context":"https://schema.org","@type":"Article","headline":a.title,"description":a.description,"inLanguage":"cs","datePublished":dateInPrague,"author":{"@type":"Organization","name":"FLAMBRO","url":base},"publisher":{"@type":"Organization","name":"FLAMBRO","url":base},"mainEntityOfPage":url};
     publicHtml=exact(publicHtml,/<\/head>/, '<script type="application/ld+json">'+JSON.stringify(data).replace(/</g,"\\u003c")+'</script>\n</head>',"head closing");
     files[a.slug+"/index.html"]=publicHtml;
