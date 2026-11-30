@@ -35,7 +35,37 @@ assert.throws(()=>planRelease(q,magazine,sitemap,{...drafts,[a.slug]:drafts[a.sl
 assert.throws(()=>planRelease(q,magazine,sitemap,drafts,"2027-01-09T09:30:00+01:00",digest),/Approval expired/);
 const missing=copy(q);missing.articles[0].approval.visualReview=false;
 assert.throws(()=>planRelease(missing,magazine,sitemap,drafts,"2027-01-07T09:30:00+01:00",digest),/Missing approval gates/);
-assert.throws(()=>planRelease(q,magazine,out.files["sitemap.xml"],drafts,"2027-01-07T09:30:00+01:00",digest),/Already in sitemap/);
+assert.throws(()=>planRelease(q,magazine,out.files["sitemap.xml"],drafts,"2027-01-07T09:30:00+01:00",digest),/without verified receipt/);
+
+// Verify all three scheduled releases against the evolving preview, then retry.
+const sequence = copy(allHold);
+for(const item of sequence.articles){
+  const at = Date.parse(item.scheduledAt);
+  item.status="approved";
+  item.approval={...a.approval,reviewedAt:new Date(at-86400000).toISOString(),validUntil:new Date(at+86400000).toISOString(),sha256:digest(drafts[item.slug])};
+}
+let currentMagazine=magazine, currentSitemap=sitemap, previous={receipts:{},files:{}};
+for(const item of sequence.articles){
+  const result=planRelease(sequence,currentMagazine,currentSitemap,drafts,item.scheduledAt,digest,previous);
+  assert.equal(Object.keys(result.files).length,3);
+  assert.equal(result.report.filter(x=>x.result==="READY_IN_PREVIEW").length,1);
+  currentMagazine=result.files["magazin/index.html"];
+  currentSitemap=result.files["sitemap.xml"];
+  previous={receipts:result.receipts,files:{...previous.files,[item.slug+"/index.html"]:result.files[item.slug+"/index.html"]}};
+}
+const retry=planRelease(sequence,currentMagazine,currentSitemap,drafts,"2027-02-01T10:00:00+01:00",digest,previous);
+assert.equal(Object.keys(retry.files).length,0);
+assert.ok(retry.report.every(x=>x.result==="ALREADY_PUBLISHED"));
+for(const item of sequence.articles){
+  assert.equal(currentSitemap.split("<loc>https://flambro.cz/"+item.slug+"/</loc>").length,2);
+  assert.equal(currentMagazine.split('href="/'+item.slug+'/"').length,2);
+}
+assert.ok(currentMagazine.includes('<div class="count">4 články</div>'));
+assert.ok(currentMagazine.indexOf('href="/'+sequence.articles[2].slug+'/')<currentMagazine.indexOf('href="/'+sequence.articles[0].slug+'/'));
+assert.throws(()=>planRelease(sequence,currentMagazine,currentSitemap,drafts,"2027-02-01T10:00:00+01:00",digest,{receipts:previous.receipts,files:{...previous.files,[sequence.articles[0].slug+"/index.html"]:"corrupt"}}),/Published receipt conflicts/);
+assert.ok(currentMagazine.includes('href="https://sytealehce.cz/"'));
+console.log("PASS: three successive releases, newest-first order, verified receipts, idempotent retry, footer retained.");
+
 const dir=mkdtempSync(join(tmpdir(),"flambro-release-preview-"));
 for(const [path,html] of Object.entries(out.files)){const target=resolve(dir,path);if(!target.startsWith(dir+"/"))throw new Error("Unsafe output path");mkdirSync(dirname(target),{recursive:true});writeFileSync(target,html);}
 console.log("PASS: synthetic release gates, dates, content integrity, magazine, sitemap, duplicate protection.");
