@@ -114,14 +114,14 @@
     },
     {
       "slug": "jak-grilovat-steak",
-      "title": "Jak grilovat steak: žár, propečení a odpočinek",
-      "description": "Praktický průvodce přípravou hovězího steaku, dvěma zónami grilu, měřením vnitřní teploty a bezpečným odpočinkem masa.",
+      "title": "Steak na grilu: jak vybrat maso a připravit vybavení",
+      "description": "Nákupní a přípravný checklist pro domácí grilování hovězího steaku. Výběr podle etikety, počtu porcí, náčiní a ověřeného receptu.",
       "scheduledAt": "2027-04-17T09:30:00+02:00",
       "draftBranch": "drafts/duben-2027",
       "draftPath": "redakcni-zasoba/2027/jak-grilovat-steak/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "STOP: preventivní změna tématu dle redakčních pravidel 1. 12. 2026. Přepracovat bez návodu na nedostatečně tepelně upravené maso; zaměřit se na výběr řezu a pomůcky. Nová zdrojová, odborná, právní, vizuální a lidská kontrola před schválením."
+      "reason": "HOLD: preventivně přepracováno 1. 12. 2026 na méně rizikový praktický průvodce; čeká na finální zdrojovou, odbornou, právní, vizuální a lidskou kontrolu přesné verze."
     },
     {
       "slug": "proc-se-maso-lepi-na-grilovaci-rost",
@@ -136,14 +136,14 @@
     },
     {
       "slug": "teploty-masa-pri-grilovani",
-      "title": "Teploty masa při grilování: praktický přehled pro domácí přípravu",
-      "description": "Přehled doporučených minimálních vnitřních teplot masa podle FoodSafety.gov, rozdíl mezi teplotou roštu a potraviny a správná kontrola sondou.",
+      "title": "Jak používat grilovací teploměr při přípravě masa",
+      "description": "Praktická práce s potravinářským teploměrem: příprava sondy, místo měření, záznam odečtů a čištění.",
       "scheduledAt": "2027-05-07T09:30:00+02:00",
       "draftBranch": "drafts/kveten-2027",
       "draftPath": "redakcni-zasoba/2027/teploty-masa-pri-grilovani/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "STOP: preventivní změna tématu dle redakčních pravidel 1. 12. 2026. Nahradit srovnávací tabulku různých zahraničních doporučení praktickým průvodcem použitím teploměru. Nová zdrojová, odborná, právní, vizuální a lidská kontrola před schválením."
+      "reason": "HOLD: preventivně přepracováno 1. 12. 2026 na méně rizikový praktický průvodce; čeká na finální zdrojovou, odbornou, právní, vizuální a lidskou kontrolu přesné verze."
     },
     {
       "slug": "jak-grilovat-zeleninu",
@@ -158,14 +158,14 @@
     },
     {
       "slug": "proc-gril-kouri-a-vznikaji-plameny",
-      "title": "Proč gril kouří, hoří v něm tuk a vznikají plameny",
-      "description": "Jak rozlišit běžný kouř od nebezpečného hoření tuku, předcházet vzplanutí a kdy grilování ukončit. Bezpečnostní rady HZS a pokyny výrobců.",
+      "title": "Jak předcházet usazeninám tuku v grilu",
+      "description": "Jednoduchý plán kontroly vychladlého grilu, čistoty přístupných dílů a péče podle návodu výrobce.",
       "scheduledAt": "2027-05-27T09:30:00+02:00",
       "draftBranch": "drafts/kveten-2027",
       "draftPath": "redakcni-zasoba/2027/proc-gril-kouri-a-vznikaji-plameny/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "STOP: preventivní změna tématu dle redakčních pravidel 1. 12. 2026. Přepracovat na prevenci a údržbu; žádné vlastní návody k hašení. Nová zdrojová, odborná, právní, vizuální a lidská kontrola před schválením."
+      "reason": "HOLD: preventivně přepracováno 1. 12. 2026 na méně rizikový praktický průvodce; čeká na finální zdrojovou, odbornou, právní, vizuální a lidskou kontrolu přesné verze."
     },
     {
       "slug": "kolik-jidla-na-grilovaci-party",
@@ -191,14 +191,14 @@
     },
     {
       "slug": "jak-bezpecne-grilovat-na-zahrade-a-terase",
-      "title": "Jak bezpečně grilovat na zahradě a terase",
-      "description": "Výběr bezpečného venkovního stanoviště, dohled nad grilem, práce s palivem, vítr, ochrana před požárem a kontrola po vychladnutí.",
+      "title": "Jak vybrat místo pro gril na zahradě",
+      "description": "Praktický checklist stanoviště: prostor pro obsluhu, stabilní podklad, okolí, počasí a podmínky výrobce.",
       "scheduledAt": "2027-06-27T09:30:00+02:00",
       "draftBranch": "drafts/cerven-2027",
       "draftPath": "redakcni-zasoba/2027/jak-bezpecne-grilovat-na-zahrade-a-terase/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "STOP: preventivní změna tématu dle redakčních pravidel 1. 12. 2026. Přepracovat na checklist stanoviště bez paušálních právních závěrů. Nová zdrojová, odborná, právní, vizuální a lidská kontrola před schválením."
+      "reason": "HOLD: preventivně přepracováno 1. 12. 2026 na méně rizikový praktický průvodce; čeká na finální zdrojovou, odbornou, právní, vizuální a lidskou kontrolu přesné verze."
     },
     {
       "slug": "jak-grilovat-ryby",
@@ -235,25 +235,25 @@
     },
     {
       "slug": "low-and-slow-jak-zacit",
-      "title": "Low & Slow: co to je a jak začít",
-      "description": "Jak naplánovat delší nepřímou přípravu, měřit prostředí i pokrm a držet se ověřeného bezpečného postupu.",
+      "title": "Jak si naplánovat delší grilování bez zbytečného spěchu",
+      "description": "Organizační průvodce pro delší domácí grilování: ověřený recept, časová rezerva, příprava vybavení a záložní plán.",
       "scheduledAt": "2027-08-07T09:30:00+02:00",
       "draftBranch": "drafts/srpen-2027",
       "draftPath": "redakcni-zasoba/2027/low-and-slow-jak-zacit/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "STOP: preventivní změna tématu dle redakčních pravidel 1. 12. 2026. Přepracovat na organizaci delšího grilování bez vlastních časově-teplotních režimů. Nová zdrojová, odborná, právní, vizuální a lidská kontrola před schválením."
+      "reason": "HOLD: preventivně přepracováno 1. 12. 2026 na méně rizikový praktický průvodce; čeká na finální zdrojovou, odbornou, právní, vizuální a lidskou kontrolu přesné verze."
     },
     {
       "slug": "uzeni-na-grilu-jake-drevo",
-      "title": "Uzení na grilu: jaké dřevo použít a proč",
-      "description": "Výběr dřeva určeného pro uzení potravin, kompatibilita štěpek a kusů a bezpečnost teplého uzení.",
+      "title": "Jak vybrat udicí příslušenství ke grilu",
+      "description": "Orientace v označení udicích boxů a dřevěných štěpek. Kontrola určení, kompatibility a dokumentace před nákupem.",
       "scheduledAt": "2027-08-17T09:30:00+02:00",
       "draftBranch": "drafts/srpen-2027",
       "draftPath": "redakcni-zasoba/2027/uzeni-na-grilu-jake-drevo/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "STOP: preventivní změna tématu dle redakčních pravidel 1. 12. 2026. Přepracovat na kompatibilitu příslušenství; bez konzervace a studeného uzení. Nová zdrojová, odborná, právní, vizuální a lidská kontrola před schválením."
+      "reason": "HOLD: preventivně přepracováno 1. 12. 2026 na méně rizikový praktický průvodce; čeká na finální zdrojovou, odbornou, právní, vizuální a lidskou kontrolu přesné verze."
     },
     {
       "slug": "jak-naplanovat-grilovani-pro-vice-lidi",
@@ -301,14 +301,14 @@
     },
     {
       "slug": "jak-zazimovat-gril",
-      "title": "Jak zazimovat gril a správně ho skladovat",
-      "description": "Podzimní kontrola, čištění, bezpečné odpojení paliva a skladování grilu podle typu.",
+      "title": "Jak připravit vychladlý gril na zimní přestávku",
+      "description": "Podzimní checklist: dokumentace, čistota přístupných dílů, vhodný kryt a evidence stavu před dalším použitím.",
       "scheduledAt": "2027-10-07T09:30:00+02:00",
       "draftBranch": "drafts/rijen-2027",
       "draftPath": "redakcni-zasoba/2027/jak-zazimovat-gril/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "STOP: preventivní změna tématu dle redakčních pravidel 1. 12. 2026. Přepracovat na údržbu vychladlého zařízení bez vlastních instrukcí ke skladování plynových lahví. Nová zdrojová, odborná, právní, vizuální a lidská kontrola před schválením."
+      "reason": "HOLD: preventivně přepracováno 1. 12. 2026 na méně rizikový praktický průvodce; čeká na finální zdrojovou, odbornou, právní, vizuální a lidskou kontrolu přesné verze."
     },
     {
       "slug": "grilovani-v-zime",
