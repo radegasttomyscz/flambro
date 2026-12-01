@@ -236,35 +236,35 @@
     {
       "slug": "low-and-slow-jak-zacit",
       "title": "Jak si naplánovat delší grilování bez zbytečného spěchu",
-      "description": "Organizační průvodce pro delší domácí grilování: ověřený recept, časová rezerva, příprava vybavení a záložní plán.",
+      "description": "Příprava před delším domácím grilováním: ověřený recept, kontrola vybavení, časová rezerva, stálý dohled a alternativní menu.",
       "scheduledAt": "2027-08-07T09:30:00+02:00",
       "draftBranch": "drafts/srpen-2027",
       "draftPath": "redakcni-zasoba/2027/low-and-slow-jak-zacit/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivně přepracováno 1. 12. 2026 na méně rizikový praktický průvodce; čeká na finální zdrojovou, odbornou, právní, vizuální a lidskou kontrolu přesné verze."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v SRPEN-KONTROLA.md. Bez vlastních režimů uzení, záruk výsledku a nedoložené kompatibility. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "uzeni-na-grilu-jake-drevo",
       "title": "Jak vybrat udicí příslušenství ke grilu",
-      "description": "Orientace v označení udicích boxů a dřevěných štěpek. Kontrola určení, kompatibility a dokumentace před nákupem.",
+      "description": "Jak číst označení udicího boxu a štěpek, ověřit kompatibilitu konkrétního grilu, dokumentaci a bezpečnostní upozornění před nákupem.",
       "scheduledAt": "2027-08-17T09:30:00+02:00",
       "draftBranch": "drafts/srpen-2027",
       "draftPath": "redakcni-zasoba/2027/uzeni-na-grilu-jake-drevo/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivně přepracováno 1. 12. 2026 na méně rizikový praktický průvodce; čeká na finální zdrojovou, odbornou, právní, vizuální a lidskou kontrolu přesné verze."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v SRPEN-KONTROLA.md. Bez vlastních režimů uzení, záruk výsledku a nedoložené kompatibility. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "jak-naplanovat-grilovani-pro-vice-lidi",
-      "title": "Grilování pro více lidí: jak naplánovat přípravu jídla",
-      "description": "Časový plán grilovacího setkání, várky, rozdělení rolí a bezpečné podávání.",
+      "title": "Grilování pro více lidí: rozdělení úkolů a organizace servírování",
+      "description": "Organizační plán pro soukromé domácí grilování: role hostitelů, oddělené pracovní plochy, průběžné podávání a záložní plán.",
       "scheduledAt": "2027-08-27T09:30:00+02:00",
       "draftBranch": "drafts/srpen-2027",
       "draftPath": "redakcni-zasoba/2027/jak-naplanovat-grilovani-pro-vice-lidi/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v SRPEN-KONTROLA.md. Bez vlastních režimů uzení, záruk výsledku a nedoložené kompatibility. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "jak-vycistit-grilovaci-rost",
