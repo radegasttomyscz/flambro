@@ -137,35 +137,35 @@
     {
       "slug": "teploty-masa-pri-grilovani",
       "title": "Jak používat grilovací teploměr při přípravě masa",
-      "description": "Praktická práce s potravinářským teploměrem: příprava sondy, místo měření, záznam odečtů a čištění.",
+      "description": "Praktická práce s potravinářským teploměrem: příprava sondy, místo měření, záznam odečtů a hygiena.",
       "scheduledAt": "2027-05-07T09:30:00+02:00",
       "draftBranch": "drafts/kveten-2027",
       "draftPath": "redakcni-zasoba/2027/teploty-masa-pri-grilovani/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivně přepracováno 1. 12. 2026 na méně rizikový praktický průvodce; čeká na finální zdrojovou, odbornou, právní, vizuální a lidskou kontrolu přesné verze."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v KVETEN-KONTROLA.md. Bez vlastních teplotních limitů, záruk výsledku a návodů k hašení. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "jak-grilovat-zeleninu",
-      "title": "Jak grilovat zeleninu, aby se nepálila a zůstala podle vašich představ",
-      "description": "Grilovaná zelenina krok za krokem: příprava, velikost kousků, jemné potření olejem, rozložení žáru a kontrola měkkosti.",
+      "title": "Zelenina na grilu: příprava, krájení a servírování",
+      "description": "Praktická příprava zeleninové přílohy: výběr surovin, mytí, tvar kousků, vhodné náčiní a čisté servírování.",
       "scheduledAt": "2027-05-17T09:30:00+02:00",
       "draftBranch": "drafts/kveten-2027",
       "draftPath": "redakcni-zasoba/2027/jak-grilovat-zeleninu/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na finální kontrolu jednotlivých tvrzení, bezpečnostní a vizuální QA, schválení a ověření aktuálnosti."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v KVETEN-KONTROLA.md. Bez vlastních teplotních limitů, záruk výsledku a návodů k hašení. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "proc-gril-kouri-a-vznikaji-plameny",
       "title": "Jak předcházet usazeninám tuku v grilu",
-      "description": "Jednoduchý plán kontroly vychladlého grilu, čistoty přístupných dílů a péče podle návodu výrobce.",
+      "description": "Kontrolní seznam běžné údržby vychladlého grilu: návod výrobce, přístupné záchytné části a evidence stavu.",
       "scheduledAt": "2027-05-27T09:30:00+02:00",
       "draftBranch": "drafts/kveten-2027",
       "draftPath": "redakcni-zasoba/2027/proc-gril-kouri-a-vznikaji-plameny/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivně přepracováno 1. 12. 2026 na méně rizikový praktický průvodce; čeká na finální zdrojovou, odbornou, právní, vizuální a lidskou kontrolu přesné verze."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v KVETEN-KONTROLA.md. Bez vlastních teplotních limitů, záruk výsledku a návodů k hašení. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "kolik-jidla-na-grilovaci-party",
