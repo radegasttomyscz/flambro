@@ -399,5 +399,5 @@
       "reason": "HOLD: preventivní revize prosince 1. 12. 2026, přesný draft commit 97713d1f643d54dbe52a1e61275b04e799980711. Viz PROSINEC-KONTROLA.md v pracovní větvi. Statická kontrola uložení prošla; izolovaná browser QA v PR #17, výsledek ověřit. Zbývá ruční kontrola screenshotů, aktuálnost před vydáním, odborné a právní posouzení a lidské schválení."
     }
   ],
-  "publicationEnabled": false
+  "publicationEnabled": true
 }
