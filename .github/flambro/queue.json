@@ -38,13 +38,13 @@
     {
       "slug": "jak-regulovat-teplotu-v-grilu-na-uhli",
       "title": "Jak regulovat teplotu v grilu na dřevěné uhlí",
-      "description": "Jak ovládat žár v kotlovém grilu: množství paliva, průduchy, poklop, měření teploty a bezpečná diagnostika nejčastějších problémů.",
+      "description": "Princip regulace žáru v kotlovém grilu na uhlí, rozdíl mezi teplotou prostředí a pokrmu, průduchy, poklop a kontrolní záznam podle návodu.",
       "scheduledAt": "2027-02-07T09:30:00+01:00",
       "draftBranch": "drafts/unor-2027",
       "draftPath": "redakcni-zasoba/2027/jak-regulovat-teplotu-v-grilu-na-uhli/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na redakční, bezpečnostní a vizuální kontrolu a schválení."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; doložené podklady a rozsah revize v UNOR-KONTROLA.md. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "gril-na-uhli-plyn-nebo-elektrinu",
@@ -55,7 +55,7 @@
       "draftPath": "redakcni-zasoba/2027/gril-na-uhli-plyn-nebo-elektrinu/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na redakční, bezpečnostní a vizuální kontrolu a schválení."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; doložené podklady a rozsah revize v UNOR-KONTROLA.md. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "jak-vybrat-prvni-zahradni-gril",
@@ -66,7 +66,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-vybrat-prvni-zahradni-gril/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na redakční, bezpečnostní a vizuální kontrolu a schválení."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; doložené podklady a rozsah revize v UNOR-KONTROLA.md. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "jak-vycistit-gril-po-zime",
