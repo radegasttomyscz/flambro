@@ -268,36 +268,36 @@
     },
     {
       "slug": "jak-vycistit-grilovaci-rost",
-      "title": "Jak správně vyčistit a udržovat grilovací rošt",
-      "description": "Údržba roštu po použití, volba pomůcek podle povrchu a kontrola poškození.",
+      "title": "Jak vyčistit grilovací rošt podle jeho návodu",
+      "description": "Kontrola a běžné čištění vychladlého grilovacího roštu: povrch, kompatibilní pomůcky, čisticí prostředky a kontrola stavu.",
       "scheduledAt": "2027-09-07T09:30:00+02:00",
       "draftBranch": "drafts/zari-2027",
       "draftPath": "redakcni-zasoba/2027/jak-vycistit-grilovaci-rost/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v ZARI-KONTROLA.md. Bez návodů na čištění horkého roštu, nedoloženého pořadí chyb a léčebných tvrzení o bylinkách. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "nejcastejsi-chyby-pri-grilovani",
-      "title": "Nejčastější chyby při grilování a jak je napravit",
-      "description": "Praktická diagnostika problémů s přípravou grilu, žárem, hygienou a kontrolou propečení.",
+      "title": "Pět věcí, které zkontrolovat před grilováním",
+      "description": "Přípravná kontrola domácího grilování: návod, stanoviště, čisté náčiní, ověřený recept a zajištěný dohled.",
       "scheduledAt": "2027-09-17T09:30:00+02:00",
       "draftBranch": "drafts/zari-2027",
       "draftPath": "redakcni-zasoba/2027/nejcastejsi-chyby-pri-grilovani/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v ZARI-KONTROLA.md. Bez návodů na čištění horkého roštu, nedoloženého pořadí chyb a léčebných tvrzení o bylinkách. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "jak-pestovat-bylinky-ke-grilovani",
-      "title": "Jak pěstovat bylinky ke grilování",
-      "description": "Pěstování kuchyňských bylinek v nádobách, výběr stanoviště, zálivka a sklizeň.",
+      "title": "Kuchyňské bylinky v nádobách: příprava na podzim a další sezónu",
+      "description": "Pěstování známých jedlých kuchyňských bylinek v nádobách: výběr druhů, substrát, zálivka, podzimní péče a čistá příprava v kuchyni.",
       "scheduledAt": "2027-09-27T09:30:00+02:00",
       "draftBranch": "drafts/zari-2027",
       "draftPath": "redakcni-zasoba/2027/jak-pestovat-bylinky-ke-grilovani/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v ZARI-KONTROLA.md. Bez návodů na čištění horkého roštu, nedoloženého pořadí chyb a léčebných tvrzení o bylinkách. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "jak-zazimovat-gril",
