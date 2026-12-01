@@ -113,3 +113,17 @@ Následující návrhy zůstávají HOLD; původní texty se zachovávají v pra
 | Zazimování grilu | Kontrola vychladlého zařízení, evidence příslušenství, ochrana podle návodu; bez vlastních instrukcí ke skladování plynových lahví. |
 
 Změny titulů, textů a termínů se musí promítnout do publikační fronty a projít novou kontrolou přesné verze. K 1. 12. 2026 nebyly náhradní texty tímto zápisem vytvořeny a žádný z 36 článků nebyl schválen.
+
+### Provedené preventivní přepracování – 1. 12. 2026
+
+Sedm označených návrhů bylo skutečně nahrazeno novým obsahem v příslušných měsíčních větvích. Fronta a redakční kalendář používají nové titulky a popisy; původní slugs a termíny jsou zachovány pro kompatibilitu. Původní verze zůstávají v historii veřejného GitHubu, nikoli v aktuálním návrhu. Všechny položky zůstávají HOLD.
+
+- Steak: nákup, etiketa, příprava pomůcek; bez stupňů propečení, číselných teplot a časových režimů.
+- Teploměr: práce se sondou, odečty a hygiena; odstraněna srovnávací tabulka.
+- Tuk: kontrola a údržba vychladlého grilu; odstraněny vlastní instrukce k řešení plamenů, zachováno základní upozornění a tísňové kontakty HZS.
+- Stanoviště: praktický půdorys, prostor a podmínky výrobce; žádný paušální právní výklad.
+- Delší grilování: organizace, ověřený recept, dohled a alternativa; bez vlastních režimů Low & Slow.
+- Udicí příslušenství: označení a kompatibilita, nikoli návod k uzení nebo konzervaci.
+- Zimní přestávka: péče o vychladlé zařízení, kryt, evidence; bez instrukcí ke skladování plynových lahví.
+
+Při revizi byly přímo otevřeny podklady HZS ČR, Health Canada, CDC a výrobce Weber k uvedeným dílům, údržbě a skladování. U výrobků jde výlučně o příklad čtení katalogových údajů, nikoli nezávislé testy. Statická kontrola ověřila kotvy, titulky, noindex a patičku. Zbývá finální individuální kontrola všech tvrzení, aktuálnosti, právních a odborných otázek a skutečné lidské schválení. Změny žádný článek samy neschvalují.
