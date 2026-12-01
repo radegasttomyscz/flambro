@@ -169,36 +169,36 @@
     },
     {
       "slug": "kolik-jidla-na-grilovaci-party",
-      "title": "Kolik masa a dalšího jídla připravit na grilovací párty",
-      "description": "Vlastní plán množství masa, příloh a pečiva podle hostů, zvoleného menu a kapacity grilu. Vzorový výpočet a bezpečné skladování.",
+      "title": "Kolik jídla nakoupit na grilovací párty: vlastní plán porcí",
+      "description": "Nákupní plán pro domácí grilování podle počtu hostů, zvoleného menu, receptů, kapacity roštu a možností chlazení.",
       "scheduledAt": "2027-06-07T09:30:00+02:00",
       "draftBranch": "drafts/cerven-2027",
       "draftPath": "redakcni-zasoba/2027/kolik-jidla-na-grilovaci-party/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na finální kontrolu jednotlivých tvrzení, bezpečnostní a vizuální QA, schválení a ověření aktuálnosti."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v CERVEN-KONTROLA.md. Modelové nákupní výpočty, hygiena mletého masa, stanoviště bez paušálních právních závěrů. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "jak-grilovat-burgery",
-      "title": "Jak grilovat burgery: maso, tvarování a bezpečné propečení",
-      "description": "Hovězí burger na grilu od výběru mletého masa a tvarování placek až po měření vnitřní teploty, hygienu a servírování.",
+      "title": "Burgery na gril: výběr mletého masa, příprava a hygiena",
+      "description": "Kontrolní seznam domácí přípravy hovězích burgerů: obal, uchování v chladu, oddělení náčiní, důkladné propečení a čisté servírování.",
       "scheduledAt": "2027-06-17T09:30:00+02:00",
       "draftBranch": "drafts/cerven-2027",
       "draftPath": "redakcni-zasoba/2027/jak-grilovat-burgery/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na finální kontrolu jednotlivých tvrzení, bezpečnostní a vizuální QA, schválení a ověření aktuálnosti."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v CERVEN-KONTROLA.md. Modelové nákupní výpočty, hygiena mletého masa, stanoviště bez paušálních právních závěrů. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "jak-bezpecne-grilovat-na-zahrade-a-terase",
       "title": "Jak vybrat místo pro gril na zahradě",
-      "description": "Praktický checklist stanoviště: prostor pro obsluhu, stabilní podklad, okolí, počasí a podmínky výrobce.",
+      "description": "Plán stanoviště pro domácí grilování: pokyny výrobce, nehořlavý podklad, okolní překážky, dohled a počasí.",
       "scheduledAt": "2027-06-27T09:30:00+02:00",
       "draftBranch": "drafts/cerven-2027",
       "draftPath": "redakcni-zasoba/2027/jak-bezpecne-grilovat-na-zahrade-a-terase/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivně přepracováno 1. 12. 2026 na méně rizikový praktický průvodce; čeká na finální zdrojovou, odbornou, právní, vizuální a lidskou kontrolu přesné verze."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v CERVEN-KONTROLA.md. Modelové nákupní výpočty, hygiena mletého masa, stanoviště bez paušálních právních závěrů. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "jak-grilovat-ryby",
