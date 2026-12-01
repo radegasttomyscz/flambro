@@ -368,35 +368,35 @@
     {
       "slug": "jak-pripravit-grilovani-v-chladnem-pocasi",
       "title": "Jak připravit grilování v chladném počasí",
-      "description": "Praktický plán zimní přípravy jídla: kontrola počasí, stanoviště, práce po dávkách a čisté podávání.",
+      "description": "Plán venkovního setkání v chladném počasí: rozhodnutí podle podmínek, rozdělení úkolů, hygiena jídla a náhradní program.",
       "scheduledAt": "2027-12-07T09:30:00+01:00",
       "draftBranch": "drafts/prosinec-2027",
       "draftPath": "redakcni-zasoba/2027/jak-pripravit-grilovani-v-chladnem-pocasi/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+      "reason": "HOLD: preventivní revize prosince 1. 12. 2026, přesný draft commit 97713d1f643d54dbe52a1e61275b04e799980711. Viz PROSINEC-KONTROLA.md v pracovní větvi. Statická kontrola uložení prošla; izolovaná browser QA v PR #17, výsledek ověřit. Zbývá ruční kontrola screenshotů, aktuálnost před vydáním, odborné a právní posouzení a lidské schválení."
     },
     {
       "slug": "jak-vybrat-prenosny-gril",
       "title": "Jak vybrat přenosný gril na cesty a menší zahradu",
-      "description": "Přenosný gril podle hmotnosti, transportních rozměrů, paliva, stability a povoleného místa provozu.",
+      "description": "Nákupní checklist pro přenosný gril: rozměry, hmotnost, dokumentace, stabilní stanoviště a podmínky přepravy a použití.",
       "scheduledAt": "2027-12-17T09:30:00+01:00",
       "draftBranch": "drafts/prosinec-2027",
       "draftPath": "redakcni-zasoba/2027/jak-vybrat-prenosny-gril/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+      "reason": "HOLD: preventivní revize prosince 1. 12. 2026, přesný draft commit 97713d1f643d54dbe52a1e61275b04e799980711. Viz PROSINEC-KONTROLA.md v pracovní větvi. Statická kontrola uložení prošla; izolovaná browser QA v PR #17, výsledek ověřit. Zbývá ruční kontrola screenshotů, aktuálnost před vydáním, odborné a právní posouzení a lidské schválení."
     },
     {
       "slug": "jak-naplanovat-grilovaci-vybaveni-na-dalsi-sezonu",
       "title": "Jak si naplánovat vlastní grilovací vybavení na další sezónu",
-      "description": "Inventura grilu a příslušenství, plán údržby a nákupů na další sezónu podle skutečných potřeb.",
+      "description": "Praktická inventura stávající výbavy, evidence závad, kontrola kompatibility a plán nákupů na další grilovací sezónu.",
       "scheduledAt": "2027-12-27T09:30:00+01:00",
       "draftBranch": "drafts/prosinec-2027",
       "draftPath": "redakcni-zasoba/2027/jak-naplanovat-grilovaci-vybaveni-na-dalsi-sezonu/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+      "reason": "HOLD: preventivní revize prosince 1. 12. 2026, přesný draft commit 97713d1f643d54dbe52a1e61275b04e799980711. Viz PROSINEC-KONTROLA.md v pracovní větvi. Statická kontrola uložení prošla; izolovaná browser QA v PR #17, výsledek ověřit. Zbývá ruční kontrola screenshotů, aktuálnost před vydáním, odborné a právní posouzení a lidské schválení."
     }
   ]
 }
