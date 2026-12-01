@@ -11,7 +11,7 @@
       "draftPath": "redakcni-zasoba/2027/prime-vs-neprime-grilovani/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní revize ledna 1. 12. 2026; podklady znovu otevřeny, rizikové pasáže zpřesněny. Zbývá kontrola konkrétní verze, aktuálnost, odborné, právní a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "drevene-uhli-vs-brikety",
@@ -20,9 +20,22 @@
       "scheduledAt": "2027-01-17T09:30:00+01:00",
       "draftBranch": "drafts/leden-2027",
       "draftPath": "redakcni-zasoba/2027/drevene-uhli-vs-brikety/index.html",
-      "status": "hold",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: preventivní revize ledna 1. 12. 2026; podklady znovu otevřeny, rizikové pasáže zpřesněny. Zbývá kontrola konkrétní verze, aktuálnost, odborné, právní a lidské schválení."
+      "reason": "AUTO: vlastník povolil vydávání bez individuálního schvalování, AI redakční revize nízkorizikového obsahu; přesná verze, dostupnost zdrojů a čerstvá browser QA před vydáním. Nejde o lidské ani odborné schválení.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-01T18:33:39Z",
+        "draftCommit": "4edf7276b5b804299c85c909f8f4c0d57a165162",
+        "blobSha": "fa2720cb42392398a89e77c1f8f2bced51983e6c",
+        "sourceUrls": [
+          "https://www.fao.org/4/X5555E/x5555e03.htm",
+          "https://www.fao.org/4/x5328e/x5328e0c.htm",
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne",
+          "https://www.krizport.cz/rady/chytre-blondynky-radi/nebezpecne-latky"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
       "slug": "jak-rozpalit-gril-podpalovaci-komin",
@@ -33,7 +46,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-rozpalit-gril-podpalovaci-komin/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní revize ledna 1. 12. 2026; podklady znovu otevřeny, rizikové pasáže zpřesněny. Zbývá kontrola konkrétní verze, aktuálnost, odborné, právní a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "jak-regulovat-teplotu-v-grilu-na-uhli",
@@ -44,7 +57,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-regulovat-teplotu-v-grilu-na-uhli/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; doložené podklady a rozsah revize v UNOR-KONTROLA.md. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "gril-na-uhli-plyn-nebo-elektrinu",
@@ -55,7 +68,7 @@
       "draftPath": "redakcni-zasoba/2027/gril-na-uhli-plyn-nebo-elektrinu/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; doložené podklady a rozsah revize v UNOR-KONTROLA.md. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "jak-vybrat-prvni-zahradni-gril",
@@ -64,9 +77,21 @@
       "scheduledAt": "2027-02-27T09:30:00+01:00",
       "draftBranch": "drafts/unor-2027",
       "draftPath": "redakcni-zasoba/2027/jak-vybrat-prvni-zahradni-gril/index.html",
-      "status": "hold",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; doložené podklady a rozsah revize v UNOR-KONTROLA.md. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "AUTO: vlastník povolil vydávání bez individuálního schvalování, AI redakční revize nízkorizikového obsahu; přesná verze, dostupnost zdrojů a čerstvá browser QA před vydáním. Nejde o lidské ani odborné schválení.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-01T18:33:39Z",
+        "draftCommit": "4d67e54a967feeba68e5c111337566a53348e62f",
+        "blobSha": "03fd82ca1cb64c36cdcc723f91c2309fcffca336",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne",
+          "https://ec.europa.eu/safety-gate/screen/home",
+          "https://coi.gov.cz/doporuceni-pro-nakupy-na-internetu/"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
       "slug": "jak-vycistit-gril-po-zime",
@@ -77,7 +102,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-vycistit-gril-po-zime/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v BREZEN-KONTROLA.md. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "jak-vybrat-grilovaci-teplomer",
@@ -88,7 +113,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-vybrat-grilovaci-teplomer/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v BREZEN-KONTROLA.md. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "co-potrebuji-ke-grilovani",
@@ -97,9 +122,20 @@
       "scheduledAt": "2027-03-27T09:30:00+01:00",
       "draftBranch": "drafts/brezen-2027",
       "draftPath": "redakcni-zasoba/2027/co-potrebuji-ke-grilovani/index.html",
-      "status": "hold",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v BREZEN-KONTROLA.md. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "AUTO: vlastník povolil vydávání bez individuálního schvalování, AI redakční revize nízkorizikového obsahu; přesná verze, dostupnost zdrojů a čerstvá browser QA před vydáním. Nejde o lidské ani odborné schválení.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-01T18:33:39Z",
+        "draftCommit": "2f92302c4c4bd3dc18707b5364ee1264942e47f3",
+        "blobSha": "a4b4523742cf31e175123389cd392939f2fafb2c",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne",
+          "https://ec.europa.eu/safety-gate/screen/home"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
       "slug": "jak-grilovat-kureci-maso",
@@ -110,7 +146,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-grilovat-kureci-maso/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: cílené zpřesnění v závěrečném ročním auditu 1. 12. 2026; viz docs/ZAVERECNY-AUDIT-2027.md. Změněna pracovní verze, vyžadována nová vizuální QA přesného commitu a finální zdrojová, odborná, právní a lidská kontrola."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "jak-grilovat-steak",
@@ -121,7 +157,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-grilovat-steak/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v DUBEN-KONTROLA.md. Bez vlastních teplotních režimů a návodů na nedostatečnou tepelnou úpravu. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "proc-se-maso-lepi-na-grilovaci-rost",
@@ -132,7 +168,7 @@
       "draftPath": "redakcni-zasoba/2027/proc-se-maso-lepi-na-grilovaci-rost/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v DUBEN-KONTROLA.md. Bez vlastních teplotních režimů a návodů na nedostatečnou tepelnou úpravu. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "teploty-masa-pri-grilovani",
@@ -143,7 +179,7 @@
       "draftPath": "redakcni-zasoba/2027/teploty-masa-pri-grilovani/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v KVETEN-KONTROLA.md. Bez vlastních teplotních limitů, záruk výsledku a návodů k hašení. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "jak-grilovat-zeleninu",
@@ -154,7 +190,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-grilovat-zeleninu/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v KVETEN-KONTROLA.md. Bez vlastních teplotních limitů, záruk výsledku a návodů k hašení. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "proc-gril-kouri-a-vznikaji-plameny",
@@ -165,7 +201,7 @@
       "draftPath": "redakcni-zasoba/2027/proc-gril-kouri-a-vznikaji-plameny/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v KVETEN-KONTROLA.md. Bez vlastních teplotních limitů, záruk výsledku a návodů k hašení. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "kolik-jidla-na-grilovaci-party",
@@ -176,7 +212,7 @@
       "draftPath": "redakcni-zasoba/2027/kolik-jidla-na-grilovaci-party/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v CERVEN-KONTROLA.md. Modelové nákupní výpočty, hygiena mletého masa, stanoviště bez paušálních právních závěrů. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "jak-grilovat-burgery",
@@ -187,7 +223,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-grilovat-burgery/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: cílené zpřesnění v závěrečném ročním auditu 1. 12. 2026; viz docs/ZAVERECNY-AUDIT-2027.md. Změněna pracovní verze, vyžadována nová vizuální QA přesného commitu a finální zdrojová, odborná, právní a lidská kontrola."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "jak-bezpecne-grilovat-na-zahrade-a-terase",
@@ -198,7 +234,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-bezpecne-grilovat-na-zahrade-a-terase/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v CERVEN-KONTROLA.md. Modelové nákupní výpočty, hygiena mletého masa, stanoviště bez paušálních právních závěrů. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "jak-grilovat-ryby",
@@ -209,7 +245,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-grilovat-ryby/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: cílené zpřesnění v závěrečném ročním auditu 1. 12. 2026; viz docs/ZAVERECNY-AUDIT-2027.md. Změněna pracovní verze, vyžadována nová vizuální QA přesného commitu a finální zdrojová, odborná, právní a lidská kontrola."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "jak-udrzet-stabilni-teplotu-pri-dlouhem-grilovani",
@@ -218,9 +254,19 @@
       "scheduledAt": "2027-07-17T09:30:00+02:00",
       "draftBranch": "drafts/cervenec-2027",
       "draftPath": "redakcni-zasoba/2027/jak-udrzet-stabilni-teplotu-pri-dlouhem-grilovani/index.html",
-      "status": "hold",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v CERVENEC-KONTROLA.md. Bez vlastních teplotních režimů, záruk výsledku a nedoložených materiálových srovnání. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "AUTO: vlastník povolil vydávání bez individuálního schvalování, AI redakční revize nízkorizikového obsahu; přesná verze, dostupnost zdrojů a čerstvá browser QA před vydáním. Nejde o lidské ani odborné schválení.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-01T18:33:39Z",
+        "draftCommit": "e2268322d9bc6d570933989a28d10daf9abcc0c6",
+        "blobSha": "c541cb988cfe8cbf2b6c4ea986ef76f276c2b499",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
       "slug": "rost-grilu-litina-nerez-smalt",
@@ -229,9 +275,20 @@
       "scheduledAt": "2027-07-27T09:30:00+02:00",
       "draftBranch": "drafts/cervenec-2027",
       "draftPath": "redakcni-zasoba/2027/rost-grilu-litina-nerez-smalt/index.html",
-      "status": "hold",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v CERVENEC-KONTROLA.md. Bez vlastních teplotních režimů, záruk výsledku a nedoložených materiálových srovnání. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "AUTO: vlastník povolil vydávání bez individuálního schvalování, AI redakční revize nízkorizikového obsahu; přesná verze, dostupnost zdrojů a čerstvá browser QA před vydáním. Nejde o lidské ani odborné schválení.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-01T18:33:39Z",
+        "draftCommit": "e2268322d9bc6d570933989a28d10daf9abcc0c6",
+        "blobSha": "0e7911313b41141bf1d872ffe7829b10bb9ad6f5",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne",
+          "https://ec.europa.eu/safety-gate/screen/home"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
       "slug": "low-and-slow-jak-zacit",
@@ -242,7 +299,7 @@
       "draftPath": "redakcni-zasoba/2027/low-and-slow-jak-zacit/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v SRPEN-KONTROLA.md. Bez vlastních režimů uzení, záruk výsledku a nedoložené kompatibility. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "uzeni-na-grilu-jake-drevo",
@@ -253,7 +310,7 @@
       "draftPath": "redakcni-zasoba/2027/uzeni-na-grilu-jake-drevo/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v SRPEN-KONTROLA.md. Bez vlastních režimů uzení, záruk výsledku a nedoložené kompatibility. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "jak-naplanovat-grilovani-pro-vice-lidi",
@@ -264,7 +321,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-naplanovat-grilovani-pro-vice-lidi/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v SRPEN-KONTROLA.md. Bez vlastních režimů uzení, záruk výsledku a nedoložené kompatibility. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "jak-vycistit-grilovaci-rost",
@@ -275,7 +332,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-vycistit-grilovaci-rost/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v ZARI-KONTROLA.md. Bez návodů na čištění horkého roštu, nedoloženého pořadí chyb a léčebných tvrzení o bylinkách. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "nejcastejsi-chyby-pri-grilovani",
@@ -286,7 +343,7 @@
       "draftPath": "redakcni-zasoba/2027/nejcastejsi-chyby-pri-grilovani/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v ZARI-KONTROLA.md. Bez návodů na čištění horkého roštu, nedoloženého pořadí chyb a léčebných tvrzení o bylinkách. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "jak-pestovat-bylinky-ke-grilovani",
@@ -297,7 +354,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-pestovat-bylinky-ke-grilovani/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v ZARI-KONTROLA.md. Bez návodů na čištění horkého roštu, nedoloženého pořadí chyb a léčebných tvrzení o bylinkách. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "jak-zazimovat-gril",
@@ -308,7 +365,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-zazimovat-gril/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: cílené zpřesnění v závěrečném ročním auditu 1. 12. 2026; viz docs/ZAVERECNY-AUDIT-2027.md. Změněna pracovní verze, vyžadována nová vizuální QA přesného commitu a finální zdrojová, odborná, právní a lidská kontrola."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "grilovani-v-zime",
@@ -319,7 +376,7 @@
       "draftPath": "redakcni-zasoba/2027/grilovani-v-zime/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v RIJEN-KONTROLA.md. Bez vlastních postupů skladování LPG, opětovného zapalování, oprav a nedoložených slibů životnosti. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "jak-prodlouzit-zivotnost-grilu",
@@ -328,9 +385,20 @@
       "scheduledAt": "2027-10-27T09:30:00+02:00",
       "draftBranch": "drafts/rijen-2027",
       "draftPath": "redakcni-zasoba/2027/jak-prodlouzit-zivotnost-grilu/index.html",
-      "status": "hold",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v RIJEN-KONTROLA.md. Bez vlastních postupů skladování LPG, opětovného zapalování, oprav a nedoložených slibů životnosti. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "AUTO: vlastník povolil vydávání bez individuálního schvalování, AI redakční revize nízkorizikového obsahu; přesná verze, dostupnost zdrojů a čerstvá browser QA před vydáním. Nejde o lidské ani odborné schválení.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-01T18:33:39Z",
+        "draftCommit": "20245c7079636cf5ab33a002628e32d0dc480128",
+        "blobSha": "0c16251d0fd3d8c56bc8f39dc4ddc82936a2fe60",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne",
+          "https://ec.europa.eu/safety-gate/screen/home"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
       "slug": "jak-vybrat-gril-jako-darek",
@@ -339,9 +407,21 @@
       "scheduledAt": "2027-11-07T09:30:00+01:00",
       "draftBranch": "drafts/listopad-2027",
       "draftPath": "redakcni-zasoba/2027/jak-vybrat-gril-jako-darek/index.html",
-      "status": "hold",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: cílené zpřesnění v závěrečném ročním auditu 1. 12. 2026; viz docs/ZAVERECNY-AUDIT-2027.md. Změněna pracovní verze, vyžadována nová vizuální QA přesného commitu a finální zdrojová, odborná, právní a lidská kontrola."
+      "reason": "AUTO: vlastník povolil vydávání bez individuálního schvalování, AI redakční revize nízkorizikového obsahu; přesná verze, dostupnost zdrojů a čerstvá browser QA před vydáním. Nejde o lidské ani odborné schválení.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-01T18:33:39Z",
+        "draftCommit": "e2effcdaecfb8f7443eabea7db8e131e2646bfc7",
+        "blobSha": "ee161ca3ac57874edf6be1278a9b355a31f0a7d0",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne",
+          "https://ec.europa.eu/safety-gate/screen/home",
+          "https://coi.gov.cz/doporuceni-pro-nakupy-na-internetu/"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
       "slug": "grilovaci-prislusenstvi-jako-darek",
@@ -350,9 +430,21 @@
       "scheduledAt": "2027-11-17T09:30:00+01:00",
       "draftBranch": "drafts/listopad-2027",
       "draftPath": "redakcni-zasoba/2027/grilovaci-prislusenstvi-jako-darek/index.html",
-      "status": "hold",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: opakovaná zdrojová a statická kontrola 1. 12. 2026; automatická browser QA úspěšná pro přesný draft commit 193288ac24663d4faad44a85b7dcf61b1761ed68. Viz docs/listopad-2027-opakovana-revize.md a https://github.com/radegasttomyscz/flambro/actions/runs/46678689327. Zbývá ruční kontrola screenshotů, aktuálnost před vydáním, posouzení odborných a právních otázek a skutečné lidské schválení."
+      "reason": "AUTO: vlastník povolil vydávání bez individuálního schvalování, AI redakční revize nízkorizikového obsahu; přesná verze, dostupnost zdrojů a čerstvá browser QA před vydáním. Nejde o lidské ani odborné schválení.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-01T18:33:39Z",
+        "draftCommit": "e2effcdaecfb8f7443eabea7db8e131e2646bfc7",
+        "blobSha": "97e7cd547e712ec32b4bc7c12e4a37ac020c7be0",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne",
+          "https://ec.europa.eu/safety-gate/screen/home",
+          "https://coi.gov.cz/doporuceni-pro-nakupy-na-internetu/"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
       "slug": "kotlovy-gril-jak-funguje",
@@ -363,7 +455,7 @@
       "draftPath": "redakcni-zasoba/2027/kotlovy-gril-jak-funguje/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: opakovaná zdrojová a statická kontrola 1. 12. 2026; automatická browser QA úspěšná pro přesný draft commit 193288ac24663d4faad44a85b7dcf61b1761ed68. Viz docs/listopad-2027-opakovana-revize.md a https://github.com/radegasttomyscz/flambro/actions/runs/46678689327. Zbývá ruční kontrola screenshotů, aktuálnost před vydáním, posouzení odborných a právních otázek a skutečné lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "jak-pripravit-grilovani-v-chladnem-pocasi",
@@ -374,7 +466,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-pripravit-grilovani-v-chladnem-pocasi/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: cílené zpřesnění v závěrečném ročním auditu 1. 12. 2026; viz docs/ZAVERECNY-AUDIT-2027.md. Změněna pracovní verze, vyžadována nová vizuální QA přesného commitu a finální zdrojová, odborná, právní a lidská kontrola."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "jak-vybrat-prenosny-gril",
@@ -385,7 +477,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-vybrat-prenosny-gril/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní revize prosince 1. 12. 2026, přesný draft commit 97713d1f643d54dbe52a1e61275b04e799980711. Viz PROSINEC-KONTROLA.md v pracovní větvi. Statická kontrola uložení prošla; izolovaná browser QA v PR #17, výsledek ověřit. Zbývá ruční kontrola screenshotů, aktuálnost před vydáním, odborné a právní posouzení a lidské schválení."
+      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
     },
     {
       "slug": "jak-naplanovat-grilovaci-vybaveni-na-dalsi-sezonu",
@@ -394,9 +486,21 @@
       "scheduledAt": "2027-12-27T09:30:00+01:00",
       "draftBranch": "drafts/prosinec-2027",
       "draftPath": "redakcni-zasoba/2027/jak-naplanovat-grilovaci-vybaveni-na-dalsi-sezonu/index.html",
-      "status": "hold",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: preventivní revize prosince 1. 12. 2026, přesný draft commit 97713d1f643d54dbe52a1e61275b04e799980711. Viz PROSINEC-KONTROLA.md v pracovní větvi. Statická kontrola uložení prošla; izolovaná browser QA v PR #17, výsledek ověřit. Zbývá ruční kontrola screenshotů, aktuálnost před vydáním, odborné a právní posouzení a lidské schválení."
+      "reason": "AUTO: vlastník povolil vydávání bez individuálního schvalování, AI redakční revize nízkorizikového obsahu; přesná verze, dostupnost zdrojů a čerstvá browser QA před vydáním. Nejde o lidské ani odborné schválení.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-01T18:33:39Z",
+        "draftCommit": "3535b0e5701add3c78ff6b89f65a6614730baa3a",
+        "blobSha": "44dd2483a2449c6107b9f9d9d80aa91f7c2cd36d",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne",
+          "https://ec.europa.eu/safety-gate/screen/home",
+          "https://coi.gov.cz/doporuceni-pro-nakupy-na-internetu/"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     }
   ],
   "publicationEnabled": true

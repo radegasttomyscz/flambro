@@ -17,6 +17,7 @@ on:
       - '.github/flambro/queue.json'
       - 'tools/publish-queue.mjs'
       - 'tools/plan-release.mjs'
+      - 'tools/qa-auto-release.py'
   pull_request:
     branches: [qa/publishing-2027, main]
 permissions: {}
@@ -25,7 +26,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   test:
-    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && (github.head_ref == 'automation/publishing-2027' || github.head_ref == 'automation/h1-2027' || github.head_ref == 'automation/full-year-2027' || github.head_ref == 'automation/conservative-rewrites-2027' || github.head_ref == 'automation/final-audit-2027')
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && (github.head_ref == 'automation/publishing-2027' || github.head_ref == 'automation/h1-2027' || github.head_ref == 'automation/full-year-2027' || github.head_ref == 'automation/conservative-rewrites-2027' || github.head_ref == 'automation/final-audit-2027' || github.head_ref == 'automation/evergreen-release-2027')
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
@@ -38,6 +39,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
       - name: Simulate every queued release (no writes)
         run: node tools/publish-queue.mjs --test
       - name: Real queue preview (no writes)
@@ -57,6 +64,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Check whether evergreen browser QA is needed
+        id: evergreen_due
+        run: |
+          node -e 'const fs=require("fs"),q=JSON.parse(fs.readFileSync(".github/flambro/queue.json")),r=JSON.parse(fs.readFileSync(".github/flambro/receipts.json"));const due=q.publicationEnabled===true&&q.articles.some(a=>a.status==="auto-reviewed"&&!r[a.slug]&&Date.parse(a.scheduledAt)<=Date.now());fs.appendFileSync(process.env.GITHUB_OUTPUT,"due="+due+"\n");'
+      - uses: actions/setup-python@v5
+        if: steps.evergreen_due.outputs.due == 'true'
+        with:
+          python-version: '3.12'
+      - if: steps.evergreen_due.outputs.due == 'true'
+        run: |
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
       - name: Preview actual queue (no writes)
         env:
           GH_TOKEN: ${{ github.token }}
@@ -87,7 +106,19 @@ jobs:
           test "$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.source.branch')" = main
           test "$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.source.path')" = /
           test "$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.cname')" = flambro.cz
-      - name: Prepare only due, fully approved articles
+      - name: Check whether evergreen browser QA is needed
+        id: evergreen_due
+        run: |
+          node -e 'const fs=require("fs"),q=JSON.parse(fs.readFileSync(".github/flambro/queue.json")),r=JSON.parse(fs.readFileSync(".github/flambro/receipts.json"));const due=q.publicationEnabled===true&&q.articles.some(a=>a.status==="auto-reviewed"&&!r[a.slug]&&Date.parse(a.scheduledAt)<=Date.now());fs.appendFileSync(process.env.GITHUB_OUTPUT,"due="+due+"\n");'
+      - uses: actions/setup-python@v5
+        if: steps.evergreen_due.outputs.due == 'true'
+        with:
+          python-version: '3.12'
+      - if: steps.evergreen_due.outputs.due == 'true'
+        run: |
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - name: Prepare only due, manually approved or reviewed evergreen articles
         env:
           FLAMBRO_PUBLISH: '1'
         run: node tools/publish-queue.mjs --apply
