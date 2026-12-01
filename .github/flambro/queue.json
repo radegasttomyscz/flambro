@@ -202,36 +202,36 @@
     },
     {
       "slug": "jak-grilovat-ryby",
-      "title": "Jak grilovat ryby, aby se nerozpadaly",
-      "description": "Ryby na roštu: výběr řezu, příprava, obracení, měření teploty a čisté servírování.",
+      "title": "Ryby na gril: výběr, příprava a vhodné náčiní",
+      "description": "Jak vybrat rybu podle receptu a označení, naplánovat chlazení, čistou pracovní plochu a vhodné pomůcky pro domácí grilování.",
       "scheduledAt": "2027-07-07T09:30:00+02:00",
       "draftBranch": "drafts/cervenec-2027",
       "draftPath": "redakcni-zasoba/2027/jak-grilovat-ryby/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v CERVENEC-KONTROLA.md. Bez vlastních teplotních režimů, záruk výsledku a nedoložených materiálových srovnání. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "jak-udrzet-stabilni-teplotu-pri-dlouhem-grilovani",
-      "title": "Jak udržet stabilní teplotu při dlouhém grilování",
-      "description": "Praktický záznam průběhu žáru, měření, plán paliva a řešení výkyvů při delším grilování.",
+      "title": "Grilovací deník: co si zapisovat pro příští grilování",
+      "description": "Praktická šablona grilovacího deníku pro poznámky k vybavení, použitému receptu, průběhu, servírování a údržbě.",
       "scheduledAt": "2027-07-17T09:30:00+02:00",
       "draftBranch": "drafts/cervenec-2027",
       "draftPath": "redakcni-zasoba/2027/jak-udrzet-stabilni-teplotu-pri-dlouhem-grilovani/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v CERVENEC-KONTROLA.md. Bez vlastních teplotních režimů, záruk výsledku a nedoložených materiálových srovnání. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "rost-grilu-litina-nerez-smalt",
       "title": "Rošt grilu: litina, nerez nebo smalt?",
-      "description": "Jak porovnat materiál a povrch grilovacího roštu podle návodu, údržby a kompatibility.",
+      "description": "Jak číst materiálové údaje při výběru náhradního roštu a ověřit rozměry, povrchovou úpravu, kompatibilitu a povolenou údržbu.",
       "scheduledAt": "2027-07-27T09:30:00+02:00",
       "draftBranch": "drafts/cervenec-2027",
       "draftPath": "redakcni-zasoba/2027/rost-grilu-litina-nerez-smalt/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v CERVENEC-KONTROLA.md. Bez vlastních teplotních režimů, záruk výsledku a nedoložených materiálových srovnání. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "low-and-slow-jak-zacit",
