@@ -341,7 +341,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-vybrat-gril-jako-darek/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v LISTOPAD-KONTROLA.md. Bez nedoložených reklamních tvrzení, recenzí, slev a návodů na práci se žhavým palivem. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: opakovaná zdrojová a statická kontrola 1. 12. 2026; automatická browser QA úspěšná pro přesný draft commit 193288ac24663d4faad44a85b7dcf61b1761ed68. Viz docs/listopad-2027-opakovana-revize.md a https://github.com/radegasttomyscz/flambro/actions/runs/46678689327. Zbývá ruční kontrola screenshotů, aktuálnost před vydáním, posouzení odborných a právních otázek a skutečné lidské schválení."
     },
     {
       "slug": "grilovaci-prislusenstvi-jako-darek",
@@ -352,7 +352,7 @@
       "draftPath": "redakcni-zasoba/2027/grilovaci-prislusenstvi-jako-darek/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v LISTOPAD-KONTROLA.md. Bez nedoložených reklamních tvrzení, recenzí, slev a návodů na práci se žhavým palivem. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: opakovaná zdrojová a statická kontrola 1. 12. 2026; automatická browser QA úspěšná pro přesný draft commit 193288ac24663d4faad44a85b7dcf61b1761ed68. Viz docs/listopad-2027-opakovana-revize.md a https://github.com/radegasttomyscz/flambro/actions/runs/46678689327. Zbývá ruční kontrola screenshotů, aktuálnost před vydáním, posouzení odborných a právních otázek a skutečné lidské schválení."
     },
     {
       "slug": "kotlovy-gril-jak-funguje",
@@ -363,7 +363,7 @@
       "draftPath": "redakcni-zasoba/2027/kotlovy-gril-jak-funguje/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v LISTOPAD-KONTROLA.md. Bez nedoložených reklamních tvrzení, recenzí, slev a návodů na práci se žhavým palivem. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: opakovaná zdrojová a statická kontrola 1. 12. 2026; automatická browser QA úspěšná pro přesný draft commit 193288ac24663d4faad44a85b7dcf61b1761ed68. Viz docs/listopad-2027-opakovana-revize.md a https://github.com/radegasttomyscz/flambro/actions/runs/46678689327. Zbývá ruční kontrola screenshotů, aktuálnost před vydáním, posouzení odborných a právních otázek a skutečné lidské schválení."
     },
     {
       "slug": "jak-pripravit-grilovani-v-chladnem-pocasi",
