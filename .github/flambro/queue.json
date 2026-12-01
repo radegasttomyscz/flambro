@@ -11,7 +11,7 @@
       "draftPath": "redakcni-zasoba/2027/prime-vs-neprime-grilovani/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Redakčně revidováno; čeká na aktuálnost, schválení a potvrzení QA přesné verze."
+      "reason": "HOLD: preventivní revize ledna 1. 12. 2026; podklady znovu otevřeny, rizikové pasáže zpřesněny. Zbývá kontrola konkrétní verze, aktuálnost, odborné, právní a lidské schválení."
     },
     {
       "slug": "drevene-uhli-vs-brikety",
@@ -22,18 +22,18 @@
       "draftPath": "redakcni-zasoba/2027/drevene-uhli-vs-brikety/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Redakčně revidováno; čeká na aktuálnost, schválení a potvrzení QA přesné verze."
+      "reason": "HOLD: preventivní revize ledna 1. 12. 2026; podklady znovu otevřeny, rizikové pasáže zpřesněny. Zbývá kontrola konkrétní verze, aktuálnost, odborné, právní a lidské schválení."
     },
     {
       "slug": "jak-rozpalit-gril-podpalovaci-komin",
-      "title": "Jak rozpálit gril pomocí podpalovacího komína: postup a bezpečnost",
-      "description": "Podpalovací komín krok za krokem: příprava, zapálení, poznání rozžhaveného uhlí, přesypání paliva a bezpečnostní chyby.",
+      "title": "Podpalovací komín ke grilu: co ověřit před použitím",
+      "description": "Přípravný checklist pro výběr podpalovacího komína, vhodného paliva, stanoviště, ochranných pomůcek a návodu výrobce.",
       "scheduledAt": "2027-01-27T09:30:00+01:00",
       "draftBranch": "drafts/leden-2027",
       "draftPath": "redakcni-zasoba/2027/jak-rozpalit-gril-podpalovaci-komin/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Redakčně revidováno; čeká na aktuálnost, schválení a potvrzení QA přesné verze."
+      "reason": "HOLD: preventivní revize ledna 1. 12. 2026; podklady znovu otevřeny, rizikové pasáže zpřesněny. Zbývá kontrola konkrétní verze, aktuálnost, odborné, právní a lidské schválení."
     },
     {
       "slug": "jak-regulovat-teplotu-v-grilu-na-uhli",
