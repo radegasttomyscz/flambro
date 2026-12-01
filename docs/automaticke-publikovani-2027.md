@@ -127,3 +127,7 @@ Sedm označených návrhů bylo skutečně nahrazeno novým obsahem v přísluš
 - Zimní přestávka: péče o vychladlé zařízení, kryt, evidence; bez instrukcí ke skladování plynových lahví.
 
 Při revizi byly přímo otevřeny podklady HZS ČR, Health Canada, CDC a výrobce Weber k uvedeným dílům, údržbě a skladování. U výrobků jde výlučně o příklad čtení katalogových údajů, nikoli nezávislé testy. Statická kontrola ověřila kotvy, titulky, noindex a patičku. Zbývá finální individuální kontrola všech tvrzení, aktuálnosti, právních a odborných otázek a skutečné lidské schválení. Změny žádný článek samy neschvalují.
+
+## Nejvyšší redakční priorita — potvrzeno zadavatelem 1. 12. 2026
+
+**Bezpečnost a důvěryhodnost Flambra mají přednost před návštěvností i výdělkem.** Raději nižší návštěvnost, vynechaný termín nebo menší počet článků než riziko pokuty, újmy či právních problémů. Toto pravidlo má přednost před SEO, publikačním kalendářem i monetizací. Pokud nelze tvrzení přímo doložit, odstranit je; pokud je sporné samotné téma, nahradit je. HOLD není možné zrušit pouhým technickým testem nebo kvůli termínu.
