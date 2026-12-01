@@ -110,7 +110,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-grilovat-kureci-maso/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v DUBEN-KONTROLA.md. Bez vlastních teplotních režimů a návodů na nedostatečnou tepelnou úpravu. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: cílené zpřesnění v závěrečném ročním auditu 1. 12. 2026; viz docs/ZAVERECNY-AUDIT-2027.md. Změněna pracovní verze, vyžadována nová vizuální QA přesného commitu a finální zdrojová, odborná, právní a lidská kontrola."
     },
     {
       "slug": "jak-grilovat-steak",
@@ -187,7 +187,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-grilovat-burgery/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v CERVEN-KONTROLA.md. Modelové nákupní výpočty, hygiena mletého masa, stanoviště bez paušálních právních závěrů. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: cílené zpřesnění v závěrečném ročním auditu 1. 12. 2026; viz docs/ZAVERECNY-AUDIT-2027.md. Změněna pracovní verze, vyžadována nová vizuální QA přesného commitu a finální zdrojová, odborná, právní a lidská kontrola."
     },
     {
       "slug": "jak-bezpecne-grilovat-na-zahrade-a-terase",
@@ -209,7 +209,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-grilovat-ryby/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v CERVENEC-KONTROLA.md. Bez vlastních teplotních režimů, záruk výsledku a nedoložených materiálových srovnání. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: cílené zpřesnění v závěrečném ročním auditu 1. 12. 2026; viz docs/ZAVERECNY-AUDIT-2027.md. Změněna pracovní verze, vyžadována nová vizuální QA přesného commitu a finální zdrojová, odborná, právní a lidská kontrola."
     },
     {
       "slug": "jak-udrzet-stabilni-teplotu-pri-dlouhem-grilovani",
@@ -308,7 +308,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-zazimovat-gril/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v RIJEN-KONTROLA.md. Bez vlastních postupů skladování LPG, opětovného zapalování, oprav a nedoložených slibů životnosti. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
+      "reason": "HOLD: cílené zpřesnění v závěrečném ročním auditu 1. 12. 2026; viz docs/ZAVERECNY-AUDIT-2027.md. Změněna pracovní verze, vyžadována nová vizuální QA přesného commitu a finální zdrojová, odborná, právní a lidská kontrola."
     },
     {
       "slug": "grilovani-v-zime",
@@ -341,7 +341,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-vybrat-gril-jako-darek/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: opakovaná zdrojová a statická kontrola 1. 12. 2026; automatická browser QA úspěšná pro přesný draft commit 193288ac24663d4faad44a85b7dcf61b1761ed68. Viz docs/listopad-2027-opakovana-revize.md a https://github.com/radegasttomyscz/flambro/actions/runs/46678689327. Zbývá ruční kontrola screenshotů, aktuálnost před vydáním, posouzení odborných a právních otázek a skutečné lidské schválení."
+      "reason": "HOLD: cílené zpřesnění v závěrečném ročním auditu 1. 12. 2026; viz docs/ZAVERECNY-AUDIT-2027.md. Změněna pracovní verze, vyžadována nová vizuální QA přesného commitu a finální zdrojová, odborná, právní a lidská kontrola."
     },
     {
       "slug": "grilovaci-prislusenstvi-jako-darek",
@@ -374,7 +374,7 @@
       "draftPath": "redakcni-zasoba/2027/jak-pripravit-grilovani-v-chladnem-pocasi/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivní revize prosince 1. 12. 2026, přesný draft commit 97713d1f643d54dbe52a1e61275b04e799980711. Viz PROSINEC-KONTROLA.md v pracovní větvi. Statická kontrola uložení prošla; izolovaná browser QA v PR #17, výsledek ověřit. Zbývá ruční kontrola screenshotů, aktuálnost před vydáním, odborné a právní posouzení a lidské schválení."
+      "reason": "HOLD: cílené zpřesnění v závěrečném ročním auditu 1. 12. 2026; viz docs/ZAVERECNY-AUDIT-2027.md. Změněna pracovní verze, vyžadována nová vizuální QA přesného commitu a finální zdrojová, odborná, právní a lidská kontrola."
     },
     {
       "slug": "jak-vybrat-prenosny-gril",
@@ -398,5 +398,6 @@
       "approval": null,
       "reason": "HOLD: preventivní revize prosince 1. 12. 2026, přesný draft commit 97713d1f643d54dbe52a1e61275b04e799980711. Viz PROSINEC-KONTROLA.md v pracovní větvi. Statická kontrola uložení prošla; izolovaná browser QA v PR #17, výsledek ověřit. Zbývá ruční kontrola screenshotů, aktuálnost před vydáním, odborné a právní posouzení a lidské schválení."
     }
-  ]
+  ],
+  "publicationEnabled": false
 }

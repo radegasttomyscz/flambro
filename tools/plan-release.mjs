@@ -1,4 +1,19 @@
 // FLAMBRO release preview: pure transformation, never deploys.
+const MAX_REVIEW_AGE_MS = 7 * 86400000;
+function validateQaRun(run, article, now, repo) {
+  const p = article.approval;
+  const month = article.draftBranch.match(/^drafts\/([a-z]+)-2027$/)?.[1];
+  const expectedPath = month === "leden" ? ".github/workflows/qa-lednove-clanky.yml" : ".github/workflows/qa-"+month+"-2027.yml";
+  const updated = Date.parse(run?.updated_at);
+  const reviewed = Date.parse(p?.reviewedAt);
+  if (!month || run?.repository?.full_name !== repo || run?.head_repository?.full_name !== repo ||
+      run?.name !== "FLAMBRO draft visual QA (never publish)" || run?.path !== expectedPath ||
+      run?.event !== "pull_request" || run?.status !== "completed" || run?.conclusion !== "success" ||
+      run?.head_branch !== article.draftBranch || run?.head_sha !== p?.draftCommit ||
+      !Number.isFinite(updated) || !Number.isFinite(reviewed) || updated > reviewed ||
+      Date.parse(now) - updated > MAX_REVIEW_AGE_MS || updated > Date.parse(now))
+    throw new Error("Unverified, outdated or mismatched visual QA: "+article.slug);
+}
 function planRelease(queue, magazine, sitemap, drafts, now, digest, previous = { receipts: {}, files: {} }) {
   const fail = msg => { throw new Error(msg); };
   const escape = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
@@ -7,10 +22,10 @@ function planRelease(queue, magazine, sitemap, drafts, now, digest, previous = {
     if(matches.length !== 1) fail("Expected one "+label+"; found "+matches.length);
     return s.replace(re, replacement);
   };
-  if(queue.version!==1 || queue.timezone!=="Europe/Prague" || !Array.isArray(queue.articles)) fail("Invalid queue");
+  if(queue.version!==1 || queue.timezone!=="Europe/Prague" || !Array.isArray(queue.articles) || typeof queue.publicationEnabled!=="boolean") fail("Invalid queue or missing explicit publication switch");
   const instant = Date.parse(now);
   if(!Number.isFinite(instant)) fail("Invalid clock");
-  const files={}, report=[], seen=new Set(), ready=[];
+  const files={}, report=[], seen=new Set(), seenDates=new Set(), ready=[];
   if(!previous || typeof previous.receipts!=="object" || !previous.receipts || typeof previous.files!=="object" || !previous.files) fail("Invalid release receipts");
   const receipts={...previous.receipts};
   let mag=magazine, map=sitemap;
@@ -21,6 +36,11 @@ function planRelease(queue, magazine, sitemap, drafts, now, digest, previous = {
     seen.add(a.slug);
     if(!["hold","approved"].includes(a.status)) fail("Unknown status: "+a.slug);
     if(!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}[+-]\d{2}:\d{2}$/.test(a.scheduledAt)||!Number.isFinite(Date.parse(a.scheduledAt))) fail("Invalid publication date");
+    const scheduled = Date.parse(a.scheduledAt);
+    const localDateTime = new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Prague",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"}).format(new Date(scheduled)).replace(" ","T");
+    if (localDateTime !== a.scheduledAt.slice(0,19) || seenDates.has(scheduled)) fail("Duplicate date or wrong Prague timezone: "+a.slug);
+    seenDates.add(scheduled);
+    if(a.status==="hold" && a.approval!==null) fail("HOLD must not retain an approval: "+a.slug);
     const articleUrl=base+a.slug+"/";
     const receipt=receipts[a.slug];
     if(receipt){
@@ -39,11 +59,13 @@ function planRelease(queue, magazine, sitemap, drafts, now, digest, previous = {
        Object.prototype.hasOwnProperty.call(previous.files,a.slug+"/index.html"))
       fail("Existing public article without verified receipt: "+a.slug);
     if(a.status==="hold"){ report.push({slug:a.slug,result:"HOLD"}); continue; }
+    if(queue.publicationEnabled!==true){ report.push({slug:a.slug,result:"GLOBAL_HOLD"}); continue; }
     if(Date.parse(a.scheduledAt)>instant){ report.push({slug:a.slug,result:"FUTURE"}); continue; }
     const p=a.approval;
     if(!p||p.ownerApproved!==true||p.sourceReview!==true||p.visualReview!==true||p.safetyReview!==true||p.legalReview!==true||p.humanEditorialReview!==true||!p.reviewedAt||!p.validUntil||!p.qaRunUrl||!p.evidenceRef||!p.sha256) fail("Missing approval gates: "+a.slug);
     const reviewed=Date.parse(p.reviewedAt), expires=Date.parse(p.validUntil);
-    if(!Number.isFinite(reviewed)||!Number.isFinite(expires)||reviewed>instant||expires<instant||expires<reviewed) fail("Approval expired or invalid: "+a.slug);
+    if(!Number.isFinite(reviewed)||!Number.isFinite(expires)||reviewed>instant||expires<instant||expires<reviewed||expires-reviewed>MAX_REVIEW_AGE_MS||instant-reviewed>MAX_REVIEW_AGE_MS) fail("Approval expired or invalid: "+a.slug);
+    if(!/^[a-f0-9]{40}$/.test(p.draftCommit)||!/^[a-f0-9]{64}$/.test(p.sha256)||typeof p.evidenceRef!=="string"||!p.evidenceRef.trim()) fail("Missing exact approval evidence: "+a.slug);
     if(!/^https:\/\/github\.com\/radegasttomyscz\/flambro\/actions\/runs\/\d+$/.test(p.qaRunUrl)) fail("Invalid QA run reference");
     if(a.draftPath!=="redakcni-zasoba/2027/"+a.slug+"/index.html") fail("Unexpected draft path");
     const html=drafts[a.slug];
@@ -56,8 +78,8 @@ function planRelease(queue, magazine, sitemap, drafts, now, digest, previous = {
     let publicHtml=exact(html,/<meta name="robots" content="noindex,nofollow">/, "", "draft robots");
     publicHtml=exact(publicHtml,/<p class="meta">[\s\S]*?<\/p>/, '<p class="meta">FLAMBRO · Redakční průvodce · Text připraven s využitím AI · <time datetime="'+dateInPrague+'">'+escape(dateInPrague.split("-").reverse().map(x=>String(Number(x))).join(". "))+'</time></p>',"draft byline");
     publicHtml=exact(publicHtml,/<div class="editorial-footnote">[\s\S]*?<\/div>/,"","internal draft note");
-    publicHtml=publicHtml.replaceAll("Redakční návrh připraven s využitím AI dne 30. 11. 2026. Uvedené podklady slouží k odborné kontrole;", "Text připraven s využitím AI;").replaceAll(" Před vydáním je nutná kontrola tvrzení a aktuálnosti zdrojů.", "").replaceAll(" Před vydáním ověřit aktuálnost a přesnost formulací.", "");
-    if(/noindex|NEPUBLIKOVAT|redakční návrh \/ plánované vydání/i.test(publicHtml)) fail("Draft marker remains");
+    publicHtml=publicHtml.replaceAll("Redakční návrh připraven s využitím AI dne 30. 11. 2026. Uvedené podklady slouží k odborné kontrole;", "Text připraven s využitím AI;").replaceAll(" Před vydáním je nutná kontrola tvrzení a aktuálnosti zdrojů.", "").replaceAll(" Před vydáním ověřit aktuálnost a přesnost formulací.", "").replaceAll(" Před vydáním ověřit aktuálnost, přesnost a případné obchodní vztahy.", "");
+    if(/noindex|NEPUBLIKOVAT|redakční návrh \/ plánované vydání|Před vydáním (?:ověřit|je nutná kontrola)/i.test(publicHtml)) fail("Draft marker remains");
     const data={"@context":"https://schema.org","@type":"Article","headline":a.title,"description":a.description,"inLanguage":"cs","datePublished":dateInPrague,"author":{"@type":"Organization","name":"FLAMBRO","url":base},"publisher":{"@type":"Organization","name":"FLAMBRO","url":base},"mainEntityOfPage":url};
     publicHtml=exact(publicHtml,/<\/head>/, '<script type="application/ld+json">'+JSON.stringify(data).replace(/</g,"\\u003c")+'</script>\n</head>',"head closing");
     files[a.slug+"/index.html"]=publicHtml;
@@ -93,4 +115,4 @@ function planRelease(queue, magazine, sitemap, drafts, now, digest, previous = {
   return {files,report,receipts};
 }
 
-export { planRelease };
+export { planRelease, validateQaRun, MAX_REVIEW_AGE_MS };
