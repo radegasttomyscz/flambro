@@ -302,35 +302,35 @@
     {
       "slug": "jak-zazimovat-gril",
       "title": "Jak připravit vychladlý gril na zimní přestávku",
-      "description": "Podzimní checklist: dokumentace, čistota přístupných dílů, vhodný kryt a evidence stavu před dalším použitím.",
+      "description": "Podzimní kontrolní seznam pro bezpečně odstavený gril: běžná údržba, podmínky skladování, vhodný kryt a evidence vybavení.",
       "scheduledAt": "2027-10-07T09:30:00+02:00",
       "draftBranch": "drafts/rijen-2027",
       "draftPath": "redakcni-zasoba/2027/jak-zazimovat-gril/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivně přepracováno 1. 12. 2026 na méně rizikový praktický průvodce; čeká na finální zdrojovou, odbornou, právní, vizuální a lidskou kontrolu přesné verze."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v RIJEN-KONTROLA.md. Bez vlastních postupů skladování LPG, opětovného zapalování, oprav a nedoložených slibů životnosti. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "grilovani-v-zime",
-      "title": "Dá se grilovat v zimě? Co se mění a na co si dát pozor",
-      "description": "Venkovní grilování v zimních podmínkách: žár, vítr, místo, dohled a kontrola teploty.",
+      "title": "Zimní grilování: kdy přípravu raději odložit",
+      "description": "Kontrola podmínek před zimním grilováním: venkovní stanoviště, vítr, sníh, vlhkost, dohled a alternativní menu.",
       "scheduledAt": "2027-10-17T09:30:00+02:00",
       "draftBranch": "drafts/rijen-2027",
       "draftPath": "redakcni-zasoba/2027/grilovani-v-zime/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v RIJEN-KONTROLA.md. Bez vlastních postupů skladování LPG, opětovného zapalování, oprav a nedoložených slibů životnosti. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "jak-prodlouzit-zivotnost-grilu",
-      "title": "Jak prodloužit životnost grilu: péče a kontrola bez zbytečných oprav",
-      "description": "Pravidelná údržba, šetrné čištění, náhradní díly a evidence stavu grilu.",
+      "title": "Náhradní díly ke grilu: jak najít správný díl a servis",
+      "description": "Jak zjistit model a sériové číslo grilu, ověřit kompatibilitu náhradního dílu, připravit podklady pro servis a zkontrolovat bezpečnostní upozornění.",
       "scheduledAt": "2027-10-27T09:30:00+02:00",
       "draftBranch": "drafts/rijen-2027",
       "draftPath": "redakcni-zasoba/2027/jak-prodlouzit-zivotnost-grilu/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v RIJEN-KONTROLA.md. Bez vlastních postupů skladování LPG, opětovného zapalování, oprav a nedoložených slibů životnosti. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "jak-vybrat-gril-jako-darek",
