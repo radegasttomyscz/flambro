@@ -131,3 +131,11 @@ Při revizi byly přímo otevřeny podklady HZS ČR, Health Canada, CDC a výrob
 ## Nejvyšší redakční priorita — potvrzeno zadavatelem 1. 12. 2026
 
 **Bezpečnost a důvěryhodnost Flambra mají přednost před návštěvností i výdělkem.** Raději nižší návštěvnost, vynechaný termín nebo menší počet článků než riziko pokuty, újmy či právních problémů. Toto pravidlo má přednost před SEO, publikačním kalendářem i monetizací. Pokud nelze tvrzení přímo doložit, odstranit je; pokud je sporné samotné téma, nahradit je. HOLD není možné zrušit pouhým technickým testem nebo kvůli termínu.
+
+
+## Závěrečný audit 1. 12. 2026 — dodatečné pojistky
+- Globální přepínač `publicationEnabled` je výslovně false. Ani položka approved se nepublikuje při vypnutém přepínači; jeho zapnutí vyžaduje samostatné vědomé rozhodnutí vlastníka. Všech 36 položek stále HOLD a approval null.
+- Schválený commit musí být aktuální špičkou pracovní větve, společný article-system.css se musí shodovat s produkcí. Jakákoli nová verze vyžaduje opakování QA a schválení.
+- QA musí být konkrétní úspěšný workflow pro danou měsíční větev, pull_request v tomto repozitáři, shodné SHA, úspěšný test i uložení artefaktů. Požaduje se QA provedená nejvýše 7 dnů před vydáním, před finálním schválením. Platnost redakčního schválení nejvýše 7 dnů; jde o přísnou interní politiku, nikoli legislativní lhůtu. Při prodlevě znovu prověřit a schválit.
+- Kontroluje se jedinečnost termínů a skutečný čas v Europe/Prague včetně letního času. HOLD nesmí obsahovat staré approval. Interní věty o čekající revizi se nesmí dostat do veřejného článku.
+- Žádný test nesmí sám nastavit skutečné schvalovací příznaky. Testy používají syntetická data pouze v paměti. Stav konkrétních běhů viz evidence auditu.

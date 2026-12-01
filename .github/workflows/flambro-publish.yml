@@ -25,7 +25,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   test:
-    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && (github.head_ref == 'automation/publishing-2027' || github.head_ref == 'automation/h1-2027' || github.head_ref == 'automation/full-year-2027' || github.head_ref == 'automation/conservative-rewrites-2027')
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && (github.head_ref == 'automation/publishing-2027' || github.head_ref == 'automation/h1-2027' || github.head_ref == 'automation/full-year-2027' || github.head_ref == 'automation/conservative-rewrites-2027' || github.head_ref == 'automation/final-audit-2027')
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:

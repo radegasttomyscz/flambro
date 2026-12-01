@@ -4,7 +4,7 @@ import { dirname } from "node:path";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import assert from "node:assert/strict";
-import { planRelease } from "./plan-release.mjs";
+import { planRelease, validateQaRun } from "./plan-release.mjs";
 const mode = process.argv[2] || "--preview";
 assert.ok(["--test","--preview","--apply"].includes(mode), "Invalid mode");
 const root = ".github/flambro/";
@@ -35,11 +35,12 @@ for(const a of queue.articles){
     drafts[a.slug]=blob(branch,a.draftPath);
     continue;
   }
-  if(a.status!=="approved" || Date.parse(a.scheduledAt)>Date.parse(now)) continue;
+  if(queue.publicationEnabled!==true || a.status!=="approved" || Date.parse(a.scheduledAt)>Date.parse(now)) continue;
   const p=a.approval;
   assert.ok(p,"Missing approval");
   assert.match(p.draftCommit,/^[0-9a-f]{40}$/,"Missing exact approved commit");
-  git("merge-base","--is-ancestor",p.draftCommit,branch);
+  assert.equal(git("rev-parse",branch),p.draftCommit,"Approved draft is not the current branch tip");
+  assert.equal(digest(blob(p.draftCommit,"assets/article-system.css")),digest(read("assets/article-system.css")),"Approved draft CSS differs from production");
   drafts[a.slug]=blob(p.draftCommit,a.draftPath);
   const match=String(p.qaRunUrl).match(/^https:\/\/github\.com\/radegasttomyscz\/flambro\/actions\/runs\/(\d+)$/);
   assert.ok(match,"Invalid QA link");
@@ -48,10 +49,14 @@ for(const a of queue.articles){
   const response=await fetch("https://api.github.com/repos/"+repo+"/actions/runs/"+match[1],{headers:{Authorization:"Bearer "+token,Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"}});
   assert.ok(response.ok,"Cannot verify QA run: "+response.status);
   const run=await response.json();
-  assert.equal(run.conclusion,"success","QA did not pass");
-  assert.equal(run.head_sha,p.draftCommit,"QA does not match approved draft commit");
-  assert.ok(String(run.name).startsWith("FLAMBRO draft visual QA"),"Not the visual QA workflow");
-  assert.equal(run.head_branch,a.draftBranch,"QA branch mismatch");
+  validateQaRun(run,a,now,repo);
+  const jobsResponse=await fetch("https://api.github.com/repos/"+repo+"/actions/runs/"+match[1]+"/jobs",{headers:{Authorization:"Bearer "+token,Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"}});
+  assert.ok(jobsResponse.ok,"Cannot verify QA jobs");
+  const jobs=await jobsResponse.json();
+  const job=jobs.jobs?.find(j=>j.name==="preview-check"&&j.conclusion==="success");
+  assert.ok(job,"Required visual QA job missing");
+  assert.ok(job.steps?.some(s=>s.conclusion==="success"&&(s.name==="Run browser checks and capture screenshots"||/^Run python tools\/qa-.*\.py \.$/.test(s.name))),"Visual QA test step missing");
+  assert.ok(job.steps?.some(s=>s.conclusion==="success"&&(s.name==="Save QA screenshots and JSON report"||/^Run actions\/upload-artifact@/.test(s.name))),"Visual QA artifact upload missing");
 }
 const clone=x=>JSON.parse(JSON.stringify(x));
 if(mode==="--test"){
@@ -60,13 +65,29 @@ if(mode==="--test"){
   assert.ok(queue.articles.every(a=>a.status==="hold" && a.approval===null));
   assert.equal(Object.keys(receipts).length,0,"Initial test requires empty receipt history");
   assert.equal(Object.keys(planRelease(queue,magazine,sitemap,drafts,finalDate,digest).files).length,0);
+  assert.equal(queue.publicationEnabled,false,"Initial production switch must stay off");
   const q=clone(queue);
+  q.publicationEnabled=true;
   for(const a of q.articles){
     const t=Date.parse(a.scheduledAt);
     a.status="approved";
-    a.approval={ownerApproved:true,sourceReview:true,visualReview:true,safetyReview:true,legalReview:true,humanEditorialReview:true,reviewedAt:new Date(t-86400000).toISOString(),validUntil:new Date(t+86400000).toISOString(),qaRunUrl:"https://github.com/radegasttomyscz/flambro/actions/runs/123",evidenceRef:"SYNTHETIC TEST ONLY",sha256:digest(drafts[a.slug])};
+    a.approval={ownerApproved:true,sourceReview:true,visualReview:true,safetyReview:true,legalReview:true,humanEditorialReview:true,reviewedAt:new Date(t-86400000).toISOString(),validUntil:new Date(t+86400000).toISOString(),qaRunUrl:"https://github.com/radegasttomyscz/flambro/actions/runs/123",evidenceRef:"SYNTHETIC TEST ONLY",draftCommit:"0".repeat(40),sha256:digest(drafts[a.slug])};
   }
   assert.equal(Object.keys(planRelease(q,magazine,sitemap,drafts,"2027-01-07T09:29:59+01:00",digest).files).length,0);
+  const frozen=clone(q);frozen.publicationEnabled=false;
+  assert.equal(Object.keys(planRelease(frozen,magazine,sitemap,drafts,finalDate,digest).files).length,0);
+  const noSwitch=clone(q);delete noSwitch.publicationEnabled;
+  assert.throws(()=>planRelease(noSwitch,magazine,sitemap,drafts,finalDate,digest),/missing explicit publication switch/);
+  const duplicate=clone(q);duplicate.articles[1].scheduledAt=duplicate.articles[0].scheduledAt;
+  assert.throws(()=>planRelease(duplicate,magazine,sitemap,drafts,"2027-01-06T09:30:00+01:00",digest),/Duplicate date/);
+  const wrongZone=clone(q);wrongZone.articles[0].scheduledAt="2027-01-07T09:30:00+02:00";
+  assert.throws(()=>planRelease(wrongZone,magazine,sitemap,drafts,"2027-01-06T09:30:00+01:00",digest),/wrong Prague timezone/);
+  const stale=clone(q);stale.articles[0].approval.reviewedAt="2026-12-01T10:00:00+01:00";
+  assert.throws(()=>planRelease(stale,magazine,sitemap,drafts,q.articles[0].scheduledAt,digest),/Approval expired/);
+  const a0=q.articles[0], qa={repository:{full_name:repo},head_repository:{full_name:repo},name:"FLAMBRO draft visual QA (never publish)",path:".github/workflows/qa-lednove-clanky.yml",event:"pull_request",status:"completed",conclusion:"success",head_branch:a0.draftBranch,head_sha:a0.approval.draftCommit,updated_at:a0.approval.reviewedAt};
+  validateQaRun(qa,a0,a0.scheduledAt,repo);
+  for(const [k,v] of Object.entries({path:".github/workflows/other.yml",event:"push",conclusion:"failure",head_sha:"1".repeat(40),updated_at:"2026-01-01T00:00:00Z"})){assert.throws(()=>validateQaRun({...qa,[k]:v},a0,a0.scheduledAt,repo),/Unverified/);}
+  console.log("PASS global freeze, explicit switch, timezone, duplicate dates, stale approval, visual QA identity and freshness.");
   assert.throws(()=>planRelease(q,magazine,sitemap,{...drafts,[q.articles[0].slug]:drafts[q.articles[0].slug]+" "},q.articles[0].scheduledAt,digest),/Unapproved content version/);
   const bad=clone(q);bad.articles[0].approval.safetyReview=false;
   assert.throws(()=>planRelease(bad,magazine,sitemap,drafts,q.articles[0].scheduledAt,digest),/Missing approval gates/);
@@ -79,6 +100,7 @@ if(mode==="--test"){
     const path=a.slug+"/index.html";
     assert.ok(out.files[path].includes('target="_blank" rel="sponsored nofollow noopener noreferrer"'));
     assert.ok(!out.files[path].includes("noindex"));
+    assert.ok(!/NEPUBLIKOVAT|Před vydáním (?:ověřit|je nutná kontrola)/i.test(out.files[path]));
     assert.ok(out.files[path].includes("Text připraven s využitím AI"));
     mag=out.files["magazin/index.html"];map=out.files["sitemap.xml"];
     prev={receipts:out.receipts,files:{...prev.files,[path]:out.files[path]}};
