@@ -335,35 +335,35 @@
     {
       "slug": "jak-vybrat-gril-jako-darek",
       "title": "Jak vybrat gril jako dárek",
-      "description": "Nákupní checklist při výběru grilu pro druhého: prostor, obsluha, rozpočet, bezpečnost a servis.",
+      "description": "Kontrolní seznam před darováním grilu: potřeby obdarovaného, vhodné stanoviště, celkové náklady, dokumentace a podmínky nákupu.",
       "scheduledAt": "2027-11-07T09:30:00+01:00",
       "draftBranch": "drafts/listopad-2027",
       "draftPath": "redakcni-zasoba/2027/jak-vybrat-gril-jako-darek/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v LISTOPAD-KONTROLA.md. Bez nedoložených reklamních tvrzení, recenzí, slev a návodů na práci se žhavým palivem. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "grilovaci-prislusenstvi-jako-darek",
-      "title": "Grilovací příslušenství jako dárek: co má opravdu smysl",
-      "description": "Dárky podle potřeb majitele grilu: teploměr, náčiní, čisticí pomůcky a kompatibilní příslušenství.",
+      "title": "Grilovací příslušenství jako dárek: podle čeho vybírat",
+      "description": "Výběr dárku pro majitele grilu podle konkrétních potřeb: teploměr, náčiní, ochranné pomůcky a kompatibilní doplňky.",
       "scheduledAt": "2027-11-17T09:30:00+01:00",
       "draftBranch": "drafts/listopad-2027",
       "draftPath": "redakcni-zasoba/2027/grilovaci-prislusenstvi-jako-darek/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v LISTOPAD-KONTROLA.md. Bez nedoložených reklamních tvrzení, recenzí, slev a návodů na práci se žhavým palivem. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "kotlovy-gril-jak-funguje",
-      "title": "Kotlový gril: jak funguje a pro koho se hodí",
-      "description": "Princip kotlového grilu na uhlí, práce s poklopem, dvě zóny a kritéria vhodnosti.",
+      "title": "Kotlový gril na uhlí: jaké části má a k čemu slouží",
+      "description": "Přehled konstrukce kotlového grilu: palivový a grilovací rošt, poklop, průduchy, popelník a dokumentace konkrétního modelu.",
       "scheduledAt": "2027-11-27T09:30:00+01:00",
       "draftBranch": "drafts/listopad-2027",
       "draftPath": "redakcni-zasoba/2027/kotlovy-gril-jak-funguje/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na ověření všech tvrzení, vizuální QA, odbornou a právní kontrolu a lidské schválení."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v LISTOPAD-KONTROLA.md. Bez nedoložených reklamních tvrzení, recenzí, slev a návodů na práci se žhavým palivem. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "jak-pripravit-grilovani-v-chladnem-pocasi",
