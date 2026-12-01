@@ -103,36 +103,36 @@
     },
     {
       "slug": "jak-grilovat-kureci-maso",
-      "title": "Jak grilovat kuřecí maso: od přípravy po kontrolu propečení",
-      "description": "Kuřecí prsa, stehna a další porce na grilu. Jak připravit maso, zvolit zónu žáru, měřit vnitřní teplotu a předejít křížové kontaminaci.",
+      "title": "Kuřecí maso na gril: jak připravit suroviny a čisté náčiní",
+      "description": "Praktická příprava kuřecího masa před grilováním: kontrola obalu, chlazení, rozmrazování, marináda a oddělení náčiní.",
       "scheduledAt": "2027-04-07T09:30:00+02:00",
       "draftBranch": "drafts/duben-2027",
       "draftPath": "redakcni-zasoba/2027/jak-grilovat-kureci-maso/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na finální kontrolu jednotlivých tvrzení, bezpečnostní a vizuální QA, schválení a ověření aktuálnosti."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v DUBEN-KONTROLA.md. Bez vlastních teplotních režimů a návodů na nedostatečnou tepelnou úpravu. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "jak-grilovat-steak",
       "title": "Steak na grilu: jak vybrat maso a připravit vybavení",
-      "description": "Nákupní a přípravný checklist pro domácí grilování hovězího steaku. Výběr podle etikety, počtu porcí, náčiní a ověřeného receptu.",
+      "description": "Nákupní checklist pro domácí grilování hovězího steaku. Výběr řezu podle receptu, označení potraviny, rozměrů a dostupného vybavení.",
       "scheduledAt": "2027-04-17T09:30:00+02:00",
       "draftBranch": "drafts/duben-2027",
       "draftPath": "redakcni-zasoba/2027/jak-grilovat-steak/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "HOLD: preventivně přepracováno 1. 12. 2026 na méně rizikový praktický průvodce; čeká na finální zdrojovou, odbornou, právní, vizuální a lidskou kontrolu přesné verze."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v DUBEN-KONTROLA.md. Bez vlastních teplotních režimů a návodů na nedostatečnou tepelnou úpravu. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "proc-se-maso-lepi-na-grilovaci-rost",
-      "title": "Proč se maso lepí na grilovací rošt a jak tomu předcházet",
-      "description": "Diagnostika přilepeného masa na grilu: předehřátí, čistota roštu, olej, intenzita žáru a správný okamžik obracení.",
+      "title": "Proč se maso lepí na grilovací rošt a jak připravit rošt",
+      "description": "Praktická kontrola čistoty roštu, vhodného náčiní a přípravy před grilováním. Doporučení výrobce bez garance výsledku.",
       "scheduledAt": "2027-04-27T09:30:00+02:00",
       "draftBranch": "drafts/duben-2027",
       "draftPath": "redakcni-zasoba/2027/proc-se-maso-lepi-na-grilovaci-rost/index.html",
       "status": "hold",
       "approval": null,
-      "reason": "Návrh; čeká na finální kontrolu jednotlivých tvrzení, bezpečnostní a vizuální QA, schválení a ověření aktuálnosti."
+      "reason": "HOLD: preventivní zdrojová revize 1. 12. 2026; podklady a rozsah kontroly v DUBEN-KONTROLA.md. Bez vlastních teplotních režimů a návodů na nedostatečnou tepelnou úpravu. Zbývá aktuálnost, vizuální QA přesné verze, odborné, právní a lidské schválení."
     },
     {
       "slug": "teploty-masa-pri-grilovani",
