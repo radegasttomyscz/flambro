@@ -87,3 +87,29 @@ Dokumentace GitHub:
 - https://docs.github.com/en/rest/pages/pages#request-a-github-pages-build
 - https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 - https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows
+
+## Preventivní výběr nízkorizikových témat — 1. 12. 2026
+
+Zásada zadavatele: nepsat na hraně legislativy ani bezpečnosti; pokud přínos článku stojí na sporné či obtížně doložitelné radě, téma změnit nebo nahradit. Návštěvnost, SEO, affiliate příjem ani již investovaný čas nemají přednost před bezpečností a doložitelností. Tato zásada doplňuje předchozí pravidla, nenahrazuje faktografickou a lidskou kontrolu.
+
+- Vybírat především neutrální praktická témata: organizace domácího grilování, výběr vybavení podle potřeb a dokumentace, péče o vychladlé zařízení podle návodu, nápady na servírování a zahradní inspirace.
+- Nevytvářet návody na nedostatečnou tepelnou úpravu, studené uzení nebo konzervaci, improvizované zásahy do plynu či elektřiny, experimentální hašení, obcházení zákazů, zdravotní či léčebné sliby, ani produktové či výživové srovnání bez dostatečných podkladů.
+- Běžná bezpečnostní upozornění nevynechávat jen proto, že jsou bezpečnostní: musí vycházet z přímo ověřených relevantních zdrojů a návodu konkrétního výrobce. Nepřebírat rozporné zahraniční limity do role univerzálního českého doporučení.
+- Pokud je hlavní myšlenka článku obtížně obhajitelná, nepomůže disclaimer, neurčitá formulace ani jediný odkaz na zdroj. Nahradit hlavní myšlenku nebo celý článek. Nejasný článek nesmí být schválen jen proto, že je v kalendáři.
+- Ani téma s nižším rizikem není automaticky bezpečné či právně bezvadné. Zachovat kontrolu jednotlivých tvrzení, autorských práv, reklamy, lidské odpovědnosti a aktuálnosti. Odděleně řešit povinnosti provozovatele webu a případného prodeje výrobků.
+- Pokud není možné bezpečnou úpravu doložit, přeskočit termín. Žádné automatické vydání za každou cenu.
+
+### Prioritní změny témat před schválením
+Následující návrhy zůstávají HOLD; původní texty se zachovávají v pracovních větvích pro evidenci. Jde o konzervativní redakční rozhodnutí, nikoli závěr, že původní téma porušuje zákon.
+
+| Původní téma | Bezpečnější směr |
+|---|---|
+| Steak: propečení | Výběr řezu a příprava pomůcek; bez návodu na krvavé či nedostatečně tepelně upravené maso. |
+| Tabulka minimálních teplot masa | Výběr, použití a čtení potravinářského teploměru v domácí praxi; bez kombinování rozdílných národních tabulek, obsahově odlišit od březnového nákupního průvodce. |
+| Kouř, hořící tuk a plameny | Prevence znečištění a příprava vychladlého grilu podle návodu; bez vlastních návodů k hašení, zachovat ověřená základní varování. |
+| Grilování na zahradě a terase | Checklist výběru stanoviště podle návodu a místních podmínek; bez paušálních právních závěrů o balkonech. |
+| Low & Slow | Plánování delšího grilování, časová organizace a vybavení; bez vlastních časově-teplotních režimů. |
+| Dřevo k uzení | Orientace v označení a kompatibilitě udicího příslušenství; bez postupů konzervace a studeného uzení. |
+| Zazimování grilu | Kontrola vychladlého zařízení, evidence příslušenství, ochrana podle návodu; bez vlastních instrukcí ke skladování plynových lahví. |
+
+Změny titulů, textů a termínů se musí promítnout do publikační fronty a projít novou kontrolou přesné verze. K 1. 12. 2026 nebyly náhradní texty tímto zápisem vytvořeny a žádný z 36 článků nebyl schválen.
