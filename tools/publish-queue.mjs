@@ -1,10 +1,11 @@
 // Flambro: explicit approval-gated publishing. Draft branches are DATA only.
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
-import { dirname } from "node:path";
+import { readFileSync, writeFileSync, mkdirSync, existsSync, mkdtempSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join } from "node:path";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import assert from "node:assert/strict";
-import { planRelease, validateQaRun } from "./plan-release.mjs";
+import { planRelease, validateQaRun, validateAutoRecord } from "./plan-release.mjs";
 const mode = process.argv[2] || "--preview";
 assert.ok(["--test","--preview","--apply"].includes(mode), "Invalid mode");
 const root = ".github/flambro/";
@@ -17,6 +18,22 @@ const receipts = JSON.parse(read(root+"receipts.json"));
 const magazine=read("magazin/index.html"), sitemap=read("sitemap.xml");
 const drafts={}, previous={receipts,files:{}}, now=new Date().toISOString();
 const repo="radegasttomyscz/flambro";
+const verifiedAuto={};
+const runBrowserQA=(slug,html)=>{
+  const dir=mkdtempSync(join(tmpdir(),"flambro-preview-"));
+  try{
+    mkdirSync(join(dir,"assets"));mkdirSync(join(dir,slug));
+    writeFileSync(join(dir,"assets","article-system.css"),read("assets/article-system.css"));
+    writeFileSync(join(dir,slug,"index.html"),html);
+    execFileSync("python",["tools/qa-auto-release.py",dir,slug],{stdio:"inherit",timeout:120000});
+  }finally{rmSync(dir,{recursive:true,force:true});}
+};
+async function checkSource(url){
+  const response=await fetch(url,{redirect:"error",signal:AbortSignal.timeout(20000),headers:{"User-Agent":"FLAMBRO source availability check","Accept":"text/html"}});
+  const ok=response.ok && (response.headers.get("content-type")||"").includes("text/html");
+  await response.body?.cancel();
+  assert.ok(ok,"Source unavailable or unexpected content type: "+url);
+}
 if(mode==="--apply"){
   assert.equal(process.env.GITHUB_REPOSITORY,repo);
   assert.equal(process.env.GITHUB_REF,"refs/heads/main");
@@ -35,7 +52,18 @@ for(const a of queue.articles){
     drafts[a.slug]=blob(branch,a.draftPath);
     continue;
   }
-  if(queue.publicationEnabled!==true || a.status!=="approved" || Date.parse(a.scheduledAt)>Date.parse(now)) continue;
+  if(queue.publicationEnabled!==true || !["approved","auto-reviewed"].includes(a.status) || Date.parse(a.scheduledAt)>Date.parse(now)) continue;
+  if(a.status==="auto-reviewed"){
+    const p=a.autoReview;
+    assert.match(p?.draftCommit??"",/^[a-f0-9]{40}$/);
+    assert.equal(git("rev-parse",branch),p.draftCommit,"Evergreen branch changed");
+    assert.equal(digest(blob(p.draftCommit,"assets/article-system.css")),digest(read("assets/article-system.css")),"Evergreen CSS changed");
+    drafts[a.slug]=blob(p.draftCommit,a.draftPath);
+    validateAutoRecord(a,drafts[a.slug],now);
+    for(const url of p.sourceUrls)await checkSource(url);
+    verifiedAuto[a.slug]=p.blobSha;
+    continue;
+  }
   const p=a.approval;
   assert.ok(p,"Missing approval");
   assert.match(p.draftCommit,/^[0-9a-f]{40}$/,"Missing exact approved commit");
@@ -62,11 +90,12 @@ const clone=x=>JSON.parse(JSON.stringify(x));
 if(mode==="--test"){
   assert.ok(queue.articles.length>0, "Queue must not be empty");
   const finalDate = new Date(Math.max(...queue.articles.map(a=>Date.parse(a.scheduledAt)))+7*86400000).toISOString();
-  assert.ok(queue.articles.every(a=>a.status==="hold" && a.approval===null));
+  assert.ok(queue.articles.every(a=>["hold","auto-reviewed"].includes(a.status) && a.approval===null));
   assert.equal(Object.keys(receipts).length,0,"Initial test requires empty receipt history");
-  assert.equal(Object.keys(planRelease(queue,magazine,sitemap,drafts,finalDate,digest).files).length,0);
-  assert.equal(queue.publicationEnabled,false,"Initial production switch must stay off");
-  const q=clone(queue);
+  const initial=clone(queue);initial.publicationEnabled=false;
+  for(const a of initial.articles){a.status="hold";a.approval=null;delete a.autoReview;}
+  assert.equal(Object.keys(planRelease(initial,magazine,sitemap,drafts,finalDate,digest).files).length,0);
+  const q=clone(initial);
   q.publicationEnabled=true;
   for(const a of q.articles){
     const t=Date.parse(a.scheduledAt);
@@ -117,8 +146,27 @@ if(mode==="--test"){
   assert.throws(()=>planRelease(q,mag,map,drafts,finalDate,digest),/without verified receipt/);
   assert.throws(()=>planRelease(q,mag,map,drafts,finalDate,digest,{receipts:prev.receipts,files:{...prev.files,[q.articles[0].slug+"/index.html"]:"corrupt"}}),/Published receipt conflicts/);
   console.log("PASS "+q.articles.length+" successive releases, HOLD, approval gates, expiry, SHA-256, canonical, footer, magazine, sitemap, retry, corruption. No writes.");
+  const candidates=queue.articles.filter(a=>a.status==="auto-reviewed");
+  assert.equal(candidates.length,9,"Expected nine reviewed evergreen articles");
+  for(const a of candidates){
+    const test=clone(initial);test.publicationEnabled=true;
+    const i=test.articles.findIndex(x=>x.slug===a.slug);test.articles[i]=clone(a);
+    const proof={[a.slug]:a.autoReview.blobSha};
+    assert.throws(()=>planRelease(test,magazine,sitemap,drafts,a.scheduledAt,digest),/runtime checks missing/);
+    assert.throws(()=>planRelease(test,magazine,sitemap,{...drafts,[a.slug]:drafts[a.slug]+" "},a.scheduledAt,digest,{receipts:{},files:{}},proof),/reviewed content changed/);
+    const out=planRelease(test,magazine,sitemap,drafts,a.scheduledAt,digest,{receipts:{},files:{}},proof);
+    assert.equal(Object.keys(out.files).length,3);
+    assert.equal(Object.keys(planRelease(test,magazine,sitemap,drafts,new Date(Date.parse(a.scheduledAt)-1000).toISOString(),digest,{receipts:{},files:{}},proof).files).length,0);
+    runBrowserQA(a.slug,out.files[a.slug+"/index.html"]);
+    console.log("PASS evergreen preview and browser QA:",a.slug);
+  }
+  const rejected=clone(initial);rejected.publicationEnabled=true;
+  const unsafe=rejected.articles[0];unsafe.status="auto-reviewed";unsafe.autoReview=clone(candidates[0].autoReview);
+  assert.throws(()=>planRelease(rejected,magazine,sitemap,drafts,unsafe.scheduledAt,digest),/outside evergreen allowlist/);
+  console.log("PASS nine evergreen articles; unreviewed content, absent proof and early release blocked. Browser previews only, no writes.");
 }else{
-  const result=planRelease(queue,magazine,sitemap,drafts,now,digest,previous);
+  const result=planRelease(queue,magazine,sitemap,drafts,now,digest,previous,verifiedAuto);
+  for(const a of queue.articles.filter(a=>a.status==="auto-reviewed"))if(result.files[a.slug+"/index.html"])runBrowserQA(a.slug,result.files[a.slug+"/index.html"]);
   console.log(JSON.stringify(result.report,null,2));
   if(mode==="--apply" && Object.keys(result.files).length){
     for(const [path,html] of Object.entries(result.files)){

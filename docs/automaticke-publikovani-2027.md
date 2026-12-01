@@ -139,3 +139,7 @@ Při revizi byly přímo otevřeny podklady HZS ČR, Health Canada, CDC a výrob
 - QA musí být konkrétní úspěšný workflow pro danou měsíční větev, pull_request v tomto repozitáři, shodné SHA, úspěšný test i uložení artefaktů. Požaduje se QA provedená nejvýše 7 dnů před vydáním, před finálním schválením. Platnost redakčního schválení nejvýše 7 dnů; jde o přísnou interní politiku, nikoli legislativní lhůtu. Při prodlevě znovu prověřit a schválit.
 - Kontroluje se jedinečnost termínů a skutečný čas v Europe/Prague včetně letního času. HOLD nesmí obsahovat staré approval. Interní věty o čekající revizi se nesmí dostat do veřejného článku.
 - Žádný test nesmí sám nastavit skutečné schvalovací příznaky. Testy používají syntetická data pouze v paměti. Stav konkrétních běhů viz evidence auditu.
+
+
+## Aktualizace 1. 12. 2026 – výslovný souhlas s nízkorizikovým automatickým režimem
+Globální přepínač true. Vlastník nechce jednotlivé schvalování; po nové AI revizi je devět přesně vymezených nákupních a organizačních článků v režimu auto-reviewed, bez příznaků lidského schválení. Zbývajících 27 HOLD. Režim se nevztahuje na rizikové návody. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md. Schválený přesný Git blob, aktuální větev, CSS, dostupnost zdrojů a izolovaná browser QA při vydání jsou povinné. Dřívější režim approved a požadavky pro něj se nemění. Žádná publikace před termínem, žádná záruka vydání ani právní bezvadnosti.

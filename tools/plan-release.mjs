@@ -1,5 +1,24 @@
 // FLAMBRO release preview: pure transformation, never deploys.
+import { createHash } from "node:crypto";
 const MAX_REVIEW_AGE_MS = 7 * 86400000;
+const AUTO_SLUGS = new Set(["drevene-uhli-vs-brikety","jak-vybrat-prvni-zahradni-gril","co-potrebuji-ke-grilovani","jak-udrzet-stabilni-teplotu-pri-dlouhem-grilovani","rost-grilu-litina-nerez-smalt","jak-prodlouzit-zivotnost-grilu","jak-vybrat-gril-jako-darek","grilovaci-prislusenstvi-jako-darek","jak-naplanovat-grilovaci-vybaveni-na-dalsi-sezonu"]);
+const AUTO_SOURCES = new Set(["https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne","https://ec.europa.eu/safety-gate/screen/home","https://coi.gov.cz/doporuceni-pro-nakupy-na-internetu/","https://www.fao.org/4/X5555E/x5555e03.htm","https://www.fao.org/4/x5328e/x5328e0c.htm","https://www.krizport.cz/rady/chytre-blondynky-radi/nebezpecne-latky"]);
+function validateAutoRecord(a,html,now){
+  const p=a.autoReview;
+  if(!AUTO_SLUGS.has(a.slug)||a.status!=="auto-reviewed"||a.approval!==null||p?.policy!=="evergreen-editorial-v1"||
+     !/^[a-f0-9]{40}$/.test(p.draftCommit)||!/^[a-f0-9]{40}$/.test(p.blobSha)||
+     p.evidenceRef!=="docs/AUTO-REDAKCNI-REVIZE-2027.md"||
+     !Number.isFinite(Date.parse(p.reviewedAt))||Date.parse(p.reviewedAt)>Date.parse(now)||
+     Date.parse(p.reviewedAt)>Date.parse(a.scheduledAt)||
+     !Array.isArray(p.sourceUrls)||!p.sourceUrls.length||p.sourceUrls.some(u=>!AUTO_SOURCES.has(u))||
+     typeof html!=="string") throw Error("Invalid evergreen review record: "+a.slug);
+  const blobHash=createHash("sha1").update("blob "+Buffer.byteLength(html,"utf8")+"\0").update(html,"utf8").digest("hex");
+  if(blobHash!==p.blobSha)throw Error("Evergreen reviewed content changed: "+a.slug);
+  const list=html.match(/<ol class="source-list">[\s\S]*?<\/ol>/)?.[0]??"";
+  const urls=[...list.matchAll(/href="([^"]+)"/g)].map(m=>m[1]);
+  if(JSON.stringify(urls)!==JSON.stringify(p.sourceUrls))throw Error("Evergreen source list changed: "+a.slug);
+  return p;
+}
 function validateQaRun(run, article, now, repo) {
   const p = article.approval;
   const month = article.draftBranch.match(/^drafts\/([a-z]+)-2027$/)?.[1];
@@ -14,7 +33,7 @@ function validateQaRun(run, article, now, repo) {
       Date.parse(now) - updated > MAX_REVIEW_AGE_MS || updated > Date.parse(now))
     throw new Error("Unverified, outdated or mismatched visual QA: "+article.slug);
 }
-function planRelease(queue, magazine, sitemap, drafts, now, digest, previous = { receipts: {}, files: {} }) {
+function planRelease(queue, magazine, sitemap, drafts, now, digest, previous = { receipts: {}, files: {} }, verifiedAuto = {}) {
   const fail = msg => { throw new Error(msg); };
   const escape = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
   const exact = (s, re, replacement, label) => {
@@ -34,13 +53,15 @@ function planRelease(queue, magazine, sitemap, drafts, now, digest, previous = {
   for(const a of queue.articles){
     if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(a.slug)||seen.has(a.slug)) fail("Invalid or duplicate slug");
     seen.add(a.slug);
-    if(!["hold","approved"].includes(a.status)) fail("Unknown status: "+a.slug);
+    if(!["hold","approved","auto-reviewed"].includes(a.status)) fail("Unknown status: "+a.slug);
     if(!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}[+-]\d{2}:\d{2}$/.test(a.scheduledAt)||!Number.isFinite(Date.parse(a.scheduledAt))) fail("Invalid publication date");
     const scheduled = Date.parse(a.scheduledAt);
     const localDateTime = new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Prague",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"}).format(new Date(scheduled)).replace(" ","T");
     if (localDateTime !== a.scheduledAt.slice(0,19) || seenDates.has(scheduled)) fail("Duplicate date or wrong Prague timezone: "+a.slug);
     seenDates.add(scheduled);
-    if(a.status==="hold" && a.approval!==null) fail("HOLD must not retain an approval: "+a.slug);
+    if((a.status==="hold"||a.status==="auto-reviewed") && a.approval!==null) fail("Non-human approval state must not retain an approval: "+a.slug);
+    if(a.status==="auto-reviewed"&&!AUTO_SLUGS.has(a.slug))fail("Article is outside evergreen allowlist: "+a.slug);
+    if(a.status!=="auto-reviewed"&&a.autoReview!=null)fail("Unexpected evergreen record: "+a.slug);
     const articleUrl=base+a.slug+"/";
     const receipt=receipts[a.slug];
     if(receipt){
@@ -61,14 +82,21 @@ function planRelease(queue, magazine, sitemap, drafts, now, digest, previous = {
     if(a.status==="hold"){ report.push({slug:a.slug,result:"HOLD"}); continue; }
     if(queue.publicationEnabled!==true){ report.push({slug:a.slug,result:"GLOBAL_HOLD"}); continue; }
     if(Date.parse(a.scheduledAt)>instant){ report.push({slug:a.slug,result:"FUTURE"}); continue; }
-    const p=a.approval;
+    let p=a.approval;
+    const html=drafts[a.slug];
+    if(a.status==="auto-reviewed"){
+      const r=validateAutoRecord(a,html,now);
+      if(verifiedAuto[a.slug]!==r.blobSha)fail("Evergreen runtime checks missing: "+a.slug);
+      if(instant-scheduled>MAX_REVIEW_AGE_MS)fail("Evergreen publication window expired: "+a.slug);
+      p={sha256:digest(html)};
+    }else{
     if(!p||p.ownerApproved!==true||p.sourceReview!==true||p.visualReview!==true||p.safetyReview!==true||p.legalReview!==true||p.humanEditorialReview!==true||!p.reviewedAt||!p.validUntil||!p.qaRunUrl||!p.evidenceRef||!p.sha256) fail("Missing approval gates: "+a.slug);
     const reviewed=Date.parse(p.reviewedAt), expires=Date.parse(p.validUntil);
     if(!Number.isFinite(reviewed)||!Number.isFinite(expires)||reviewed>instant||expires<instant||expires<reviewed||expires-reviewed>MAX_REVIEW_AGE_MS||instant-reviewed>MAX_REVIEW_AGE_MS) fail("Approval expired or invalid: "+a.slug);
     if(!/^[a-f0-9]{40}$/.test(p.draftCommit)||!/^[a-f0-9]{64}$/.test(p.sha256)||typeof p.evidenceRef!=="string"||!p.evidenceRef.trim()) fail("Missing exact approval evidence: "+a.slug);
     if(!/^https:\/\/github\.com\/radegasttomyscz\/flambro\/actions\/runs\/\d+$/.test(p.qaRunUrl)) fail("Invalid QA run reference");
+    }
     if(a.draftPath!=="redakcni-zasoba/2027/"+a.slug+"/index.html") fail("Unexpected draft path");
-    const html=drafts[a.slug];
     if(typeof html!=="string"||digest(html)!==p.sha256) fail("Unapproved content version: "+a.slug);
     if(typeof a.title!=="string"||typeof a.description!=="string"||!a.title.trim()||!a.description.trim()) fail("Missing editorial metadata");
     if(!html.includes("<h1>"+escape(a.title)+"</h1>")||!html.includes('name="description" content="'+escape(a.description)+'"')) fail("Metadata does not match article");
@@ -115,4 +143,4 @@ function planRelease(queue, magazine, sitemap, drafts, now, digest, previous = {
   return {files,report,receipts};
 }
 
-export { planRelease, validateQaRun, MAX_REVIEW_AGE_MS };
+export { planRelease, validateQaRun, validateAutoRecord, MAX_REVIEW_AGE_MS };
