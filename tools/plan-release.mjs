@@ -107,6 +107,10 @@ function planRelease(queue, magazine, sitemap, drafts, now, digest, previous = {
     publicHtml=exact(publicHtml,/<p class="meta">[\s\S]*?<\/p>/, '<p class="meta">FLAMBRO · Redakční průvodce · Text připraven s využitím AI · <time datetime="'+dateInPrague+'">'+escape(dateInPrague.split("-").reverse().map(x=>String(Number(x))).join(". "))+'</time></p>',"draft byline");
     publicHtml=exact(publicHtml,/<div class="editorial-footnote">[\s\S]*?<\/div>/,"","internal draft note");
     publicHtml=publicHtml.replaceAll("Redakční návrh připraven s využitím AI dne 30. 11. 2026. Uvedené podklady slouží k odborné kontrole;", "Text připraven s využitím AI;").replaceAll(" Před vydáním je nutná kontrola tvrzení a aktuálnosti zdrojů.", "").replaceAll(" Před vydáním ověřit aktuálnost a přesnost formulací.", "").replaceAll(" Před vydáním ověřit aktuálnost, přesnost a případné obchodní vztahy.", "");
+    // Site-wide privacy rules: no remote fonts, legal contact on every published article.
+    publicHtml=publicHtml.replace(/<link\b[^>]*\bhref=["']https:\/\/fonts\.(?:googleapis|gstatic)\.com[^"']*["'][^>]*>\s*/gi,"");
+    publicHtml=exact(publicHtml,/<\/footer>/,"<p style=\"margin:12px auto;text-align:center;line-height:1.6\"><a href=\"/ochrana-soukromi/\" style=\"color:inherit;text-decoration:underline\">Ochrana soukromí a provozovatel</a></p></footer>","privacy footer");
+    if(/fonts\.(?:googleapis|gstatic)\.com/i.test(publicHtml)) fail("Remote font reference remains");
     if(/noindex|NEPUBLIKOVAT|redakční návrh \/ plánované vydání|Před vydáním (?:ověřit|je nutná kontrola)/i.test(publicHtml)) fail("Draft marker remains");
     const data={"@context":"https://schema.org","@type":"Article","headline":a.title,"description":a.description,"inLanguage":"cs","datePublished":dateInPrague,"author":{"@type":"Organization","name":"FLAMBRO","url":base},"publisher":{"@type":"Organization","name":"FLAMBRO","url":base},"mainEntityOfPage":url};
     publicHtml=exact(publicHtml,/<\/head>/, '<script type="application/ld+json">'+JSON.stringify(data).replace(/</g,"\\u003c")+'</script>\n</head>',"head closing");
