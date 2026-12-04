@@ -31,3 +31,6 @@ Rozsah: veřejná homepage (webová rešerše), zdrojový kód všech tří dosa
 - GitHub https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits ; https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages ; https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement .
 - Přístupnost https://coi.gov.cz/pro-podnikatele/pristupnost-vyrobku-a-sluzeb-pro-podnikatele/ ; směrnice https://eur-lex.europa.eu/legal-content/CS/ALL/?uri=CELEX%3A32023L2673 .
 Závěr: nejde o potvrzení souladu nebo záruku absence pokut. Uvedené nedostatky mají být odstraněny před obnovením nabídky. Vyžádat potvrzení faktů od provozovatele a kvalifikované posouzení výrobku a obchodního procesu. 
+
+
+Doplněn údaj o evidenci v živnostenském rejstříku podle odvozeného výpisu; úřední ověření nadále zbývá. Primární znění § 435 občanského zákoníku: https://e-sbirka.gov.cz/sb/2012/89?odkazId=214769895 . První automatická kontrola odhalila mobilní přetečení homepage při 390 px, upraveny mobilní styly. Při sloučení doložit výsledek opakovaného testu přesného commitu v PR #20.
