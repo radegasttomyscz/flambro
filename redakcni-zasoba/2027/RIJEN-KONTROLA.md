@@ -1,0 +1,33 @@
+# Říjen 2027 – preventivní redakční revize 1. 12. 2026
+
+**HOLD všech tří návrhů.** Níže uvedené stránky a popsané pasáže byly přímo načteny při této revizi 1. 12. 2026. Čísla řádků označují textový výstup načtené stránky, nikoli stabilní číslování HTML. Jde o cílenou faktografickou a bezpečnostní revizi, nikoli nezávislý odborný posudek, právní stanovisko, kontrolu fyzických výrobků nebo lidské schválení.
+
+## 7. 10. – příprava vychladlého grilu na zimní přestávku
+HTML blob 0e7b2d49cb38a3d8f3fa4483ae76d7a1803baceb.
+- [Weber – Preparing Your Grill For Storage](https://amer.weber.com/en-us/blogs/burning-questions/preparing-your-grill-for-storage), Critters (68–71), Corrosion & Oxidation a Storing Your Grill (78–82): odstranění zbytků jídla a tuku, kryt pro čistotu vnějšího povrchu při venkovním skladování, varování před skladováním propanové lahve uvnitř. Nepřebírány pokyny k čištění hořáků, vypalování plísní, univerzální tvrzení o skladování zařízení nebo příslib životnosti. Kryt pouze po odstavení a vychladnutí podle návodu, nikdy v provozu.
+- [Weber – How to Deep Clean Your Gas, Charcoal, or Pellet Grill](https://amer.weber.com/en-us/blogs/tips-techniques/how-to-deep-clean-your-gas-charcoal-or-pellet-grill), úvod 66–67, kroky čištění 104–116 a samostatná část od 118: rozdílné postupy podle typu grilu, vypnutí a vychladnutí před důkladným čištěním, rošt a záchytné části. Nepřebírány instrukce k odpojování paliva, čištění hořáků, vypalování ani univerzální intervaly.
+- [HZS ČR – Grilování má svá pravidla](https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne), řádky 19 a 34: návod výrobce a dohled do úplného vychladnutí.
+- [Weber ČR – Bezpečnostní pokyny](https://www.weber.com/CZ/cs/bezpecnost/weber-49370.html), řádky 146–152: varování před skladováním plynových lahví v uzavřených prostorech, kontrola přívodní hadice zvláště po delší odstávce. Pouze základní bezpečnostní upozornění; neuvádíme vlastní postup odpojování, přepravy či skladování LPG, ani paušální právní závěr. Konkrétní způsob odstavení a uložení má odpovídat návodu a odbornému posouzení.
+- Inventura vybavení a servisní poznámky jsou redakční pomůcky. Žádné tvrzení o garantované životnosti.
+
+## 17. 10. – zimní grilování: kdy přípravu odložit
+HTML blob 08d8310a9d1c55a7e2ac66c489a546cabcfc4ed0.
+- HZS (výše), řádky 19–35: stabilní nehořlavé stanoviště, odstupy, nepřetržitý dohled, silný vítr, dohled do vychladnutí a tísňové kontakty 150/112. Žádný vlastní návod k hašení.
+- [Krizport HZS JHM – Nebezpečné látky](https://www.krizport.cz/rady/chytre-blondynky-radi/nebezpecne-latky), CO (95–109): spalovací zahradní gril jako možný zdroj jedovatého CO, nepoužívat v uzavřených prostorech. Nepřebírány zdravotnické postupy. Nahrazuje původní odkaz CDC, který při této revizi nebyl znovu posuzován.
+- [Weber ČR – Grilování v zimě](https://www.weber.com/CZ/cs/blog/grilovani-v-zime/weber-15883.html), řádky 193–217: vliv chladu a větru na předehřev a dobu přípravy. Nepřebíráme číselné odhady teplot, času, spotřeby, procentní navýšení ani pokyny ke znovuzapálení (225–231). Rady o vzdáleném sledování a menším dohledu nepoužíváme, protože HZS doporučuje nepřetržitý dohled.
+- Weber ČR – Bezpečnostní pokyny (výše), řádky 153–157: ochrana elektrických přípojek před vlhkostí a venkovní určení elektrických grilů Weber. Nepřenášeno na všechny elektrické grily. Žádná vlastní instalace či úpravy.
+- [Health Canada – Food safety tips for barbecuing](https://www.canada.ca/en/health-canada/services/general-food-safety-tips/food-safety-tips-barbecuing.html), Cook thoroughly (54–60): důkladná tepelná úprava, teploměr, barva není dostatečný ukazatel. Nepřebírány číselné zahraniční limity; nahrazena původní americká tabulka.
+- Změna titulku a zaměření na rozhodnutí, zda lze bezpečně zahájit grilování, nebo je odložit. Kontrola kluzkého podkladu, volného průchodu a alternativní menu jsou konzervativní organizační opatření. Žádné garance provozu v zimě, právní posouzení místa ani doporučení konkrétního výrobku. Při prosincové revizi odlišit od plánovaného článku o přípravě grilování v chladu, případně prosincové téma nahradit.
+
+## 27. 10. – náhradní díly a servis
+HTML blob 4bb2576eec221531e073bcda069319815085c112.
+- [Weber ČR – Náhradní díly](https://www.weber.com/CZ/cs/nahradni-dily/weber-48612.html), řádky 125–135: model, sériové číslo a kontakt na prodejce/výrobce. Nepřebírány marketingové sliby o kvalitě ani dostupnosti po dobu záruky.
+- [Weber – Jak získat náhradní díly pro můj gril Weber Spirit?](https://contact-emea.weber.com/hc/cs/articles/32730822457373-Jak-z%C3%ADskat-n%C3%A1hradn%C3%AD-d%C3%ADly-pro-m%C5%AFj-gril-Weber-Spirit), řádky 23–34: štítek nebo dokumentace, vyhledávání podle modelu/sériového čísla, kontakt na servis. Pouze příklad postupu pro tuto řadu. Nepřebírána tvrzení o automatické ztrátě záruky nebo univerzální funkčnosti.
+- [Weber ČR – Náhradní díly pro plynový gril](https://www.weber.com/CZ/cs/z%C3%A1kaznick%C3%BD-servis-a-d%C3%ADly/n%C3%A1hradn%C3%AD-d%C3%ADly/n%C3%A1hradn%C3%AD-d%C3%ADly-pro-plynov%C3%BD-gril/?oo=false&start=36&sz=48), řádky 127–128: zvláštní nároky na opravy plynových částí, kvalifikovaný servis. Žádný vlastní právní výklad, návod na výměnu plynových či elektrických částí ani údaje o cenách a skladové dostupnosti.
+- [Evropská komise – Safe products for consumers](https://ec.europa.eu/safety-gate/screen/pages/PSaC), řádky 24–31 a 38–46: přestat používat nebezpečný výrobek, reagovat na svolání a kontrolovat oficiální databázi upozornění.
+- [Safety Gate](https://ec.europa.eu/safety-gate/screen/home), řádky 8–11 a 17–19: systém upozornění na nebezpečné nepotravinářské výrobky a přijatá opatření. Nenalezení výsledku není potvrzením bezpečnosti. Nejde o individuální prověření výrobků nebo právní stanovisko.
+- HZS (výše), řádek 19: respektování návodu výrobce. Poptávkový seznam, fotografie a porovnání aktuálních nabídek jsou vlastní organizační pomůcky.
+- Původní téma prodlužování životnosti nahrazeno vyhledáním dílu a servisu. Žádné sliby počtu let provozu, úspory peněz, výsledků oprav ani vlastní servisní pokyny.
+
+## Technika a podmínky vydání
+Kontrola uloženého HTML 3/3: H1, canonical, kotvy, unikátní ID, úplné číslování použitých zdrojů, noindex,nofollow, bezpečné otevření patičkového odkazu, přiznání AI, absence číselných teplot. Vizuální QA konkrétního commitu samostatně. Zachovat slugs a termíny, synchronizovat titulky a popisy. Znovu prověřit aktuálnost a přesnost všech tvrzení, práva k materiálům, skutečné obchodní vztahy, odborné a právní otázky; ručně zkontrolovat vykreslení a lidsky schválit. Žádné schvalovací příznaky nebyly nastaveny.
