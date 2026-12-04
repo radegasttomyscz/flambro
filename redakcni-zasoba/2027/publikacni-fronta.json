@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "timezone": "Europe/Prague",
+  "articles": [
+    {
+      "slug": "prime-vs-neprime-grilovani",
+      "scheduledAt": "2027-01-07T09:30:00+01:00",
+      "status": "hold",
+      "title": "Přímé vs. nepřímé grilování: kdy použít kterou metodu",
+      "description": "Přímý a nepřímý žár v grilu: názorné vysvětlení, uspořádání paliva, kombinace obou metod a chyby, kterým se vyhnout.",
+      "draftPath": "redakcni-zasoba/2027/prime-vs-neprime-grilovani/index.html",
+      "approval": null,
+      "reason": "Čeká na ověřený vizuální QA, finální redakční schválení a kontrolu aktuálnosti."
+    },
+    {
+      "slug": "drevene-uhli-vs-brikety",
+      "scheduledAt": "2027-01-17T09:30:00+01:00",
+      "status": "hold",
+      "title": "Dřevěné uhlí vs. brikety: jaké palivo zvolit do grilu",
+      "description": "Jaký je rozdíl mezi dřevěným uhlím a grilovacími briketami? Srovnání struktury, použití, chování při hoření a praktická kritéria výběru.",
+      "draftPath": "redakcni-zasoba/2027/drevene-uhli-vs-brikety/index.html",
+      "approval": null,
+      "reason": "Čeká na ověřený vizuální QA, finální redakční schválení a kontrolu aktuálnosti."
+    },
+    {
+      "slug": "jak-rozpalit-gril-podpalovaci-komin",
+      "scheduledAt": "2027-01-27T09:30:00+01:00",
+      "status": "hold",
+      "title": "Jak rozpálit gril pomocí podpalovacího komína: postup a bezpečnost",
+      "description": "Podpalovací komín krok za krokem: příprava, zapálení, poznání rozžhaveného uhlí, přesypání paliva a bezpečnostní chyby.",
+      "draftPath": "redakcni-zasoba/2027/jak-rozpalit-gril-podpalovaci-komin/index.html",
+      "approval": null,
+      "reason": "Čeká na ověřený vizuální QA, finální redakční schválení a kontrolu aktuálnosti."
+    }
+  ]
+}
