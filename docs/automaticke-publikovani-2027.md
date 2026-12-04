@@ -143,3 +143,7 @@ Při revizi byly přímo otevřeny podklady HZS ČR, Health Canada, CDC a výrob
 
 ## Aktualizace 1. 12. 2026 – výslovný souhlas s nízkorizikovým automatickým režimem
 Globální přepínač true. Vlastník nechce jednotlivé schvalování; po nové AI revizi je devět přesně vymezených nákupních a organizačních článků v režimu auto-reviewed, bez příznaků lidského schválení. Zbývajících 27 HOLD. Režim se nevztahuje na rizikové návody. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md. Schválený přesný Git blob, aktuální větev, CSS, dostupnost zdrojů a izolovaná browser QA při vydání jsou povinné. Dřívější režim approved a požadavky pro něj se nemění. Žádná publikace před termínem, žádná záruka vydání ani právní bezvadnosti.
+
+
+## Aktualizace 4. 12. 2026 – celoroční režim
+Všech 27 HOLD návrhů nahrazeno nízkorizikovými organizačními a nákupními průvodci; 9 předchozích blobů beze změny. Fronta 36 auto-reviewed, 0 lidských approval. Přesné verze a podklady viz docs/AUTO-REDAKCNI-REVIZE-2027.md. Přepínač true, termíny beze změny. Vydání je podmíněné kontrolami a není garantováno. Nevytvářet falešná odborná ani právní schválení. Při změně obsahu nebo nejistotě HOLD.
