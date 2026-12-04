@@ -33,6 +33,7 @@ try:
                   h1:document.querySelectorAll('h1').length,
                   width:document.documentElement.scrollWidth,
                   bodyWidth:document.body.scrollWidth,
+                  overflow:[...document.querySelectorAll("body *")].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&(r.right>innerWidth+2||r.left< -2)}).slice(0,15).map(e=>[e.tagName,e.className?.baseVal??e.className,e.getBoundingClientRect().right]),
                   legal:!!document.querySelector('footer a[href="/ochrana-soukromi/"]'),
                   storage:[localStorage.length,sessionStorage.length],
                   cookies:document.cookie,

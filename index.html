@@ -336,7 +336,21 @@
     .magazine-topics h3{font-size:2rem;margin-bottom:1rem}
     .magazine-topics p{padding-bottom:.8rem;border-bottom:1px solid rgba(196,180,159,.14)}
     @media(max-width:750px){.magazine-grid{grid-template-columns:1fr}.magazine-feature,.magazine-topics{padding:1.35rem}.nav-inner{flex-wrap:wrap;justify-content:center;padding:.65rem 1rem}.nav-links{display:flex;flex-wrap:wrap;justify-content:center;gap:.45rem 1rem}.nav-links a{font-size:.77rem}#hero{padding-top:10rem}}
-  </style>
+  
+    /* Local system-font fallback: keep long Czech text and branding within the viewport. */
+    @media(max-width:750px){
+      .hero-brand{font-size:clamp(2rem,10vw,4.5rem);letter-spacing:.08em;max-width:100%}
+      .hero-sub{letter-spacing:.28em}
+      .section-inner{padding-inline:1.15rem}
+      .section-title{font-size:clamp(1.7rem,6.6vw,2.4rem);overflow-wrap:anywhere}
+      .section-label{letter-spacing:.22em;overflow-wrap:anywhere}
+      .magazine-grid,#o-nas .section-inner,.contact-grid,.footer-legal-grid{grid-template-columns:minmax(0,1fr)}
+      .magazine-feature,.magazine-topics,.contact-info-box,.contact-method,.footer-legal-block{min-width:0;overflow-wrap:anywhere}
+      .magazine-feature h3,.magazine-topics h3{font-size:clamp(1.5rem,5.5vw,2rem)}
+      .btn{max-width:100%;padding-inline:1.15rem;white-space:normal;text-align:center;overflow-wrap:anywhere}
+      .contact-item-content{min-width:0;overflow-wrap:anywhere}
+    }
+</style>
 </head>
 <body>
 
