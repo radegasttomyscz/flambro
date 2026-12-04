@@ -5,7 +5,7 @@ import { dirname, join } from "node:path";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import assert from "node:assert/strict";
-import { planRelease, validateQaRun, validateAutoRecord } from "./plan-release.mjs";
+import { planRelease, validateQaRun, validateAutoRecord, MAX_REVIEW_AGE_MS } from "./plan-release.mjs";
 const mode = process.argv[2] || "--preview";
 assert.ok(["--test","--preview","--apply"].includes(mode), "Invalid mode");
 const root = ".github/flambro/";
@@ -54,6 +54,7 @@ for(const a of queue.articles){
   }
   if(queue.publicationEnabled!==true || !["approved","auto-reviewed"].includes(a.status) || Date.parse(a.scheduledAt)>Date.parse(now)) continue;
   if(a.status==="auto-reviewed"){
+    if(Date.parse(now)-Date.parse(a.scheduledAt)>MAX_REVIEW_AGE_MS)continue;
     const p=a.autoReview;
     assert.match(p?.draftCommit??"",/^[a-f0-9]{40}$/);
     assert.equal(git("rev-parse",branch),p.draftCommit,"Evergreen branch changed");
@@ -179,6 +180,13 @@ if(mode==="--test"){
   assert.equal(Object.keys(autoPrev.receipts).length,36);
   assert.equal(Object.keys(planRelease(queue,autoMag,autoMap,drafts,finalDate,digest,autoPrev,allProof).files).length,0);
   console.log("PASS 36 chronological evergreen publications with receipts; no writes.");
+  const past=clone(initial);past.publicationEnabled=true;
+  const first=candidates[0], second=candidates[1];
+  past.articles[0]=clone(first);past.articles[1]=clone(second);
+  const next=planRelease(past,magazine,sitemap,drafts,second.scheduledAt,digest,{receipts:{},files:{}},{[second.slug]:second.autoReview.blobSha});
+  assert.equal(next.report.find(r=>r.slug===first.slug)?.result,"EXPIRED_AUTO_WINDOW");
+  assert.ok(!next.files[first.slug+"/index.html"]&&next.files[second.slug+"/index.html"]);
+  console.log("PASS expired article stays unpublished without blocking next scheduled article.");
   const rejected=clone(initial);rejected.publicationEnabled=true;
   const unsafe=rejected.articles[0];unsafe.slug="unreviewed-test-article";unsafe.status="auto-reviewed";unsafe.autoReview=clone(candidates[0].autoReview);
   assert.throws(()=>planRelease(rejected,magazine,sitemap,drafts,unsafe.scheduledAt,digest),/outside evergreen allowlist/);

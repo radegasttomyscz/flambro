@@ -132,3 +132,5 @@ Pojistky: rozšířený uzavřený seznam přesných blobů v kódu, kontrola ak
 
 ### Omezení
 Některé krátké organizační texty mají nižší vyhledávací potenciál a tematicky se dotýkají dalších checklistů. Odlišeny záměrem; skutečnou SEO kanibalizaci nelze bez provozních dat potvrdit. Nové názvy adres u nevydaných textů nevyžadují přesměrování z dříve veřejně vydaného článku. Staré verze v otevřených větvích/historii nejsou tajné. Nebyla provedena nezávislá lidská vizuální ani odborná právní revize. Při nejasnostech pozdržet vydání.
+
+Provozní pojistka po této revizi: pokud článek zůstane nevydaný déle než sedm dní po plánovaném termínu, automat jej už nevydá a zaznamená EXPIRED_AUTO_WINDOW. Zmeškaný článek nezablokuje další termíny; náprava vyžaduje novou revizi a nový termín. Při chybě zdrojů, obsahu či QA v aktuálním okně se vydání zastaví a opakuje další den. Měsíční připomínka slouží také ke kontrole nedokončených vydání.

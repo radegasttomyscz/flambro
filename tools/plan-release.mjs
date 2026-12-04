@@ -123,9 +123,9 @@ function planRelease(queue, magazine, sitemap, drafts, now, digest, previous = {
     let p=a.approval;
     const html=drafts[a.slug];
     if(a.status==="auto-reviewed"){
+      if(instant-scheduled>MAX_REVIEW_AGE_MS){ report.push({slug:a.slug,result:"EXPIRED_AUTO_WINDOW"}); continue; }
       const r=validateAutoRecord(a,html,now);
       if(verifiedAuto[a.slug]!==r.blobSha)fail("Evergreen runtime checks missing: "+a.slug);
-      if(instant-scheduled>MAX_REVIEW_AGE_MS)fail("Evergreen publication window expired: "+a.slug);
       p={sha256:digest(html)};
     }else{
     if(!p||p.ownerApproved!==true||p.sourceReview!==true||p.visualReview!==true||p.safetyReview!==true||p.legalReview!==true||p.humanEditorialReview!==true||!p.reviewedAt||!p.validUntil||!p.qaRunUrl||!p.evidenceRef||!p.sha256) fail("Missing approval gates: "+a.slug);
