@@ -1,12 +1,50 @@
 // FLAMBRO release preview: pure transformation, never deploys.
 import { createHash } from "node:crypto";
 const MAX_REVIEW_AGE_MS = 7 * 86400000;
-const AUTO_SLUGS = new Set(["drevene-uhli-vs-brikety","jak-vybrat-prvni-zahradni-gril","co-potrebuji-ke-grilovani","jak-udrzet-stabilni-teplotu-pri-dlouhem-grilovani","rost-grilu-litina-nerez-smalt","jak-prodlouzit-zivotnost-grilu","jak-vybrat-gril-jako-darek","grilovaci-prislusenstvi-jako-darek","jak-naplanovat-grilovaci-vybaveni-na-dalsi-sezonu"]);
-const AUTO_SOURCES = new Set(["https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne","https://ec.europa.eu/safety-gate/screen/home","https://coi.gov.cz/doporuceni-pro-nakupy-na-internetu/","https://www.fao.org/4/X5555E/x5555e03.htm","https://www.fao.org/4/x5328e/x5328e0c.htm","https://www.krizport.cz/rady/chytre-blondynky-radi/nebezpecne-latky"]);
+const AUTO_BLOBS = new Map(Object.entries({
+  "jak-cist-recept-na-grilovani": "247e7d1c2a1ae372747a7eaa9a8570e20bc4995f",
+  "drevene-uhli-vs-brikety": "fa2720cb42392398a89e77c1f8f2bced51983e6c",
+  "navod-ke-grilu-kde-ho-najit": "2d08beccdb497bf572d922ccaae7d586b39895db",
+  "jak-porovnat-katalogove-udaje-grilu": "232356a95cb5a802b86b9bee4d27beb308366adb",
+  "gril-na-uhli-plyn-elektrinu-pred-nakupem": "c34da603c525251735c170681d66c7d47b7f4981",
+  "jak-vybrat-prvni-zahradni-gril": "03fd82ca1cb64c36cdcc723f91c2309fcffca336",
+  "jarni-seznam-vybaveni-ke-grilu": "9b90424724faddbe1b4ec829f44520f28ad3f767",
+  "grilovaci-teplomer-jak-cist-parametry": "c5e72acaa6ac7e817cb69e51aef78bcd15023035",
+  "co-potrebuji-ke-grilovani": "a4b4523742cf31e175123389cd392939f2fafb2c",
+  "nakupni-seznam-pro-kureci-menu": "bf10d31e33215b1989fe9b4fe9f239862d316e80",
+  "jak-cist-oznaceni-hoveziho-masa": "54c641a2ee0a17af9ddb6aa7ce9bf4e478e7c5f8",
+  "jak-vybrat-kleste-a-obracecku-ke-grilu": "495570c7a20dac1e7490e56563287800d74e0f68",
+  "grilovaci-recepty-jak-si-vest-sbirku": "9871c80efe571d89daa0ce6595bcef82a13d46a7",
+  "zeleninove-prilohy-jak-naplanovat-menu": "18d128d159257a6bb7fe460e33d07ae416066048",
+  "jak-si-vest-zaznamy-o-udrzbe-grilu": "2ed7465f5814d0090bdd6e76da8ec1fe2ed1ded7",
+  "nakupni-rozpocet-na-grilovaci-party": "38dfd52e1e9926145754101c0d2d8b835c5f2b87",
+  "burgerovy-vecer-jak-sestavit-menu": "7cb40a5e0d4d928e0269003a8b26504093dec487",
+  "zahradni-posezeni-jak-nakreslit-plan": "29c7876c652db772ee4d090800ecfd0599b7466a",
+  "rybi-menu-jak-planovat-nakup": "14583d14003570d0c276e0d2b63e9ff8ea5b907d",
+  "jak-udrzet-stabilni-teplotu-pri-dlouhem-grilovani": "c541cb988cfe8cbf2b6c4ea986ef76f276c2b499",
+  "rost-grilu-litina-nerez-smalt": "0e7911313b41141bf1d872ffe7829b10bb9ad6f5",
+  "casovy-plan-domaciho-grilovani": "3afff5eea8532e349037e652660e2cbe4b596640",
+  "jak-porovnat-kompatibilni-doplnky-ke-grilu": "c6f7c43b201c44e02c08c8480f6b22f70d939a58",
+  "rozdeleni-ulohu-pri-zahradnim-setkani": "0a319cd114e1c090388df0a0048084d168006ba5",
+  "jak-vybrat-servirovaci-tacy-a-nadoby": "c2adb16dee69bf91541a38e7b0ca8a4fb1ff32bc",
+  "jak-poznat-kvalitni-informace-o-grilovani": "d03836a8487b19505558e7e342f2ecae4a04fb18",
+  "bylinky-do-menu-jak-planovat-nakup": "81b9a332962827b2c3a9f5381965a548ac0f0a2b",
+  "jak-porovnat-kryty-na-gril": "aec53cffe938739c015d6b093a66019234c89626",
+  "zimni-zahradni-setkani-plan-bez-grilu": "5a7b007202be8a7f1bc5abe9078be33b54e95046",
+  "jak-prodlouzit-zivotnost-grilu": "0c16251d0fd3d8c56bc8f39dc4ddc82936a2fe60",
+  "jak-vybrat-gril-jako-darek": "ee161ca3ac57874edf6be1278a9b355a31f0a7d0",
+  "grilovaci-prislusenstvi-jako-darek": "97e7cd547e712ec32b4bc7c12e4a37ac020c7be0",
+  "jak-cist-katalogove-schema-grilu": "9a34c92959771d2fbbe4035e583db8a092a5e46c",
+  "jak-naplanovat-menu-pro-zimni-setkani": "d161232b22714ce0c3cccd1ebe3dfd8fbb6ae7f4",
+  "prenosny-gril-jak-porovnat-rozmery": "84336fb7124e56949a393eecf34fc8d724376cb9",
+  "jak-naplanovat-grilovaci-vybaveni-na-dalsi-sezonu": "44dd2483a2449c6107b9f9d9d80aa91f7c2cd36d"
+}));
+const AUTO_SLUGS = new Set(AUTO_BLOBS.keys());
+const AUTO_SOURCES = new Set(["https://www.efsa.europa.eu/cs/safe2eat/proper-food-handling","https://www.fao.org/4/X5555E/x5555e03.htm","https://www.fao.org/4/x5328e/x5328e0c.htm","https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne","https://www.krizport.cz/rady/chytre-blondynky-radi/nebezpecne-latky","https://coi.gov.cz/doporuceni-pro-nakupy-na-internetu/","https://ec.europa.eu/safety-gate/screen/home","https://www.efsa.europa.eu/cs/safe2eat/food-date-labelling"]);
 function validateAutoRecord(a,html,now){
   const p=a.autoReview;
   if(!AUTO_SLUGS.has(a.slug)||a.status!=="auto-reviewed"||a.approval!==null||p?.policy!=="evergreen-editorial-v1"||
-     !/^[a-f0-9]{40}$/.test(p.draftCommit)||!/^[a-f0-9]{40}$/.test(p.blobSha)||
+     !/^[a-f0-9]{40}$/.test(p.draftCommit)||!/^[a-f0-9]{40}$/.test(p.blobSha)||AUTO_BLOBS.get(a.slug)!==p.blobSha||
      p.evidenceRef!=="docs/AUTO-REDAKCNI-REVIZE-2027.md"||
      !Number.isFinite(Date.parse(p.reviewedAt))||Date.parse(p.reviewedAt)>Date.parse(now)||
      Date.parse(p.reviewedAt)>Date.parse(a.scheduledAt)||

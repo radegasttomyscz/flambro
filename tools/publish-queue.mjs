@@ -150,8 +150,12 @@ if(mode==="--test"){
   assert.throws(()=>planRelease(q,mag,map,drafts,finalDate,digest,{receipts:prev.receipts,files:{...prev.files,[q.articles[0].slug+"/index.html"]:"corrupt"}}),/Published receipt conflicts/);
   console.log("PASS "+q.articles.length+" successive releases, HOLD, approval gates, expiry, SHA-256, canonical, footer, magazine, sitemap, retry, corruption. No writes.");
   const candidates=queue.articles.filter(a=>a.status==="auto-reviewed");
-  assert.equal(candidates.length,9,"Expected nine reviewed evergreen articles");
+  assert.equal(candidates.length,36,"Expected 36 reviewed evergreen articles");
   for(const a of candidates){
+    const ref="refs/remotes/origin/"+a.draftBranch;
+    assert.equal(git("rev-parse",ref),a.autoReview.draftCommit,"Reviewed branch tip changed");
+    assert.equal(digest(blob(a.autoReview.draftCommit,"assets/article-system.css")),digest(read("assets/article-system.css")),"Reviewed CSS changed");
+    validateAutoRecord(a,drafts[a.slug],a.scheduledAt);
     const test=clone(initial);test.publicationEnabled=true;
     const i=test.articles.findIndex(x=>x.slug===a.slug);test.articles[i]=clone(a);
     const proof={[a.slug]:a.autoReview.blobSha};
@@ -163,10 +167,22 @@ if(mode==="--test"){
     runBrowserQA(a.slug,out.files[a.slug+"/index.html"]);
     console.log("PASS evergreen preview and browser QA:",a.slug);
   }
+  let autoMag=magazine, autoMap=sitemap, autoPrev={receipts:{},files:{}};
+  const allProof=Object.fromEntries(candidates.map(a=>[a.slug,a.autoReview.blobSha]));
+  for(const a of candidates){
+    const out=planRelease(queue,autoMag,autoMap,drafts,a.scheduledAt,digest,autoPrev,allProof);
+    const path=a.slug+"/index.html";
+    assert.equal(Object.keys(out.files).length,3);
+    autoMag=out.files["magazin/index.html"];autoMap=out.files["sitemap.xml"];
+    autoPrev={receipts:out.receipts,files:{...autoPrev.files,[path]:out.files[path]}};
+  }
+  assert.equal(Object.keys(autoPrev.receipts).length,36);
+  assert.equal(Object.keys(planRelease(queue,autoMag,autoMap,drafts,finalDate,digest,autoPrev,allProof).files).length,0);
+  console.log("PASS 36 chronological evergreen publications with receipts; no writes.");
   const rejected=clone(initial);rejected.publicationEnabled=true;
-  const unsafe=rejected.articles[0];unsafe.status="auto-reviewed";unsafe.autoReview=clone(candidates[0].autoReview);
+  const unsafe=rejected.articles[0];unsafe.slug="unreviewed-test-article";unsafe.status="auto-reviewed";unsafe.autoReview=clone(candidates[0].autoReview);
   assert.throws(()=>planRelease(rejected,magazine,sitemap,drafts,unsafe.scheduledAt,digest),/outside evergreen allowlist/);
-  console.log("PASS nine evergreen articles; unreviewed content, absent proof and early release blocked. Browser previews only, no writes.");
+  console.log("PASS 36 evergreen articles; unreviewed content, absent proof and early release blocked. Browser previews only, no writes.");
 }else{
   const result=planRelease(queue,magazine,sitemap,drafts,now,digest,previous,verifiedAuto);
   for(const a of queue.articles.filter(a=>a.status==="auto-reviewed"))if(result.files[a.slug+"/index.html"])runBrowserQA(a.slug,result.files[a.slug+"/index.html"]);

@@ -3,15 +3,25 @@
   "timezone": "Europe/Prague",
   "articles": [
     {
-      "slug": "prime-vs-neprime-grilovani",
-      "title": "Přímé vs. nepřímé grilování: kdy použít kterou metodu",
-      "description": "Přímý a nepřímý žár v grilu: názorné vysvětlení, uspořádání paliva, kombinace obou metod a chyby, kterým se vyhnout.",
+      "slug": "jak-cist-recept-na-grilovani",
+      "title": "Jak číst recept na grilování ještě před nákupem",
+      "description": "Pět kroků, jak si připravit zadání podle receptu, ověřit vybavení a odhalit chybějící údaje před nákupem.",
       "scheduledAt": "2027-01-07T09:30:00+01:00",
       "draftBranch": "drafts/leden-2027",
-      "draftPath": "redakcni-zasoba/2027/prime-vs-neprime-grilovani/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/jak-cist-recept-na-grilovani/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "097e73f51a24f72d0846376969d5fbb9cc3d9298",
+        "blobSha": "247e7d1c2a1ae372747a7eaa9a8570e20bc4995f",
+        "sourceUrls": [
+          "https://www.efsa.europa.eu/cs/safe2eat/proper-food-handling"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
       "slug": "drevene-uhli-vs-brikety",
@@ -26,7 +36,7 @@
       "autoReview": {
         "policy": "evergreen-editorial-v1",
         "reviewedAt": "2026-12-01T18:33:39Z",
-        "draftCommit": "4edf7276b5b804299c85c909f8f4c0d57a165162",
+        "draftCommit": "097e73f51a24f72d0846376969d5fbb9cc3d9298",
         "blobSha": "fa2720cb42392398a89e77c1f8f2bced51983e6c",
         "sourceUrls": [
           "https://www.fao.org/4/X5555E/x5555e03.htm",
@@ -38,37 +48,67 @@
       }
     },
     {
-      "slug": "jak-rozpalit-gril-podpalovaci-komin",
-      "title": "Podpalovací komín ke grilu: co ověřit před použitím",
-      "description": "Přípravný checklist pro výběr podpalovacího komína, vhodného paliva, stanoviště, ochranných pomůcek a návodu výrobce.",
+      "slug": "navod-ke-grilu-kde-ho-najit",
+      "title": "Kde najít návod ke grilu a jak si ho uložit",
+      "description": "Praktická evidence návodu, modelového označení a kontaktu na výrobce pro budoucí dotazy.",
       "scheduledAt": "2027-01-27T09:30:00+01:00",
       "draftBranch": "drafts/leden-2027",
-      "draftPath": "redakcni-zasoba/2027/jak-rozpalit-gril-podpalovaci-komin/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/navod-ke-grilu-kde-ho-najit/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "097e73f51a24f72d0846376969d5fbb9cc3d9298",
+        "blobSha": "2d08beccdb497bf572d922ccaae7d586b39895db",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "jak-regulovat-teplotu-v-grilu-na-uhli",
-      "title": "Jak regulovat teplotu v grilu na dřevěné uhlí",
-      "description": "Princip regulace žáru v kotlovém grilu na uhlí, rozdíl mezi teplotou prostředí a pokrmu, průduchy, poklop a kontrolní záznam podle návodu.",
+      "slug": "jak-porovnat-katalogove-udaje-grilu",
+      "title": "Jak porovnat katalogové údaje dvou grilů",
+      "description": "Vlastní srovnávací tabulka rozměrů, příslušenství a dokumentace bez hodnocení výkonu nebo bezpečnosti.",
       "scheduledAt": "2027-02-07T09:30:00+01:00",
       "draftBranch": "drafts/unor-2027",
-      "draftPath": "redakcni-zasoba/2027/jak-regulovat-teplotu-v-grilu-na-uhli/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/jak-porovnat-katalogove-udaje-grilu/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "1c91d4f8361baa6b218de2c77648c15cd3a57f21",
+        "blobSha": "232356a95cb5a802b86b9bee4d27beb308366adb",
+        "sourceUrls": [
+          "https://coi.gov.cz/doporuceni-pro-nakupy-na-internetu/"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "gril-na-uhli-plyn-nebo-elektrinu",
-      "title": "Gril na uhlí, plyn nebo elektřinu? Jak vybrat správný zdroj žáru",
-      "description": "Srovnání grilů na uhlí, plyn a elektřinu podle způsobu obsluhy, nároků na prostor, zdroje energie a údržby.",
+      "slug": "gril-na-uhli-plyn-elektrinu-pred-nakupem",
+      "title": "Gril na uhlí, plyn nebo elektřinu: otázky před výběrem",
+      "description": "Rozhodovací pomůcka pro volbu typu grilu podle dokumentace, prostoru a osobních požadavků.",
       "scheduledAt": "2027-02-17T09:30:00+01:00",
       "draftBranch": "drafts/unor-2027",
-      "draftPath": "redakcni-zasoba/2027/gril-na-uhli-plyn-nebo-elektrinu/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/gril-na-uhli-plyn-elektrinu-pred-nakupem/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "1c91d4f8361baa6b218de2c77648c15cd3a57f21",
+        "blobSha": "c34da603c525251735c170681d66c7d47b7f4981",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
       "slug": "jak-vybrat-prvni-zahradni-gril",
@@ -83,7 +123,7 @@
       "autoReview": {
         "policy": "evergreen-editorial-v1",
         "reviewedAt": "2026-12-01T18:33:39Z",
-        "draftCommit": "4d67e54a967feeba68e5c111337566a53348e62f",
+        "draftCommit": "1c91d4f8361baa6b218de2c77648c15cd3a57f21",
         "blobSha": "03fd82ca1cb64c36cdcc723f91c2309fcffca336",
         "sourceUrls": [
           "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne",
@@ -94,26 +134,46 @@
       }
     },
     {
-      "slug": "jak-vycistit-gril-po-zime",
-      "title": "Jak vyčistit gril po zimě a připravit ho na sezónu",
-      "description": "Předsezónní kontrolní seznam pro gril na uhlí, plyn a elektřinu. Bezpečné čištění, kontrola stavu a příprava před prvním použitím.",
+      "slug": "jarni-seznam-vybaveni-ke-grilu",
+      "title": "Jarní příprava: seznam vybavení a dokumentů ke grilu",
+      "description": "Organizační přehled před sezonou bez návodu k údržbě, montáži nebo spouštění zařízení.",
       "scheduledAt": "2027-03-07T09:30:00+01:00",
       "draftBranch": "drafts/brezen-2027",
-      "draftPath": "redakcni-zasoba/2027/jak-vycistit-gril-po-zime/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/jarni-seznam-vybaveni-ke-grilu/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "bc39e23cef2597a9305e55f3fd2d2a8e64c4a009",
+        "blobSha": "9b90424724faddbe1b4ec829f44520f28ad3f767",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "jak-vybrat-grilovaci-teplomer",
-      "title": "Jak vybrat grilovací teploměr: typy sond a správné měření",
-      "description": "Rozdíly mezi vpichovým a průběžným teploměrem, umístění sondy, důležité parametry a kontrola měření při grilování.",
+      "slug": "grilovaci-teplomer-jak-cist-parametry",
+      "title": "Grilovací teploměr: jak číst údaje v nabídce",
+      "description": "Porovnání deklarovaného určení, rozsahu, přesnosti a dokumentace teploměru bez měřicích či teplotních doporučení.",
       "scheduledAt": "2027-03-17T09:30:00+01:00",
       "draftBranch": "drafts/brezen-2027",
-      "draftPath": "redakcni-zasoba/2027/jak-vybrat-grilovaci-teplomer/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/grilovaci-teplomer-jak-cist-parametry/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "bc39e23cef2597a9305e55f3fd2d2a8e64c4a009",
+        "blobSha": "c5e72acaa6ac7e817cb69e51aef78bcd15023035",
+        "sourceUrls": [
+          "https://www.efsa.europa.eu/cs/safe2eat/proper-food-handling"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
       "slug": "co-potrebuji-ke-grilovani",
@@ -128,7 +188,7 @@
       "autoReview": {
         "policy": "evergreen-editorial-v1",
         "reviewedAt": "2026-12-01T18:33:39Z",
-        "draftCommit": "2f92302c4c4bd3dc18707b5364ee1264942e47f3",
+        "draftCommit": "bc39e23cef2597a9305e55f3fd2d2a8e64c4a009",
         "blobSha": "a4b4523742cf31e175123389cd392939f2fafb2c",
         "sourceUrls": [
           "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne",
@@ -138,114 +198,214 @@
       }
     },
     {
-      "slug": "jak-grilovat-kureci-maso",
-      "title": "Kuřecí maso na gril: jak připravit suroviny a čisté náčiní",
-      "description": "Praktická příprava kuřecího masa před grilováním: kontrola obalu, chlazení, rozmrazování, marináda a oddělení náčiní.",
+      "slug": "nakupni-seznam-pro-kureci-menu",
+      "title": "Kuřecí menu na grilování: jak sestavit nákupní seznam",
+      "description": "Plán nákupu podle vybraného receptu a konkrétních údajů na obalech, bez návodu k přípravě masa.",
       "scheduledAt": "2027-04-07T09:30:00+02:00",
       "draftBranch": "drafts/duben-2027",
-      "draftPath": "redakcni-zasoba/2027/jak-grilovat-kureci-maso/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/nakupni-seznam-pro-kureci-menu/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "2964f27bfb72a4d27ab9300dfeb43b3f5a085908",
+        "blobSha": "bf10d31e33215b1989fe9b4fe9f239862d316e80",
+        "sourceUrls": [
+          "https://www.efsa.europa.eu/cs/safe2eat/food-date-labelling"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "jak-grilovat-steak",
-      "title": "Steak na grilu: jak vybrat maso a připravit vybavení",
-      "description": "Nákupní checklist pro domácí grilování hovězího steaku. Výběr řezu podle receptu, označení potraviny, rozměrů a dostupného vybavení.",
+      "slug": "jak-cist-oznaceni-hoveziho-masa",
+      "title": "Jak číst označení hovězího masa při výběru receptu",
+      "description": "Organizace nákupu hovězího masa podle receptu a etikety, bez doporučení stupně propečení.",
       "scheduledAt": "2027-04-17T09:30:00+02:00",
       "draftBranch": "drafts/duben-2027",
-      "draftPath": "redakcni-zasoba/2027/jak-grilovat-steak/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/jak-cist-oznaceni-hoveziho-masa/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "2964f27bfb72a4d27ab9300dfeb43b3f5a085908",
+        "blobSha": "54c641a2ee0a17af9ddb6aa7ce9bf4e478e7c5f8",
+        "sourceUrls": [
+          "https://www.efsa.europa.eu/cs/safe2eat/food-date-labelling"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "proc-se-maso-lepi-na-grilovaci-rost",
-      "title": "Proč se maso lepí na grilovací rošt a jak připravit rošt",
-      "description": "Praktická kontrola čistoty roštu, vhodného náčiní a přípravy před grilováním. Doporučení výrobce bez garance výsledku.",
+      "slug": "jak-vybrat-kleste-a-obracecku-ke-grilu",
+      "title": "Kleště a obracečka ke grilu: co porovnat před nákupem",
+      "description": "Přehled určení, rozměrů a materiálových údajů náčiní bez návodu k manipulaci nad žárem.",
       "scheduledAt": "2027-04-27T09:30:00+02:00",
       "draftBranch": "drafts/duben-2027",
-      "draftPath": "redakcni-zasoba/2027/proc-se-maso-lepi-na-grilovaci-rost/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/jak-vybrat-kleste-a-obracecku-ke-grilu/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "2964f27bfb72a4d27ab9300dfeb43b3f5a085908",
+        "blobSha": "495570c7a20dac1e7490e56563287800d74e0f68",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "teploty-masa-pri-grilovani",
-      "title": "Jak používat grilovací teploměr při přípravě masa",
-      "description": "Praktická práce s potravinářským teploměrem: příprava sondy, místo měření, záznam odečtů a hygiena.",
+      "slug": "grilovaci-recepty-jak-si-vest-sbirku",
+      "title": "Jak si vytvořit vlastní sbírku grilovacích receptů",
+      "description": "Systém záložek, poznámek a třídění receptů podle menu a dostupného vybavení.",
       "scheduledAt": "2027-05-07T09:30:00+02:00",
       "draftBranch": "drafts/kveten-2027",
-      "draftPath": "redakcni-zasoba/2027/teploty-masa-pri-grilovani/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/grilovaci-recepty-jak-si-vest-sbirku/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "23080a5aac969616daa14780b93caa0f146122ec",
+        "blobSha": "9871c80efe571d89daa0ce6595bcef82a13d46a7",
+        "sourceUrls": [
+          "https://www.efsa.europa.eu/cs/safe2eat/proper-food-handling"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "jak-grilovat-zeleninu",
-      "title": "Zelenina na grilu: příprava, krájení a servírování",
-      "description": "Praktická příprava zeleninové přílohy: výběr surovin, mytí, tvar kousků, vhodné náčiní a čisté servírování.",
+      "slug": "zeleninove-prilohy-jak-naplanovat-menu",
+      "title": "Zeleninové přílohy ke grilování: jak naplánovat pestré menu",
+      "description": "Nápady na sestavení menu a nákupního seznamu podle konkrétních receptů a přání hostů.",
       "scheduledAt": "2027-05-17T09:30:00+02:00",
       "draftBranch": "drafts/kveten-2027",
-      "draftPath": "redakcni-zasoba/2027/jak-grilovat-zeleninu/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/zeleninove-prilohy-jak-naplanovat-menu/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "23080a5aac969616daa14780b93caa0f146122ec",
+        "blobSha": "18d128d159257a6bb7fe460e33d07ae416066048",
+        "sourceUrls": [
+          "https://www.efsa.europa.eu/cs/safe2eat/proper-food-handling"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "proc-gril-kouri-a-vznikaji-plameny",
-      "title": "Jak předcházet usazeninám tuku v grilu",
-      "description": "Kontrolní seznam běžné údržby vychladlého grilu: návod výrobce, přístupné záchytné části a evidence stavu.",
+      "slug": "jak-si-vest-zaznamy-o-udrzbe-grilu",
+      "title": "Jak si vést záznamy o údržbě grilu",
+      "description": "Jednoduchý evidenční list návodů, servisních dokladů a dotazů na výrobce bez vlastního postupu čištění.",
       "scheduledAt": "2027-05-27T09:30:00+02:00",
       "draftBranch": "drafts/kveten-2027",
-      "draftPath": "redakcni-zasoba/2027/proc-gril-kouri-a-vznikaji-plameny/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/jak-si-vest-zaznamy-o-udrzbe-grilu/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "23080a5aac969616daa14780b93caa0f146122ec",
+        "blobSha": "2ed7465f5814d0090bdd6e76da8ec1fe2ed1ded7",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "kolik-jidla-na-grilovaci-party",
-      "title": "Kolik jídla nakoupit na grilovací párty: vlastní plán porcí",
-      "description": "Nákupní plán pro domácí grilování podle počtu hostů, zvoleného menu, receptů, kapacity roštu a možností chlazení.",
+      "slug": "nakupni-rozpocet-na-grilovaci-party",
+      "title": "Nákupní rozpočet na grilovací párty: vlastní výpočet",
+      "description": "Jednoduchá šablona nákupního rozpočtu z počtu hostů, skutečných nabídek a vlastních receptů.",
       "scheduledAt": "2027-06-07T09:30:00+02:00",
       "draftBranch": "drafts/cerven-2027",
-      "draftPath": "redakcni-zasoba/2027/kolik-jidla-na-grilovaci-party/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/nakupni-rozpocet-na-grilovaci-party/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "fdd04c7d281beb5e2000fd9345c383da583ee047",
+        "blobSha": "38dfd52e1e9926145754101c0d2d8b835c5f2b87",
+        "sourceUrls": [
+          "https://www.efsa.europa.eu/cs/safe2eat/food-date-labelling"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "jak-grilovat-burgery",
-      "title": "Burgery na gril: výběr mletého masa, příprava a hygiena",
-      "description": "Kontrolní seznam domácí přípravy hovězích burgerů: obal, uchování v chladu, oddělení náčiní, důkladné propečení a čisté servírování.",
+      "slug": "burgerovy-vecer-jak-sestavit-menu",
+      "title": "Burgerový večer: jak sestavit menu pro hosty",
+      "description": "Organizace domácího burgerového večera podle vybraných receptů a preferencí hostů, bez návodu k přípravě masa.",
       "scheduledAt": "2027-06-17T09:30:00+02:00",
       "draftBranch": "drafts/cerven-2027",
-      "draftPath": "redakcni-zasoba/2027/jak-grilovat-burgery/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/burgerovy-vecer-jak-sestavit-menu/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "fdd04c7d281beb5e2000fd9345c383da583ee047",
+        "blobSha": "7cb40a5e0d4d928e0269003a8b26504093dec487",
+        "sourceUrls": [
+          "https://www.efsa.europa.eu/cs/safe2eat/proper-food-handling"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "jak-bezpecne-grilovat-na-zahrade-a-terase",
-      "title": "Jak vybrat místo pro gril na zahradě",
-      "description": "Plán stanoviště pro domácí grilování: pokyny výrobce, nehořlavý podklad, okolní překážky, dohled a počasí.",
+      "slug": "zahradni-posezeni-jak-nakreslit-plan",
+      "title": "Jak si nakreslit plán zahradního posezení u grilu",
+      "description": "Jednoduchý náčrt rozmístění hostů a odkládacích ploch bez stanovování bezpečnostních odstupů.",
       "scheduledAt": "2027-06-27T09:30:00+02:00",
       "draftBranch": "drafts/cerven-2027",
-      "draftPath": "redakcni-zasoba/2027/jak-bezpecne-grilovat-na-zahrade-a-terase/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/zahradni-posezeni-jak-nakreslit-plan/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "fdd04c7d281beb5e2000fd9345c383da583ee047",
+        "blobSha": "29c7876c652db772ee4d090800ecfd0599b7466a",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "jak-grilovat-ryby",
-      "title": "Ryby na gril: výběr, příprava a vhodné náčiní",
-      "description": "Jak vybrat rybu podle receptu a označení, naplánovat chlazení, čistou pracovní plochu a vhodné pomůcky pro domácí grilování.",
+      "slug": "rybi-menu-jak-planovat-nakup",
+      "title": "Rybí menu na grilování: jak naplánovat nákup",
+      "description": "Plán výběru surovin podle konkrétního receptu, označení a podmínek uvedených na obalu.",
       "scheduledAt": "2027-07-07T09:30:00+02:00",
       "draftBranch": "drafts/cervenec-2027",
-      "draftPath": "redakcni-zasoba/2027/jak-grilovat-ryby/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/rybi-menu-jak-planovat-nakup/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "b2acc4656ea23e37774aa6e7bd2e918778da687f",
+        "blobSha": "14583d14003570d0c276e0d2b63e9ff8ea5b907d",
+        "sourceUrls": [
+          "https://www.efsa.europa.eu/cs/safe2eat/food-date-labelling"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
       "slug": "jak-udrzet-stabilni-teplotu-pri-dlouhem-grilovani",
@@ -260,7 +420,7 @@
       "autoReview": {
         "policy": "evergreen-editorial-v1",
         "reviewedAt": "2026-12-01T18:33:39Z",
-        "draftCommit": "e2268322d9bc6d570933989a28d10daf9abcc0c6",
+        "draftCommit": "b2acc4656ea23e37774aa6e7bd2e918778da687f",
         "blobSha": "c541cb988cfe8cbf2b6c4ea986ef76f276c2b499",
         "sourceUrls": [
           "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne"
@@ -281,7 +441,7 @@
       "autoReview": {
         "policy": "evergreen-editorial-v1",
         "reviewedAt": "2026-12-01T18:33:39Z",
-        "draftCommit": "e2268322d9bc6d570933989a28d10daf9abcc0c6",
+        "draftCommit": "b2acc4656ea23e37774aa6e7bd2e918778da687f",
         "blobSha": "0e7911313b41141bf1d872ffe7829b10bb9ad6f5",
         "sourceUrls": [
           "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne",
@@ -291,92 +451,172 @@
       }
     },
     {
-      "slug": "low-and-slow-jak-zacit",
-      "title": "Jak si naplánovat delší grilování bez zbytečného spěchu",
-      "description": "Příprava před delším domácím grilováním: ověřený recept, kontrola vybavení, časová rezerva, stálý dohled a alternativní menu.",
+      "slug": "casovy-plan-domaciho-grilovani",
+      "title": "Jak sestavit časový plán domácího grilování",
+      "description": "Organizace setkání od pozvánky po úklid, bez odhadů doby grilování a pokynů k obsluze.",
       "scheduledAt": "2027-08-07T09:30:00+02:00",
       "draftBranch": "drafts/srpen-2027",
-      "draftPath": "redakcni-zasoba/2027/low-and-slow-jak-zacit/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/casovy-plan-domaciho-grilovani/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "d6d121964def4439e304b4e7fc07995c95cb505e",
+        "blobSha": "3afff5eea8532e349037e652660e2cbe4b596640",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "uzeni-na-grilu-jake-drevo",
-      "title": "Jak vybrat udicí příslušenství ke grilu",
-      "description": "Jak číst označení udicího boxu a štěpek, ověřit kompatibilitu konkrétního grilu, dokumentaci a bezpečnostní upozornění před nákupem.",
+      "slug": "jak-porovnat-kompatibilni-doplnky-ke-grilu",
+      "title": "Kompatibilní doplňky ke grilu: jak ověřit označení",
+      "description": "Přehled modelových kódů, variant a potvrzení výrobce před nákupem příslušenství.",
       "scheduledAt": "2027-08-17T09:30:00+02:00",
       "draftBranch": "drafts/srpen-2027",
-      "draftPath": "redakcni-zasoba/2027/uzeni-na-grilu-jake-drevo/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/jak-porovnat-kompatibilni-doplnky-ke-grilu/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "d6d121964def4439e304b4e7fc07995c95cb505e",
+        "blobSha": "c6f7c43b201c44e02c08c8480f6b22f70d939a58",
+        "sourceUrls": [
+          "https://ec.europa.eu/safety-gate/screen/home"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "jak-naplanovat-grilovani-pro-vice-lidi",
-      "title": "Grilování pro více lidí: rozdělení úkolů a organizace servírování",
-      "description": "Organizační plán pro soukromé domácí grilování: role hostitelů, oddělené pracovní plochy, průběžné podávání a záložní plán.",
+      "slug": "rozdeleni-ulohu-pri-zahradnim-setkani",
+      "title": "Zahradní setkání: jak rozdělit úkoly mezi hostitele",
+      "description": "Organizační přehled rolí, příprav a komunikace pro soukromé setkání bez provozních návodů.",
       "scheduledAt": "2027-08-27T09:30:00+02:00",
       "draftBranch": "drafts/srpen-2027",
-      "draftPath": "redakcni-zasoba/2027/jak-naplanovat-grilovani-pro-vice-lidi/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/rozdeleni-ulohu-pri-zahradnim-setkani/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "d6d121964def4439e304b4e7fc07995c95cb505e",
+        "blobSha": "0a319cd114e1c090388df0a0048084d168006ba5",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "jak-vycistit-grilovaci-rost",
-      "title": "Jak vyčistit grilovací rošt podle jeho návodu",
-      "description": "Kontrola a běžné čištění vychladlého grilovacího roštu: povrch, kompatibilní pomůcky, čisticí prostředky a kontrola stavu.",
+      "slug": "jak-vybrat-servirovaci-tacy-a-nadoby",
+      "title": "Servírovací tácy a nádoby: co si ověřit před nákupem",
+      "description": "Nákupní přehled rozměrů, určení pro potraviny a deklarovaných podmínek použití.",
       "scheduledAt": "2027-09-07T09:30:00+02:00",
       "draftBranch": "drafts/zari-2027",
-      "draftPath": "redakcni-zasoba/2027/jak-vycistit-grilovaci-rost/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/jak-vybrat-servirovaci-tacy-a-nadoby/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "023ad5852662c9cb57ddb8f4e0187f43b403e1ad",
+        "blobSha": "c2adb16dee69bf91541a38e7b0ca8a4fb1ff32bc",
+        "sourceUrls": [
+          "https://www.efsa.europa.eu/cs/safe2eat/proper-food-handling"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "nejcastejsi-chyby-pri-grilovani",
-      "title": "Pět věcí, které zkontrolovat před grilováním",
-      "description": "Přípravná kontrola domácího grilování: návod, stanoviště, čisté náčiní, ověřený recept a zajištěný dohled.",
+      "slug": "jak-poznat-kvalitni-informace-o-grilovani",
+      "title": "Jak poznat kvalitní informace o grilování na internetu",
+      "description": "Pět kritérií pro posouzení zdrojů, reklamních tvrzení a úplnosti návodu.",
       "scheduledAt": "2027-09-17T09:30:00+02:00",
       "draftBranch": "drafts/zari-2027",
-      "draftPath": "redakcni-zasoba/2027/nejcastejsi-chyby-pri-grilovani/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/jak-poznat-kvalitni-informace-o-grilovani/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "023ad5852662c9cb57ddb8f4e0187f43b403e1ad",
+        "blobSha": "d03836a8487b19505558e7e342f2ecae4a04fb18",
+        "sourceUrls": [
+          "https://coi.gov.cz/doporuceni-pro-nakupy-na-internetu/"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "jak-pestovat-bylinky-ke-grilovani",
-      "title": "Kuchyňské bylinky v nádobách: příprava na podzim a další sezónu",
-      "description": "Pěstování známých jedlých kuchyňských bylinek v nádobách: výběr druhů, substrát, zálivka, podzimní péče a čistá příprava v kuchyni.",
+      "slug": "bylinky-do-menu-jak-planovat-nakup",
+      "title": "Bylinky do menu: jak naplánovat nákup podle receptu",
+      "description": "Organizace nákupu známých kuchyňských bylinek podle vybraných receptů, bez pěstitelských nebo zdravotních tvrzení.",
       "scheduledAt": "2027-09-27T09:30:00+02:00",
       "draftBranch": "drafts/zari-2027",
-      "draftPath": "redakcni-zasoba/2027/jak-pestovat-bylinky-ke-grilovani/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/bylinky-do-menu-jak-planovat-nakup/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "023ad5852662c9cb57ddb8f4e0187f43b403e1ad",
+        "blobSha": "81b9a332962827b2c3a9f5381965a548ac0f0a2b",
+        "sourceUrls": [
+          "https://www.efsa.europa.eu/cs/safe2eat/proper-food-handling"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "jak-zazimovat-gril",
-      "title": "Jak připravit vychladlý gril na zimní přestávku",
-      "description": "Podzimní kontrolní seznam pro bezpečně odstavený gril: běžná údržba, podmínky skladování, vhodný kryt a evidence vybavení.",
+      "slug": "jak-porovnat-kryty-na-gril",
+      "title": "Jak porovnat kryty na gril před nákupem",
+      "description": "Nákupní přehled rozměrů, modelového označení a deklarovaných vlastností krytu bez návodu k zazimování.",
       "scheduledAt": "2027-10-07T09:30:00+02:00",
       "draftBranch": "drafts/rijen-2027",
-      "draftPath": "redakcni-zasoba/2027/jak-zazimovat-gril/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/jak-porovnat-kryty-na-gril/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "d1134fc4f25933785db97e40fede43723a77c72e",
+        "blobSha": "aec53cffe938739c015d6b093a66019234c89626",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "grilovani-v-zime",
-      "title": "Zimní grilování: kdy přípravu raději odložit",
-      "description": "Kontrola podmínek před zimním grilováním: venkovní stanoviště, vítr, sníh, vlhkost, dohled a alternativní menu.",
+      "slug": "zimni-zahradni-setkani-plan-bez-grilu",
+      "title": "Zimní zahradní setkání: jak připravit program bez grilu",
+      "description": "Nápady na organizaci společného zimního setkání s alternativou bez venkovního vaření.",
       "scheduledAt": "2027-10-17T09:30:00+02:00",
       "draftBranch": "drafts/rijen-2027",
-      "draftPath": "redakcni-zasoba/2027/grilovani-v-zime/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/zimni-zahradni-setkani-plan-bez-grilu/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "d1134fc4f25933785db97e40fede43723a77c72e",
+        "blobSha": "5a7b007202be8a7f1bc5abe9078be33b54e95046",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
       "slug": "jak-prodlouzit-zivotnost-grilu",
@@ -391,7 +631,7 @@
       "autoReview": {
         "policy": "evergreen-editorial-v1",
         "reviewedAt": "2026-12-01T18:33:39Z",
-        "draftCommit": "20245c7079636cf5ab33a002628e32d0dc480128",
+        "draftCommit": "d1134fc4f25933785db97e40fede43723a77c72e",
         "blobSha": "0c16251d0fd3d8c56bc8f39dc4ddc82936a2fe60",
         "sourceUrls": [
           "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne",
@@ -413,7 +653,7 @@
       "autoReview": {
         "policy": "evergreen-editorial-v1",
         "reviewedAt": "2026-12-01T18:33:39Z",
-        "draftCommit": "e2effcdaecfb8f7443eabea7db8e131e2646bfc7",
+        "draftCommit": "1691f2e1e0a8eb90f649d150d3b5aa1427e14694",
         "blobSha": "ee161ca3ac57874edf6be1278a9b355a31f0a7d0",
         "sourceUrls": [
           "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne",
@@ -436,7 +676,7 @@
       "autoReview": {
         "policy": "evergreen-editorial-v1",
         "reviewedAt": "2026-12-01T18:33:39Z",
-        "draftCommit": "e2effcdaecfb8f7443eabea7db8e131e2646bfc7",
+        "draftCommit": "1691f2e1e0a8eb90f649d150d3b5aa1427e14694",
         "blobSha": "97e7cd547e712ec32b4bc7c12e4a37ac020c7be0",
         "sourceUrls": [
           "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne",
@@ -447,37 +687,67 @@
       }
     },
     {
-      "slug": "kotlovy-gril-jak-funguje",
-      "title": "Kotlový gril na uhlí: jaké části má a k čemu slouží",
-      "description": "Přehled konstrukce kotlového grilu: palivový a grilovací rošt, poklop, průduchy, popelník a dokumentace konkrétního modelu.",
+      "slug": "jak-cist-katalogove-schema-grilu",
+      "title": "Jak číst katalogové schéma grilu a seznam součástí",
+      "description": "Orientace v označení součástí podle dokumentace, nikoli návod k montáži nebo opravě.",
       "scheduledAt": "2027-11-27T09:30:00+01:00",
       "draftBranch": "drafts/listopad-2027",
-      "draftPath": "redakcni-zasoba/2027/kotlovy-gril-jak-funguje/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/jak-cist-katalogove-schema-grilu/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "1691f2e1e0a8eb90f649d150d3b5aa1427e14694",
+        "blobSha": "9a34c92959771d2fbbe4035e583db8a092a5e46c",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "jak-pripravit-grilovani-v-chladnem-pocasi",
-      "title": "Jak připravit grilování v chladném počasí",
-      "description": "Plán venkovního setkání v chladném počasí: rozhodnutí podle podmínek, rozdělení úkolů, hygiena jídla a náhradní program.",
+      "slug": "jak-naplanovat-menu-pro-zimni-setkani",
+      "title": "Menu pro zimní setkání: plán podle přání hostů",
+      "description": "Příprava seznamu jídel, nákupu a prostírání pro domácí posezení bez venkovního vaření.",
       "scheduledAt": "2027-12-07T09:30:00+01:00",
       "draftBranch": "drafts/prosinec-2027",
-      "draftPath": "redakcni-zasoba/2027/jak-pripravit-grilovani-v-chladnem-pocasi/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/jak-naplanovat-menu-pro-zimni-setkani/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "8e9f9062792bff906538e925e9f5663c4df5b2e8",
+        "blobSha": "d161232b22714ce0c3cccd1ebe3dfd8fbb6ae7f4",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
-      "slug": "jak-vybrat-prenosny-gril",
-      "title": "Jak vybrat přenosný gril na cesty a menší zahradu",
-      "description": "Nákupní checklist pro přenosný gril: rozměry, hmotnost, dokumentace, stabilní stanoviště a podmínky přepravy a použití.",
+      "slug": "prenosny-gril-jak-porovnat-rozmery",
+      "title": "Přenosný gril: jak porovnat rozměry a dokumentaci",
+      "description": "Srovnání katalogových rozměrů, hmotnosti a výrobcem stanovených podmínek bez návodu k přepravě nebo provozu.",
       "scheduledAt": "2027-12-17T09:30:00+01:00",
       "draftBranch": "drafts/prosinec-2027",
-      "draftPath": "redakcni-zasoba/2027/jak-vybrat-prenosny-gril/index.html",
-      "status": "hold",
+      "draftPath": "redakcni-zasoba/2027/prenosny-gril-jak-porovnat-rozmery/index.html",
+      "status": "auto-reviewed",
       "approval": null,
-      "reason": "HOLD: třetí preventivní screening 1. 12. 2026; přetrvává odborné, bezpečnostní či faktografické riziko, automatická výjimka nepovolena. Viz docs/AUTO-REDAKCNI-REVIZE-2027.md."
+      "reason": "AUTO: nové nízkorizikové téma, redakční AI revize 4. 12. 2026; žádný odborný ani právní posudek. Vydání pouze po ověření přesné verze, zdrojů a browser QA.",
+      "autoReview": {
+        "policy": "evergreen-editorial-v1",
+        "reviewedAt": "2026-12-04T00:00:00+01:00",
+        "draftCommit": "8e9f9062792bff906538e925e9f5663c4df5b2e8",
+        "blobSha": "84336fb7124e56949a393eecf34fc8d724376cb9",
+        "sourceUrls": [
+          "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne"
+        ],
+        "evidenceRef": "docs/AUTO-REDAKCNI-REVIZE-2027.md"
+      }
     },
     {
       "slug": "jak-naplanovat-grilovaci-vybaveni-na-dalsi-sezonu",
@@ -492,7 +762,7 @@
       "autoReview": {
         "policy": "evergreen-editorial-v1",
         "reviewedAt": "2026-12-01T18:33:39Z",
-        "draftCommit": "3535b0e5701add3c78ff6b89f65a6614730baa3a",
+        "draftCommit": "8e9f9062792bff906538e925e9f5663c4df5b2e8",
         "blobSha": "44dd2483a2449c6107b9f9d9d80aa91f7c2cd36d",
         "sourceUrls": [
           "https://hzscr.gov.cz/liberecky-kraj/grilovani-ma-sva-pravidla-aneb-jak-grilovat-bezpecne",
