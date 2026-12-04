@@ -6,7 +6,7 @@
 
   <!-- SEO -->
   <title>FLAMBRO – Grilování bez zbytečných řečí</title>
-  <meta name="description" content="FLAMBRO: praktický magazín o grilování, technikách, vybavení a bezpečném vaření venku. Také dřevěné truhlíky ručně vyráběné v Uherském Brodě." />
+  <meta name="description" content="FLAMBRO: praktický magazín o grilování, technikách, vybavení a bezpečném vaření venku. Informace o projektu a kontakt na redakci." />
 
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://flambro.cz/" />
@@ -15,7 +15,7 @@
   <meta property="og:type"        content="website" />
   <meta property="og:url"         content="https://flambro.cz/" />
   <meta property="og:title"       content="FLAMBRO – Grilování bez zbytečných řečí" />
-  <meta property="og:description" content="Praktické návody a užitečné informace o grilování. Dřevěné truhlíky z vlastní dílny." />
+  <meta property="og:description" content="Redakční průvodce grilováním, vybavením a plánováním." />
   <meta property="og:locale"      content="cs_CZ" />
   <meta property="og:image"       content="https://flambro.cz/logo.webp" />
   <meta property="og:image:alt"   content="Flambro – Chuť ohně" />
@@ -37,7 +37,9 @@
         "url": "https://flambro.cz/logo.webp"
       },
       "email": "flambro@email.cz",
-      "description": "Český magazín o grilování a ručně vyráběné dřevěné truhlíky z Uherského Brodu."
+      "legalName": "Tomáš Čaňa",
+      "identifier": "14090759",
+      "description": "Český magazín o grilování."
     },
     {
       "@type": "WebSite",
@@ -65,10 +67,6 @@
   ]
 }
   </script>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet" />
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -279,11 +277,11 @@
     }
     .footer-legal-block p {
       font-size: .82rem;
-      color: rgba(194,164,130,.55);
+      color: var(--warm);
       line-height: 1.7;
     }
     .footer-legal-block a {
-      color: rgba(194,164,130,.7);
+      color: var(--warm);
       text-decoration: underline;
       text-underline-offset: 2px;
       transition: color .2s;
@@ -342,18 +340,6 @@
 </head>
 <body>
 
-<!-- LIGHTBOX -->
-<div id="lightbox" role="dialog" aria-modal="true" aria-label="Prohlížeč fotografií">
-  <div class="lb-inner">
-    <button class="lb-close" id="lb-close" aria-label="Zavřít">&#xD7;</button>
-    <img id="lb-img" src="" alt="Fotografie produktu" />
-    <div class="lb-controls">
-      <button class="lb-btn" id="lb-prev" aria-label="Předchozí">&#8592;</button>
-      <span class="lb-counter" id="lb-counter">1 / 1</span>
-      <button class="lb-btn" id="lb-next" aria-label="Další">&#8594;</button>
-    </div>
-  </div>
-</div>
 
 <!-- SCROLL TO TOP -->
 <button id="totop" aria-label="Zpět nahoru">
@@ -404,7 +390,7 @@
       <h2 class="section-title">Jsme<br>FLAMBRO.</h2>
       <div class="divider"></div>
       <p style="font-size:1.1rem; color:var(--warm); max-width:580px;">
-        Flambro začalo jako nápad na vlastní značku grilů a ruční výrobky. Dnes z něj postupně vzniká český magazín o grilování. Chceme méně článků, ale kvalitních – s jasnými zdroji, praktickými postupy a bez vymyšlených testů. Vedle magazínu dál nabízíme ručně vyráběné truhlíky z Uherského Brodu.
+        Flambro začalo jako nápad na vlastní značku grilů a ruční výrobky. Dnes z něj postupně vzniká český magazín o grilování. Chceme méně článků, ale kvalitních – s jasnými zdroji, praktickými postupy a bez vymyšlených testů. Výroba dřevěných truhlíků patří k historii projektu. Na tomto webu nyní není aktivní prodejní nabídka.
       </p>
     </div>
     <div class="o-nas-values reveal">
@@ -414,7 +400,7 @@
       </div>
       <div class="value-item">
         <div class="value-icon">🔥</div>
-        <div><h4>Otevřené zdroje</h4><p>Odborné informace průběžně ověřujeme a uvádíme jejich původ.</p></div>
+        <div><h4>Otevřené zdroje</h4><p>Při přípravě textů uvádíme zdroje a přiznáváme využití AI. Nejde o vlastní odborné testy.</p></div>
       </div>
       <div class="value-item">
         <div class="value-icon">🌿</div>
@@ -429,7 +415,7 @@
 <div class="section-inner">
 <span class="section-label">Magazín Flambro</span>
 <h2 class="section-title">Grilování, které dává smysl.</h2><div class="divider"></div>
-<p style="color:var(--warm);max-width:680px;margin-bottom:2rem">První odborný průvodce je na světě. Další témata připravujeme postupně: techniky, vybavení i praktické rady kolem grilu.</p>
+<p style="color:var(--warm);max-width:680px;margin-bottom:2rem">První redakční průvodce je na světě. Další témata připravujeme postupně: techniky, vybavení i praktické rady kolem grilu.</p>
 <div class="magazine-grid">
 <article class="magazine-feature">
 <span class="section-label">První průvodce · Základy</span>
@@ -445,117 +431,22 @@
 <p><strong>🌿 Kolem grilu</strong><br>Bylinky, údržba a venkovní prostor.</p>
 <small style="color:var(--warm)">Další články teprve připravujeme. Nepředstíráme, že už jsou hotové.</small>
 </div></div></div></section>
-<!-- PŘÍSLUŠENSTVÍ -->
+<!-- ARCHIV PROJEKTU -->
 <section id="prislusenstvi">
   <div class="section-inner">
-    <div class="reveal">
-      <span class="section-label">Z naší dílny</span>
-      <h2 class="section-title">Dřevěné truhlíky</h2>
-      <div class="divider"></div>
-    </div>
-
-    <!--
-    ╔══════════════════════════════════════════════════════════════════╗
-    ║  PŘIDÁNÍ DALŠÍHO PRODUKTU                                       ║
-    ║  1. Zkopíruj celý blok <article class="product-card"> níže     ║
-    ║  2. Změň data-folder="bedynky" na složku s novými fotkami      ║
-    ║  3. Uprav název, popis, specifikace a cenu                      ║
-    ║  4. Nahraj fotky do nové složky + vytvoř photos.json           ║
-    ╚══════════════════════════════════════════════════════════════════╝
-    -->
-
-    <article class="product-card reveal" data-folder="bedynky">
-      <div class="gallery-wrap">
-        <div class="gallery-main">
-          <div class="gallery-placeholder">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
-              <rect x="3" y="3" width="18" height="18" rx="2"/>
-              <circle cx="8.5" cy="8.5" r="1.5"/>
-              <path d="M21 15l-5-5L5 21"/>
-            </svg>
-            <span>fotografie brzy</span>
-          </div>
-        </div>
-        <div class="gallery-thumbs" style="display:none;"></div>
-      </div>
-      <div class="product-body">
-        <div>
-          <h2 class="product-name">Dřevěný truhlík<br>na rostliny</h2>
-          <p class="product-desc">
-            Masivní dřevěný truhlík pro bylinky, okrasné rostliny nebo muškáty –
-            ke grilu na terasu i do kuchyně. Rostliny mají své místo tam, kde dávají smysl:
-            na baru, v restauraci, v kavárně nebo doma.
-          </p>
-          <p class="product-desc" style="margin-top:.8rem;">
-            Vnitřek truhlíku je vyložen ochrannou plachtou a spoje jsou přetěsněny silikonem.
-            Truhlík je určen pro použití v interiéru nebo v krytém venkovním prostoru.
-          </p>
-          <div class="product-features">
-            <span class="feature-tag">Masivní dřevo</span>
-            <span class="feature-tag">Lazura</span>
-            <span class="feature-tag">4 sekce</span>
-            <span class="feature-tag">Vnitřní ochrana</span>
-            <span class="feature-tag">Interiér / krytý exteriér</span>
-            <span class="feature-tag">Ruční výroba</span>
-          </div>
-          <div class="price-block">
-            <div class="price">od 400 Kč <small>/ kus</small></div>
-            <a class="btn btn-primary" href="#kontakt">Mám zájem</a>
-          </div>
-          <p class="note">* Cena bez dopravy. Každý kus je originál – kresba a odstín dřeva se může mírně lišit.</p>
-        </div>
-        <div class="product-specs">
-          <div class="spec-row"><span class="spec-label">Rozměry</span><span class="spec-val">23 × 48 × 22 cm</span></div>
-          <div class="spec-row"><span class="spec-label">Sekce</span><span class="spec-val">4 × (20 × 9 cm)</span></div>
-          <div class="spec-row"><span class="spec-label">Materiál</span><span class="spec-val">Masivní dřevo</span></div>
-          <div class="spec-row"><span class="spec-label">Povrch</span><span class="spec-val">Lazura</span></div>
-          <div class="spec-row"><span class="spec-label">Ochrana vnit.</span><span class="spec-val">Plachta + silikon</span></div>
-          <div class="spec-row"><span class="spec-label">Určení</span><span class="spec-val">Interiér / krytý ext.</span></div>
-          <div class="spec-row"><span class="spec-label">Výroba</span><span class="spec-val">Ručně · Uherský Brod</span></div>
-        </div>
-      </div>
-    </article>
-
-    <!-- DRUHÝ PRODUKT – příklad (odkomentuj a uprav) -->
-    <!--
-    <article class="product-card reveal" data-folder="dalsi-produkt">
-      <div class="gallery-wrap">
-        <div class="gallery-main">
-          <div class="gallery-placeholder">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-            <span>fotografie brzy</span>
-          </div>
-        </div>
-        <div class="gallery-thumbs" style="display:none;"></div>
-      </div>
-      <div class="product-body">
-        <div>
-          <h2 class="product-name">Název produktu</h2>
-          <p class="product-desc">Popis produktu...</p>
-          <div class="price-block">
-            <div class="price">XXX Kč <small>/ kus</small></div>
-            <a class="btn btn-primary" href="#kontakt">Mám zájem</a>
-          </div>
-        </div>
-        <div class="product-specs">
-          <div class="spec-row"><span class="spec-label">Materiál</span><span class="spec-val">...</span></div>
-        </div>
-      </div>
-    </article>
-    -->
-
-    <p class="note reveal" style="text-align:center; margin-top:2rem;">
-      Truhlíky zůstávají v nabídce vedle magazínu. Další výrobky nyní nepřipravujeme.
-    </p>
+    <span class="section-label">Historie projektu</span>
+    <h2 class="section-title">Dřevěné truhlíky</h2>
+    <div class="divider"></div>
+    <p style="color:var(--warm);max-width:680px">Výroba dřevěných truhlíků byla součástí projektu Flambro. Prodejní nabídka je na tomto webu dočasně pozastavena. Nejsou zde přijímány nové objednávky ani platby.</p>
+    <p style="color:var(--warm);max-width:680px;margin-top:1rem">Pokud potřebujete řešit dřívější nákup, můžete využít níže uvedený kontakt. Pozastavení nabídky nemění práva z již uzavřených smluv.</p>
   </div>
 </section>
-
 <!-- KONTAKT -->
 <section id="kontakt">
   <div class="section-inner">
     <div class="reveal">
       <span class="section-label">Kontakt</span>
-      <h2 class="section-title">Máš zájem?<br>Napiš nám.</h2>
+      <h2 class="section-title">Dotazy k projektu</h2>
       <div class="divider"></div>
     </div>
     <div class="contact-grid">
@@ -565,28 +456,14 @@
           <div class="contact-item-content">
             <h4>E-mail</h4>
             <a href="mailto:flambro@email.cz">flambro@email.cz</a>
-            <p style="font-size:.9rem;margin-top:.2rem;">Napište nám – odpovíme co nejdříve.</p>
+            <p style="font-size:.9rem;margin-top:.2rem;">Kontakt pro redakční podněty a dřívější nákupy.</p>
           </div>
         </div>
-        <div class="contact-item">
-          <div class="contact-icon">&#128205;</div>
-          <div class="contact-item-content">
-            <h4>Osobní odběr</h4>
-            <p>Uherský Brod</p>
-            <p style="font-size:.9rem;margin-top:.2rem;">Po dohodě, vždy individuálně.</p>
-          </div>
-        </div>
+
       </div>
       <div class="contact-info-box reveal">
-        <h3>Jak to funguje</h3>
-        <p>
-          Napište nám e-mailem co vás zajímá a kolik kusů byste chtěli.
-          Mrkneme, co máme aktuálně k dispozici, a domluvíme se.<br><br>
-          Dopravu zajistíme přes <span class="highlight">DPD, PPL nebo Zásilkovnu</span>.
-          Platbu za zboží i poštovné požadujeme předem.<br><br>
-          Nebo si přijďte pro truhlíky osobně do <span class="highlight">Uherského Brodu</span> –
-          domluvíme termín.
-        </p>
+        <h3>Jak nás kontaktovat</h3>
+        <p>Máte dotaz k článku nebo upozornění na chybu? Napište nám e-mailem a uveďte adresu příslušné stránky. Pro záležitosti týkající se dřívějších nákupů použijte stejný kontakt. Neposílejte údaje, které nejsou pro vyřízení zprávy nutné. Informace o zpracování údajů najdete v <a href="/ochrana-soukromi/" style="color:inherit;text-decoration:underline">ochraně soukromí</a>.</p>
         <div style="margin-top:1.8rem;">
           <a class="btn btn-primary" href="mailto:flambro@email.cz">Napsat e-mail</a>
         </div>
@@ -611,11 +488,12 @@
     <div class="footer-legal-grid">
 
       <div class="footer-legal-block">
-        <h4>Prodávající</h4>
+        <h4>Provozovatel webu</h4>
         <p>
-          Flambro &ndash; Chuť ohně<br>
-          Uherský Brod<br>
+          Tomáš Čaňa · FLAMBRO<br>
+          Bánov 565, 687 54 Bánov<br>
           IČO: 14090759<br>
+          <a href="https://ares.gov.cz/ekonomicke-subjekty/res/14090759">Ověření v ARES</a><br>
           E-mail: <a href="mailto:flambro@email.cz">flambro@email.cz</a>
         </p>
       </div>
@@ -624,89 +502,10 @@
 
   </div>
 
-  <p class="footer-copy">&#169; 2026 Flambro &ndash; Chuť ohně &middot; Uherský Brod &middot; IČO: 14090759</p>
-</footer>
+  <p class="footer-copy">&#169; 2026 Flambro &ndash; Chuť ohně &middot; IČO: 14090759</p>
+<p style="margin:12px auto;text-align:center;line-height:1.6"><a href="/ochrana-soukromi/" style="color:inherit;text-decoration:underline">Ochrana soukromí a provozovatel</a></p></footer>
 
 <script>
-// ── GALERIE – načte každou kartu zvlášť podle data-folder ──────────────
-let lightboxPhotos = [];
-let lbIndex = 0;
-
-document.querySelectorAll('.product-card[data-folder]').forEach(card => {
-  const folder = card.getAttribute('data-folder');
-  const mainEl   = card.querySelector('.gallery-main');
-  const thumbsEl = card.querySelector('.gallery-thumbs');
-  const phEl     = card.querySelector('.gallery-placeholder');
-
-  fetch(folder + '/photos.json')
-    .then(r => { if (!r.ok) throw new Error(); return r.json(); })
-    .then(list => {
-      if (!list || list.length === 0) return;
-      const photos = list.map(n => folder + '/' + n);
-
-      // Hlavní fotka
-      phEl.remove();
-      const mainImg = document.createElement('img');
-      mainImg.src = photos[0];
-      mainImg.alt = card.querySelector('.product-name').textContent.trim();
-      mainImg.addEventListener('click', () => openLightbox(photos, 0));
-      mainEl.appendChild(mainImg);
-
-      // Max 3 miniatury
-      if (photos.length > 1) {
-        const count = Math.min(photos.length - 1, 3);
-        thumbsEl.style.display = 'grid';
-        for (let i = 0; i < count; i++) {
-          const idx = i + 1;
-          const div = document.createElement('div');
-          div.className = 'gallery-thumb';
-          const img = document.createElement('img');
-          img.src = photos[idx];
-          img.alt = 'Foto ' + (idx + 1);
-          div.appendChild(img);
-          if (i === count - 1 && photos.length > 4) {
-            const badge = document.createElement('div');
-            badge.className = 'thumb-more';
-            badge.textContent = '+' + (photos.length - 4);
-            div.appendChild(badge);
-          }
-          div.addEventListener('click', () => openLightbox(photos, idx));
-          thumbsEl.appendChild(div);
-        }
-      }
-    })
-    .catch(() => { /* photos.json neexistuje – zůstane placeholder */ });
-});
-
-// ── LIGHTBOX ──────────────────────────────────────────────────────────
-function openLightbox(photos, index) {
-  lightboxPhotos = photos;
-  lbIndex = index;
-  renderLb();
-  document.getElementById('lightbox').classList.add('open');
-  document.body.style.overflow = 'hidden';
-}
-function closeLightbox() {
-  document.getElementById('lightbox').classList.remove('open');
-  document.body.style.overflow = '';
-}
-function renderLb() {
-  document.getElementById('lb-img').src = lightboxPhotos[lbIndex];
-  document.getElementById('lb-counter').textContent = (lbIndex + 1) + ' / ' + lightboxPhotos.length;
-}
-function lbPrev() { lbIndex = (lbIndex - 1 + lightboxPhotos.length) % lightboxPhotos.length; renderLb(); }
-function lbNext() { lbIndex = (lbIndex + 1) % lightboxPhotos.length; renderLb(); }
-
-document.getElementById('lb-close').addEventListener('click', closeLightbox);
-document.getElementById('lb-prev').addEventListener('click', lbPrev);
-document.getElementById('lb-next').addEventListener('click', lbNext);
-document.getElementById('lightbox').addEventListener('click', e => { if (e.target === e.currentTarget) closeLightbox(); });
-document.addEventListener('keydown', e => {
-  if (!document.getElementById('lightbox').classList.contains('open')) return;
-  if (e.key === 'Escape')     closeLightbox();
-  if (e.key === 'ArrowLeft')  lbPrev();
-  if (e.key === 'ArrowRight') lbNext();
-});
 
 // ── SCROLL TO TOP ─────────────────────────────────────────────────────
 const totop = document.getElementById('totop');

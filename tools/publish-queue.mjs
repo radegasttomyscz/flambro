@@ -131,6 +131,8 @@ if(mode==="--test"){
     assert.ok(!out.files[path].includes("noindex"));
     assert.ok(!/NEPUBLIKOVAT|Před vydáním (?:ověřit|je nutná kontrola)/i.test(out.files[path]));
     assert.ok(out.files[path].includes("Text připraven s využitím AI"));
+    assert.ok(out.files[path].includes('href="/ochrana-soukromi/"'));
+    assert.ok(!/fonts\.(?:googleapis|gstatic)\.com/i.test(out.files[path]));
     mag=out.files["magazin/index.html"];map=out.files["sitemap.xml"];
     prev={receipts:out.receipts,files:{...prev.files,[path]:out.files[path]}};
     console.log("PASS synthetic publication:",a.scheduledAt,a.slug);
