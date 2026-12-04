@@ -107,6 +107,9 @@ function planRelease(queue, magazine, sitemap, drafts, now, digest, previous = {
     publicHtml=exact(publicHtml,/<p class="meta">[\s\S]*?<\/p>/, '<p class="meta">FLAMBRO · Redakční průvodce · Text připraven s využitím AI · <time datetime="'+dateInPrague+'">'+escape(dateInPrague.split("-").reverse().map(x=>String(Number(x))).join(". "))+'</time></p>',"draft byline");
     publicHtml=exact(publicHtml,/<div class="editorial-footnote">[\s\S]*?<\/div>/,"","internal draft note");
     publicHtml=publicHtml.replaceAll("Redakční návrh připraven s využitím AI dne 30. 11. 2026. Uvedené podklady slouží k odborné kontrole;", "Text připraven s využitím AI;").replaceAll(" Před vydáním je nutná kontrola tvrzení a aktuálnosti zdrojů.", "").replaceAll(" Před vydáním ověřit aktuálnost a přesnost formulací.", "").replaceAll(" Před vydáním ověřit aktuálnost, přesnost a případné obchodní vztahy.", "");
+    // Magazine-only navigation. Draft content and pinned versions are unchanged.
+    publicHtml=publicHtml.replace(/<li>\s*<a href="\/?#prislusenstvi">[^<]*<\/a>\s*<\/li>\s*/gi,"").replace(/<a href="\/?#prislusenstvi">[^<]*<\/a>\s*·\s*/gi,"").replace(/<a href="\/?#prislusenstvi">[^<]*<\/a>/gi,"");
+    if(/(?:href|src)\s*=\s*["'][^"']*(?:#prislusenstvi|\/bedynky\/|photos\.json)/i.test(publicHtml)) fail("Legacy sales link remains");
     // Site-wide privacy rules: no remote fonts, legal contact on every published article.
     publicHtml=publicHtml.replace(/<link\b[^>]*\bhref=["']https:\/\/fonts\.(?:googleapis|gstatic)\.com[^"']*["'][^>]*>\s*/gi,"");
     publicHtml=exact(publicHtml,/<\/footer>/,"<p style=\"margin:12px auto;text-align:center;line-height:1.6\"><a href=\"/ochrana-soukromi/\" style=\"color:inherit;text-decoration:underline\">Ochrana soukromí a provozovatel</a></p></footer>","privacy footer");

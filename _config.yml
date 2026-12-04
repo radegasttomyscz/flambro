@@ -1,0 +1,6 @@
+# Internal project files are not part of the public website.
+# GitHub repository and git history remain public.
+exclude:
+  - docs
+  - tools
+  - README.md

@@ -11,6 +11,7 @@ server=http.server.ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,d
 threading.Thread(target=server.serve_forever,daemon=True).start()
 prefix=f"http://127.0.0.1:{server.server_port}/"
 pages=["","magazin/","grilovani-na-drevenem-uhli/","ochrana-soukromi/"]
+assert not root.joinpath("bedynky").exists() and not root.joinpath("photos.json").exists()
 try:
     with sync_playwright() as pw:
         browser=pw.chromium.launch(headless=True)
@@ -41,8 +42,20 @@ try:
                 })""")
                 assert not external and not errors and not failed and d["h1"]==1 and d["legal"] and d["storage"]==[0,0] and not d["cookies"] and d["anchors"] and d["width"]<=width+2 and d["bodyWidth"]<=width+2,(path,width,d,external,errors,failed)
                 assert not ctx.cookies(),(path,width,ctx.cookies())
+                assert page.locator('a[href*="#prislusenstvi"],a[href*="/bedynky/"],img[src*="/bedynky/"]').count()==0
+                links=page.locator('a[href^="/"]').evaluate_all("els=>els.map(e=>e.getAttribute('href'))")
+                for link in links:
+                    from urllib.parse import urlsplit
+                    parts=urlsplit(link)
+                    target=root.joinpath(parts.path.lstrip("/"))
+                    if target.is_dir(): target=target/"index.html"
+                    assert target.is_file(),(path,link)
+                    if parts.fragment:
+                        import re
+                        assert re.search(r'\bid=["\']'+re.escape(parts.fragment)+r'["\']',target.read_text(encoding="utf-8")),(path,link)
                 if path=="":
-                    assert page.locator("#prislusenstvi").inner_text().find("pozastavena")>=0
+                    assert page.locator("#prislusenstvi").count()==0
+                    assert "nepřijímáme objednávky" in page.locator("#o-nas").inner_text()
                     assert page.locator(".price-block,.product-card").count()==0
                     assert "14090759" in page.locator("footer").inner_text()
                 if path=="ochrana-soukromi/":
