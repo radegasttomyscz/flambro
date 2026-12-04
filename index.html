@@ -196,49 +196,6 @@
     .value-item h4 { font-family: var(--font-display); font-size: 1.1rem; letter-spacing: .06em; color: var(--cream); margin-bottom: .15rem; }
     .value-item p { font-size: 1rem; color: var(--warm); }
 
-    /* ── GALERIE ── */
-    .gallery-wrap { }
-    .gallery-main {
-      width: 100%; aspect-ratio: 16/9; overflow: hidden;
-      background: var(--bark); position: relative; border-radius: 4px 4px 0 0;
-    }
-    .gallery-main img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s ease; cursor: zoom-in; }
-    .gallery-main img:hover { transform: scale(1.03); }
-    .gallery-placeholder {
-      width: 100%; height: 100%; display: flex; flex-direction: column;
-      align-items: center; justify-content: center; gap: .8rem; color: var(--warm); opacity: .3;
-    }
-    .gallery-placeholder svg { width: 52px; }
-    .gallery-placeholder span { font-family: var(--font-display); letter-spacing: .1em; font-size: .85rem; }
-    .gallery-thumbs { display: grid; grid-template-columns: repeat(3,1fr); gap: 4px; margin-top: 4px; }
-    .gallery-thumb { aspect-ratio: 4/3; overflow: hidden; cursor: pointer; background: var(--bark); position: relative; }
-    .gallery-thumb:first-child { border-radius: 0 0 0 4px; }
-    .gallery-thumb:last-child  { border-radius: 0 0 4px 0; }
-    .gallery-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s, opacity .3s; opacity: .75; }
-    .gallery-thumb:hover img { transform: scale(1.07); opacity: 1; }
-    .thumb-more {
-      position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
-      background: rgba(17,16,16,.62); font-family: var(--font-display); font-size: 1.6rem;
-      letter-spacing: .05em; color: var(--cream);
-    }
-
-    /* ── PRODUCT ── */
-    .product-card { background: var(--ash); border: 1px solid rgba(212,78,26,.15); border-radius: 4px; overflow: hidden; margin-top: 3rem; }
-    .product-body { padding: 2.5rem 3rem; display: grid; grid-template-columns: 1fr auto; gap: 2rem; align-items: start; }
-    .product-name { font-family: var(--font-display); font-size: clamp(1.6rem,4vw,2.4rem); letter-spacing: .06em; color: var(--cream); margin-bottom: .6rem; }
-    .product-desc { font-size: 1.05rem; color: var(--warm); max-width: 520px; }
-    .product-features { margin-top: 1.6rem; display: flex; flex-wrap: wrap; gap: .6rem; }
-    .feature-tag { font-size: .8rem; font-family: var(--font-display); letter-spacing: .1em; padding: .3rem .9rem; border: 1px solid rgba(212,78,26,.35); color: var(--fire); border-radius: 2px; }
-    .product-specs { background: var(--bark); border-radius: 3px; padding: 1.4rem 1.6rem; min-width: 220px; }
-    .spec-row { display: flex; justify-content: space-between; gap: 1rem; padding: .45rem 0; border-bottom: 1px solid rgba(212,78,26,.1); font-size: .95rem; }
-    .spec-row:last-child { border-bottom: none; }
-    .spec-label { color: var(--warm); }
-    .spec-val   { color: var(--cream); font-weight: 600; text-align: right; }
-    .price-block { margin-top: 2rem; display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
-    .price { font-family: var(--font-display); font-size: 2.4rem; letter-spacing: .06em; color: var(--fire); }
-    .price small { font-size: 1rem; color: var(--warm); font-family: var(--font-body); letter-spacing: 0; }
-    .note { margin-top: 1.2rem; font-size: .95rem; font-style: italic; color: var(--warm); opacity: .75; }
-
     /* ── KONTAKT ── */
     #kontakt { background: var(--ash); border-top: 1px solid rgba(212,78,26,.1); }
     .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; margin-top: 3rem; }
@@ -298,23 +255,6 @@
       .footer-legal-grid { grid-template-columns: 1fr; }
     }
 
-    /* ── LIGHTBOX ── */
-    #lightbox {
-      position: fixed; inset: 0; z-index: 999;
-      background: rgba(10,9,9,.95); backdrop-filter: blur(8px);
-      display: none; align-items: center; justify-content: center; padding: 1.5rem;
-    }
-    #lightbox.open { display: flex; }
-    .lb-inner { position: relative; max-width: 1100px; width: 100%; display: flex; flex-direction: column; align-items: center; gap: 1.2rem; }
-    #lb-img { max-width: 100%; max-height: 80vh; object-fit: contain; border-radius: 3px; box-shadow: 0 0 60px rgba(0,0,0,.8); animation: lbIn .22s ease; }
-    @keyframes lbIn { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: scale(1); } }
-    .lb-controls { display: flex; gap: 1rem; align-items: center; }
-    .lb-btn { background: rgba(212,78,26,.15); border: 1.5px solid rgba(212,78,26,.35); color: var(--cream); font-size: 1.4rem; width: 48px; height: 48px; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background .2s, border-color .2s; }
-    .lb-btn:hover { background: var(--fire); border-color: var(--fire); }
-    .lb-counter { font-family: var(--font-display); letter-spacing: .12em; color: var(--warm); font-size: 1rem; min-width: 4rem; text-align: center; }
-    .lb-close { position: absolute; top: -3rem; right: 0; background: none; border: none; color: var(--warm); font-size: 2.2rem; cursor: pointer; line-height: 1; transition: color .2s; padding: 0; }
-    .lb-close:hover { color: var(--fire); }
-
     /* ── REVEAL ── */
     .reveal { opacity: 0; transform: translateY(30px); transition: opacity .7s ease, transform .7s ease; }
     .reveal.visible { opacity: 1; transform: translateY(0); }
@@ -322,10 +262,10 @@
     /* ── RESPONSIVE ── */
     @media (max-width: 720px) {
       #o-nas .section-inner { grid-template-columns: 1fr; gap: 2.5rem; }
-      .product-body { grid-template-columns: 1fr; padding: 1.6rem; }
-      .product-specs { min-width: unset; }
+
+
       .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-      .gallery-main { aspect-ratio: 4/3; }
+
     }
     .magazine-more{display:inline-block;margin:1.2rem 0 0;color:var(--ember);font-family:var(--font-display);font-size:1.3rem;letter-spacing:.045em;text-decoration:none}.magazine-more:hover{text-decoration:underline}
     .magazine-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:1.25rem}
@@ -373,7 +313,6 @@
     <ul class="nav-links">
       <li><a href="/magazin/">Magazín</a></li>
       <li><a href="#o-nas">O projektu</a></li>
-      <li><a href="#prislusenstvi">Truhlíky</a></li>
       <li><a href="#kontakt">Kontakt</a></li>
     </ul>
   </div>
@@ -404,7 +343,7 @@
       <h2 class="section-title">Jsme<br>FLAMBRO.</h2>
       <div class="divider"></div>
       <p style="font-size:1.1rem; color:var(--warm); max-width:580px;">
-        Flambro začalo jako nápad na vlastní značku grilů a ruční výrobky. Dnes z něj postupně vzniká český magazín o grilování. Chceme méně článků, ale kvalitních – s jasnými zdroji, praktickými postupy a bez vymyšlených testů. Výroba dřevěných truhlíků patří k historii projektu. Na tomto webu nyní není aktivní prodejní nabídka.
+        Flambro je český informační magazín o grilování, výběru vybavení a plánování venkovního posezení. Dáváme přednost srozumitelným textům s dohledatelnými zdroji před množstvím článků. Nepředstíráme vlastní testy ani odborná posouzení. Na webu neprodáváme výrobky a nepřijímáme objednávky.
       </p>
     </div>
     <div class="o-nas-values reveal">
@@ -445,16 +384,6 @@
 <p><strong>🌿 Kolem grilu</strong><br>Bylinky, údržba a venkovní prostor.</p>
 <small style="color:var(--warm)">Další články teprve připravujeme. Nepředstíráme, že už jsou hotové.</small>
 </div></div></div></section>
-<!-- ARCHIV PROJEKTU -->
-<section id="prislusenstvi">
-  <div class="section-inner">
-    <span class="section-label">Historie projektu</span>
-    <h2 class="section-title">Dřevěné truhlíky</h2>
-    <div class="divider"></div>
-    <p style="color:var(--warm);max-width:680px">Výroba dřevěných truhlíků byla součástí projektu Flambro. Prodejní nabídka je na tomto webu dočasně pozastavena. Nejsou zde přijímány nové objednávky ani platby.</p>
-    <p style="color:var(--warm);max-width:680px;margin-top:1rem">Pokud potřebujete řešit dřívější nákup, můžete využít níže uvedený kontakt. Pozastavení nabídky nemění práva z již uzavřených smluv.</p>
-  </div>
-</section>
 <!-- KONTAKT -->
 <section id="kontakt">
   <div class="section-inner">

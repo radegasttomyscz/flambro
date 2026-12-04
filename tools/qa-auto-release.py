@@ -31,10 +31,12 @@ try:
               anchors:[...document.querySelectorAll('a[href^="#"]')].every(a=>a.hash&&!!document.getElementById(decodeURIComponent(a.hash.slice(1)))),
               draft:!!document.querySelector('meta[name=robots][content*="noindex"],.editorial-footnote'),
               script:[...document.querySelectorAll('script')].some(s=>s.type!=='application/ld+json'),
+              legal:!!document.querySelector('footer a[href="/ochrana-soukromi/"]'),
+              legacy:!!document.querySelector('a[href*="#prislusenstvi"],a[href*="/bedynky/"],img[src*="/bedynky/"]'),
               ai:document.querySelector('.meta')?.textContent.includes('Text připraven s využitím AI'),
               footer:!!document.querySelector('footer a[href="https://sytealehce.cz/"][rel~="sponsored"][rel~="noopener"][rel~="noreferrer"]')
             })""")
-            assert d["title"]==1 and d["body"] and d["toc"] and d["css"] and d["anchors"] and not d["draft"] and not d["script"] and d["ai"] and d["footer"] and d["width"]<=width+2 and d["bodyWidth"]<=width+2 and not errors,(slug,width,d,errors)
+            assert d["title"]==1 and d["body"] and d["toc"] and d["css"] and d["anchors"] and not d["draft"] and not d["script"] and d["ai"] and d["legal"] and not d["legacy"] and d["footer"] and d["width"]<=width+2 and d["bodyWidth"]<=width+2 and not errors,(slug,width,d,errors)
             page.close()
             print("PASS exact public preview",slug,width)
         browser.close()
